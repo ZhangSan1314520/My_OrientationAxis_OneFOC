@@ -1,0 +1,965 @@
+ARM GAS  /tmp/ccHE7a1Q.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"wave_generator.cpp"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "Lib/compute/wave/wave_generator.cpp"
+  20              		.align	1
+  21              		.syntax unified
+  22              		.thumb
+  23              		.thumb_func
+  25              	f1:
+  26              	.LVL0:
+  27              	.LFB965:
+  28              		.file 2 "Lib/compute/fast_sin.h"
+   1:Lib/compute/fast_sin.h **** //
+   2:Lib/compute/fast_sin.h **** // Created by czt on 2023/1/30.
+   3:Lib/compute/fast_sin.h **** //
+   4:Lib/compute/fast_sin.h **** // refer to
+   5:Lib/compute/fast_sin.h **** // https://github.com/samhocevar/lolremez/wiki/Tutorial-4-of-5%3A-fixing-lower-order-parameters
+   6:Lib/compute/fast_sin.h **** 
+   7:Lib/compute/fast_sin.h **** #ifndef FAST_SIN_H
+   8:Lib/compute/fast_sin.h **** #define FAST_SIN_H
+   9:Lib/compute/fast_sin.h **** 
+  10:Lib/compute/fast_sin.h **** #define MF_PI (3.1415926f)
+  11:Lib/compute/fast_sin.h **** 
+  12:Lib/compute/fast_sin.h **** #ifdef __cplusplus
+  13:Lib/compute/fast_sin.h **** extern "C"
+  14:Lib/compute/fast_sin.h **** {
+  15:Lib/compute/fast_sin.h **** #endif
+  16:Lib/compute/fast_sin.h **** 
+  17:Lib/compute/fast_sin.h **** // lolremez --float --degree 5 --range "1e-50:pi*pi"
+  18:Lib/compute/fast_sin.h **** // "(sin(sqrt(x))-sqrt(x))/(x*sqrt(x))" "1/(x*sqrt(x))"
+  19:Lib/compute/fast_sin.h **** // Estimated max error: 1.455468e-9
+  20:Lib/compute/fast_sin.h **** static inline float f1(float x)
+  21:Lib/compute/fast_sin.h **** {
+  29              		.loc 2 21 1 view -0
+  30              		.cfi_startproc
+  31              		@ args = 0, pretend = 0, frame = 0
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+  33              		@ link register save eliminated.
+  22:Lib/compute/fast_sin.h ****     float u = 1.3528548e-10f;
+  34              		.loc 2 22 5 view .LVU1
+  23:Lib/compute/fast_sin.h ****     u = u * x + -2.4703144e-08f;
+  35              		.loc 2 23 5 view .LVU2
+ARM GAS  /tmp/ccHE7a1Q.s 			page 2
+
+
+  36              		.loc 2 23 11 is_stmt 0 view .LVU3
+  37 0000 DFED107A 		vldr.32	s15, .L2
+  38 0004 60EE277A 		vmul.f32	s15, s0, s15
+  39              		.loc 2 23 7 view .LVU4
+  40 0008 9FED0F7A 		vldr.32	s14, .L2+4
+  41 000c 77EEC77A 		vsub.f32	s15, s15, s14
+  42              	.LVL1:
+  24:Lib/compute/fast_sin.h ****     u = u * x + 2.7532926e-06f;
+  43              		.loc 2 24 5 is_stmt 1 view .LVU5
+  44              		.loc 2 24 11 is_stmt 0 view .LVU6
+  45 0010 60EE277A 		vmul.f32	s15, s0, s15
+  46              	.LVL2:
+  47              		.loc 2 24 7 view .LVU7
+  48 0014 9FED0D7A 		vldr.32	s14, .L2+8
+  49              	.LVL3:
+  50              		.loc 2 24 7 view .LVU8
+  51 0018 77EE877A 		vadd.f32	s15, s15, s14
+  52              	.LVL4:
+  25:Lib/compute/fast_sin.h ****     u = u * x + -0.00019840381f;
+  53              		.loc 2 25 5 is_stmt 1 view .LVU9
+  54              		.loc 2 25 11 is_stmt 0 view .LVU10
+  55 001c 60EE277A 		vmul.f32	s15, s0, s15
+  56              	.LVL5:
+  57              		.loc 2 25 7 view .LVU11
+  58 0020 9FED0B7A 		vldr.32	s14, .L2+12
+  59              	.LVL6:
+  60              		.loc 2 25 7 view .LVU12
+  61 0024 77EEC77A 		vsub.f32	s15, s15, s14
+  62              	.LVL7:
+  26:Lib/compute/fast_sin.h ****     u = u * x + 0.0083333179f;
+  63              		.loc 2 26 5 is_stmt 1 view .LVU13
+  64              		.loc 2 26 11 is_stmt 0 view .LVU14
+  65 0028 60EE277A 		vmul.f32	s15, s0, s15
+  66              	.LVL8:
+  67              		.loc 2 26 7 view .LVU15
+  68 002c 9FED097A 		vldr.32	s14, .L2+16
+  69              	.LVL9:
+  70              		.loc 2 26 7 view .LVU16
+  71 0030 77EE877A 		vadd.f32	s15, s15, s14
+  72              	.LVL10:
+  27:Lib/compute/fast_sin.h ****     return u * x + -0.16666666f;
+  73              		.loc 2 27 5 is_stmt 1 view .LVU17
+  74              		.loc 2 27 14 is_stmt 0 view .LVU18
+  75 0034 20EE270A 		vmul.f32	s0, s0, s15
+  76              	.LVL11:
+  28:Lib/compute/fast_sin.h **** }
+  77              		.loc 2 28 1 view .LVU19
+  78 0038 DFED077A 		vldr.32	s15, .L2+20
+  79              	.LVL12:
+  80              		.loc 2 28 1 view .LVU20
+  81 003c 30EE670A 		vsub.f32	s0, s0, s15
+  82 0040 7047     		bx	lr
+  83              	.L3:
+  84 0042 00BF     		.align	2
+  85              	.L2:
+  86 0044 7ABF142F 		.word	789888890
+  87 0048 CA32D432 		.word	852767434
+ARM GAS  /tmp/ccHE7a1Q.s 			page 3
+
+
+  88 004c 35C53836 		.word	909690165
+  89 0050 9E0A5039 		.word	961546910
+  90 0054 7888083C 		.word	1007192184
+  91 0058 AAAA2A3E 		.word	1042983594
+  92              		.cfi_endproc
+  93              	.LFE965:
+  95              		.align	1
+  96              		.syntax unified
+  97              		.thumb
+  98              		.thumb_func
+ 100              	fast_sin:
+ 101              	.LVL13:
+ 102              	.LFB967:
+  29:Lib/compute/fast_sin.h **** 
+  30:Lib/compute/fast_sin.h **** // lolremez --float --degree 5 --range "1e-50:pi*pi" "(cos(sqrt(x))-1)/x"
+  31:Lib/compute/fast_sin.h **** // "1/x"
+  32:Lib/compute/fast_sin.h **** // Estimated max error: 1.1846383e-8
+  33:Lib/compute/fast_sin.h **** static inline float f2(float x)
+  34:Lib/compute/fast_sin.h **** {
+  35:Lib/compute/fast_sin.h ****     float u = 1.7290616e-09f;
+  36:Lib/compute/fast_sin.h ****     u = u * x + -2.7093486e-07f;
+  37:Lib/compute/fast_sin.h ****     u = u * x + 2.4771643e-05f;
+  38:Lib/compute/fast_sin.h ****     u = u * x + -0.0013887906f;
+  39:Lib/compute/fast_sin.h ****     u = u * x + 0.041666519f;
+  40:Lib/compute/fast_sin.h ****     return u * x + -0.49999991f;
+  41:Lib/compute/fast_sin.h **** }
+  42:Lib/compute/fast_sin.h **** 
+  43:Lib/compute/fast_sin.h **** static inline float fast_sin(float x)
+  44:Lib/compute/fast_sin.h **** {
+ 103              		.loc 2 44 1 is_stmt 1 view -0
+ 104              		.cfi_startproc
+ 105              		@ args = 0, pretend = 0, frame = 0
+ 106              		@ frame_needed = 0, uses_anonymous_args = 0
+ 107              		.loc 2 44 1 is_stmt 0 view .LVU22
+ 108 005c 08B5     		push	{r3, lr}
+ 109              		.cfi_def_cfa_offset 8
+ 110              		.cfi_offset 3, -8
+ 111              		.cfi_offset 14, -4
+ 112 005e 2DED028B 		vpush.64	{d8}
+ 113              		.cfi_def_cfa_offset 16
+ 114              		.cfi_offset 80, -16
+ 115              		.cfi_offset 81, -12
+  45:Lib/compute/fast_sin.h ****     // si = (int)(x / pi)
+  46:Lib/compute/fast_sin.h ****     int si = (int)(x * 0.31830988f);
+ 116              		.loc 2 46 5 is_stmt 1 view .LVU23
+ 117              		.loc 2 46 22 is_stmt 0 view .LVU24
+ 118 0062 DFED167A 		vldr.32	s15, .L11
+ 119 0066 60EE277A 		vmul.f32	s15, s0, s15
+ 120              		.loc 2 46 9 view .LVU25
+ 121 006a FDEEE77A 		vcvt.s32.f32	s15, s15
+ 122              	.LVL14:
+  47:Lib/compute/fast_sin.h ****     x = x - (float)si * MF_PI;
+ 123              		.loc 2 47 5 is_stmt 1 view .LVU26
+ 124              		.loc 2 47 13 is_stmt 0 view .LVU27
+ 125 006e B8EEE77A 		vcvt.f32.s32	s14, s15
+ 126              		.loc 2 47 23 view .LVU28
+ 127 0072 DFED136A 		vldr.32	s13, .L11+4
+ARM GAS  /tmp/ccHE7a1Q.s 			page 4
+
+
+ 128 0076 27EE267A 		vmul.f32	s14, s14, s13
+ 129              		.loc 2 47 7 view .LVU29
+ 130 007a 30EE478A 		vsub.f32	s16, s0, s14
+ 131              	.LVL15:
+  48:Lib/compute/fast_sin.h ****     if (si & 1)
+ 132              		.loc 2 48 5 is_stmt 1 view .LVU30
+ 133 007e 17EE903A 		vmov	r3, s15	@ int
+ 134 0082 13F0010F 		tst	r3, #1
+ 135 0086 06D0     		beq	.L5
+  49:Lib/compute/fast_sin.h ****     {
+  50:Lib/compute/fast_sin.h ****         x = x > 0.0f ? x - MF_PI : x + MF_PI;
+ 136              		.loc 2 50 9 view .LVU31
+ 137              		.loc 2 50 22 is_stmt 0 view .LVU32
+ 138 0088 B5EEC08A 		vcmpe.f32	s16, #0
+ 139 008c F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 140 0090 0EDD     		ble	.L9
+ 141              		.loc 2 50 22 discriminator 1 view .LVU33
+ 142 0092 38EE668A 		vsub.f32	s16, s16, s13
+ 143              	.LVL16:
+ 144              	.L5:
+  51:Lib/compute/fast_sin.h ****     }
+  52:Lib/compute/fast_sin.h ****     return x + x * x * x * f1(x * x);
+ 145              		.loc 2 52 5 is_stmt 1 view .LVU34
+ 146              		.loc 2 52 18 is_stmt 0 view .LVU35
+ 147 0096 28EE080A 		vmul.f32	s0, s16, s16
+ 148              		.loc 2 52 22 view .LVU36
+ 149 009a 60EE088A 		vmul.f32	s17, s0, s16
+ 150              		.loc 2 52 30 view .LVU37
+ 151 009e FFF7AFFF 		bl	f1
+ 152              	.LVL17:
+ 153              		.loc 2 52 26 discriminator 1 view .LVU38
+ 154 00a2 28EE800A 		vmul.f32	s0, s17, s0
+  53:Lib/compute/fast_sin.h **** }
+ 155              		.loc 2 53 1 view .LVU39
+ 156 00a6 30EE080A 		vadd.f32	s0, s0, s16
+ 157 00aa BDEC028B 		vldm	sp!, {d8}
+ 158              		.cfi_remember_state
+ 159              		.cfi_restore 80
+ 160              		.cfi_restore 81
+ 161              		.cfi_def_cfa_offset 8
+ 162              	.LVL18:
+ 163              		.loc 2 53 1 view .LVU40
+ 164 00ae 08BD     		pop	{r3, pc}
+ 165              	.LVL19:
+ 166              	.L9:
+ 167              		.cfi_restore_state
+  50:Lib/compute/fast_sin.h ****     }
+ 168              		.loc 2 50 22 discriminator 2 view .LVU41
+ 169 00b0 DFED037A 		vldr.32	s15, .L11+4
+ 170 00b4 38EE278A 		vadd.f32	s16, s16, s15
+ 171              	.LVL20:
+  50:Lib/compute/fast_sin.h ****     }
+ 172              		.loc 2 50 22 discriminator 2 view .LVU42
+ 173 00b8 EDE7     		b	.L5
+ 174              	.L12:
+ 175 00ba 00BF     		.align	2
+ 176              	.L11:
+ARM GAS  /tmp/ccHE7a1Q.s 			page 5
+
+
+ 177 00bc 83F9A23E 		.word	1050868099
+ 178 00c0 DA0F4940 		.word	1078530010
+ 179              		.cfi_endproc
+ 180              	.LFE967:
+ 182              		.align	1
+ 183              		.global	_ZN13WaveGenerator14_update_statusEt
+ 184              		.syntax unified
+ 185              		.thumb
+ 186              		.thumb_func
+ 188              	_ZN13WaveGenerator14_update_statusEt:
+ 189              	.LVL21:
+ 190              	.LFB995:
+   1:Lib/compute/wave/wave_generator.cpp **** #include "wave_generator.hpp"
+   2:Lib/compute/wave/wave_generator.cpp **** 
+   3:Lib/compute/wave/wave_generator.cpp **** void WaveGenerator::_update_status(uint16_t delta_tick)
+   4:Lib/compute/wave/wave_generator.cpp **** {
+ 191              		.loc 1 4 1 is_stmt 1 view -0
+ 192              		.cfi_startproc
+ 193              		@ args = 0, pretend = 0, frame = 0
+ 194              		@ frame_needed = 0, uses_anonymous_args = 0
+ 195              		@ link register save eliminated.
+   5:Lib/compute/wave/wave_generator.cpp ****     // 周期开始时更新最新配置，避免运行过程中参数突变
+   6:Lib/compute/wave/wave_generator.cpp ****     if (_current_tick == 0)
+ 196              		.loc 1 6 5 view .LVU44
+ 197              		.loc 1 6 9 is_stmt 0 view .LVU45
+ 198 00c4 0388     		ldrh	r3, [r0]
+ 199              		.loc 1 6 5 view .LVU46
+ 200 00c6 3BB9     		cbnz	r3, .L14
+   7:Lib/compute/wave/wave_generator.cpp ****     {
+   8:Lib/compute/wave/wave_generator.cpp ****         _wave_type = _new_wave_type;      // 更新波形类型
+ 201              		.loc 1 8 9 is_stmt 1 view .LVU47
+ 202              		.loc 1 8 22 is_stmt 0 view .LVU48
+ 203 00c8 C269     		ldr	r2, [r0, #28]
+ 204              		.loc 1 8 20 view .LVU49
+ 205 00ca 8261     		str	r2, [r0, #24]
+   9:Lib/compute/wave/wave_generator.cpp ****         _period_tick = _new_period_tick;  // 更新周期
+ 206              		.loc 1 9 9 is_stmt 1 view .LVU50
+ 207              		.loc 1 9 24 is_stmt 0 view .LVU51
+ 208 00cc 8289     		ldrh	r2, [r0, #12]
+ 209              		.loc 1 9 22 view .LVU52
+ 210 00ce 4280     		strh	r2, [r0, #2]	@ movhi
+  10:Lib/compute/wave/wave_generator.cpp ****         _gain = _new_gain;                // 更新幅值
+ 211              		.loc 1 10 9 is_stmt 1 view .LVU53
+ 212              		.loc 1 10 17 is_stmt 0 view .LVU54
+ 213 00d0 0269     		ldr	r2, [r0, #16]	@ float
+ 214              		.loc 1 10 15 view .LVU55
+ 215 00d2 4260     		str	r2, [r0, #4]	@ float
+  11:Lib/compute/wave/wave_generator.cpp ****         _offset = _new_offset;            // 更新偏置
+ 216              		.loc 1 11 9 is_stmt 1 view .LVU56
+ 217              		.loc 1 11 19 is_stmt 0 view .LVU57
+ 218 00d4 4269     		ldr	r2, [r0, #20]	@ float
+ 219              		.loc 1 11 17 view .LVU58
+ 220 00d6 8260     		str	r2, [r0, #8]	@ float
+ 221              	.L14:
+  12:Lib/compute/wave/wave_generator.cpp ****     }
+  13:Lib/compute/wave/wave_generator.cpp **** 
+  14:Lib/compute/wave/wave_generator.cpp ****     // 更新当前计数，超过周期后重新开始
+ARM GAS  /tmp/ccHE7a1Q.s 			page 6
+
+
+  15:Lib/compute/wave/wave_generator.cpp ****     _current_tick = (_current_tick < _period_tick) ? ((_current_tick + delta_tick) % _period_tick) 
+ 222              		.loc 1 15 5 is_stmt 1 view .LVU59
+ 223              		.loc 1 15 38 is_stmt 0 view .LVU60
+ 224 00d8 4288     		ldrh	r2, [r0, #2]
+ 225              		.loc 1 15 19 view .LVU61
+ 226 00da 9342     		cmp	r3, r2
+ 227 00dc 07D2     		bcs	.L16
+ 228              		.loc 1 15 70 discriminator 1 view .LVU62
+ 229 00de 0B44     		add	r3, r3, r1
+ 230              		.loc 1 15 84 discriminator 1 view .LVU63
+ 231 00e0 93FBF2F1 		sdiv	r1, r3, r2
+ 232              	.LVL22:
+ 233              		.loc 1 15 84 discriminator 1 view .LVU64
+ 234 00e4 02FB1133 		mls	r3, r2, r1, r3
+ 235              		.loc 1 15 19 discriminator 1 view .LVU65
+ 236 00e8 9BB2     		uxth	r3, r3
+ 237              	.L15:
+ 238              		.loc 1 15 19 discriminator 4 view .LVU66
+ 239 00ea 0380     		strh	r3, [r0]	@ movhi
+  16:Lib/compute/wave/wave_generator.cpp **** }
+ 240              		.loc 1 16 1 view .LVU67
+ 241 00ec 7047     		bx	lr
+ 242              	.LVL23:
+ 243              	.L16:
+  15:Lib/compute/wave/wave_generator.cpp **** }
+ 244              		.loc 1 15 19 discriminator 2 view .LVU68
+ 245 00ee 0023     		movs	r3, #0
+ 246 00f0 FBE7     		b	.L15
+ 247              		.cfi_endproc
+ 248              	.LFE995:
+ 250              		.align	1
+ 251              		.global	_ZN13WaveGenerator19_generate_sine_waveEv
+ 252              		.syntax unified
+ 253              		.thumb
+ 254              		.thumb_func
+ 256              	_ZN13WaveGenerator19_generate_sine_waveEv:
+ 257              	.LVL24:
+ 258              	.LFB996:
+  17:Lib/compute/wave/wave_generator.cpp **** 
+  18:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::_generate_sine_wave(void) // 正弦波计算
+  19:Lib/compute/wave/wave_generator.cpp **** {
+ 259              		.loc 1 19 1 is_stmt 1 view -0
+ 260              		.cfi_startproc
+ 261              		@ args = 0, pretend = 0, frame = 0
+ 262              		@ frame_needed = 0, uses_anonymous_args = 0
+ 263              		.loc 1 19 1 is_stmt 0 view .LVU70
+ 264 00f2 10B5     		push	{r4, lr}
+ 265              		.cfi_def_cfa_offset 8
+ 266              		.cfi_offset 4, -8
+ 267              		.cfi_offset 14, -4
+ 268 00f4 2DED028B 		vpush.64	{d8}
+ 269              		.cfi_def_cfa_offset 16
+ 270              		.cfi_offset 80, -16
+ 271              		.cfi_offset 81, -12
+ 272 00f8 0446     		mov	r4, r0
+  20:Lib/compute/wave/wave_generator.cpp ****     // 正弦波公式：y = A*sin(wt)+offset
+  21:Lib/compute/wave/wave_generator.cpp ****     float ret_val = _gain * fast_sin(_current_tick * M_2PI / _period_tick) + _offset;
+ARM GAS  /tmp/ccHE7a1Q.s 			page 7
+
+
+ 273              		.loc 1 21 5 is_stmt 1 view .LVU71
+ 274              		.loc 1 21 21 is_stmt 0 view .LVU72
+ 275 00fa 90ED018A 		vldr.32	s16, [r0, #4]
+ 276              		.loc 1 21 38 view .LVU73
+ 277 00fe 0388     		ldrh	r3, [r0]
+ 278 0100 07EE903A 		vmov	s15, r3	@ int
+ 279              		.loc 1 21 52 view .LVU74
+ 280 0104 F8EEE77A 		vcvt.f32.s32	s15, s15
+ 281 0108 9FED0A7A 		vldr.32	s14, .L19
+ 282 010c 67EE877A 		vmul.f32	s15, s15, s14
+ 283              		.loc 1 21 62 view .LVU75
+ 284 0110 4388     		ldrh	r3, [r0, #2]
+ 285 0112 00EE103A 		vmov	s0, r3	@ int
+ 286              		.loc 1 21 37 view .LVU76
+ 287 0116 B8EEC00A 		vcvt.f32.s32	s0, s0
+ 288 011a 87EE800A 		vdiv.f32	s0, s15, s0
+ 289 011e FFF79DFF 		bl	fast_sin
+ 290              	.LVL25:
+ 291              		.loc 1 21 27 discriminator 1 view .LVU77
+ 292 0122 28EE008A 		vmul.f32	s16, s16, s0
+ 293              		.loc 1 21 78 discriminator 1 view .LVU78
+ 294 0126 94ED020A 		vldr.32	s0, [r4, #8]
+ 295              	.LVL26:
+  22:Lib/compute/wave/wave_generator.cpp **** 
+  23:Lib/compute/wave/wave_generator.cpp ****     return ret_val;
+ 296              		.loc 1 23 5 is_stmt 1 view .LVU79
+  24:Lib/compute/wave/wave_generator.cpp **** }
+ 297              		.loc 1 24 1 is_stmt 0 view .LVU80
+ 298 012a 38EE000A 		vadd.f32	s0, s16, s0
+ 299              	.LVL27:
+ 300              		.loc 1 24 1 view .LVU81
+ 301 012e BDEC028B 		vldm	sp!, {d8}
+ 302              		.cfi_restore 80
+ 303              		.cfi_restore 81
+ 304              		.cfi_def_cfa_offset 8
+ 305 0132 10BD     		pop	{r4, pc}
+ 306              	.LVL28:
+ 307              	.L20:
+ 308              		.loc 1 24 1 view .LVU82
+ 309              		.align	2
+ 310              	.L19:
+ 311 0134 DB0FC940 		.word	1086918619
+ 312              		.cfi_endproc
+ 313              	.LFE996:
+ 315              		.align	1
+ 316              		.global	_ZN13WaveGenerator21_generate_square_waveEv
+ 317              		.syntax unified
+ 318              		.thumb
+ 319              		.thumb_func
+ 321              	_ZN13WaveGenerator21_generate_square_waveEv:
+ 322              	.LVL29:
+ 323              	.LFB997:
+  25:Lib/compute/wave/wave_generator.cpp **** 
+  26:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::_generate_square_wave(void) // 方波计算
+  27:Lib/compute/wave/wave_generator.cpp **** {
+ 324              		.loc 1 27 1 is_stmt 1 view -0
+ 325              		.cfi_startproc
+ARM GAS  /tmp/ccHE7a1Q.s 			page 8
+
+
+ 326              		@ args = 0, pretend = 0, frame = 0
+ 327              		@ frame_needed = 0, uses_anonymous_args = 0
+ 328              		@ link register save eliminated.
+  28:Lib/compute/wave/wave_generator.cpp ****     float ret_val;
+ 329              		.loc 1 28 5 view .LVU84
+  29:Lib/compute/wave/wave_generator.cpp **** 
+  30:Lib/compute/wave/wave_generator.cpp ****     // 前半周期输出负幅值，后半周期输出正幅值
+  31:Lib/compute/wave/wave_generator.cpp ****     if (_current_tick < (_period_tick / 2))
+ 330              		.loc 1 31 5 view .LVU85
+ 331              		.loc 1 31 9 is_stmt 0 view .LVU86
+ 332 0138 0388     		ldrh	r3, [r0]
+ 333              		.loc 1 31 26 view .LVU87
+ 334 013a 4288     		ldrh	r2, [r0, #2]
+ 335              		.loc 1 31 5 view .LVU88
+ 336 013c B3EB520F 		cmp	r3, r2, lsr #1
+ 337 0140 06D2     		bcs	.L22
+  32:Lib/compute/wave/wave_generator.cpp ****     {
+  33:Lib/compute/wave/wave_generator.cpp ****         ret_val = -_gain + _offset;  // 方波低电平
+ 338              		.loc 1 33 9 is_stmt 1 view .LVU89
+ 339              		.loc 1 33 28 is_stmt 0 view .LVU90
+ 340 0142 90ED020A 		vldr.32	s0, [r0, #8]
+ 341              		.loc 1 33 20 view .LVU91
+ 342 0146 D0ED017A 		vldr.32	s15, [r0, #4]
+ 343              		.loc 1 33 17 view .LVU92
+ 344 014a 30EE670A 		vsub.f32	s0, s0, s15
+ 345              	.LVL30:
+ 346              		.loc 1 33 17 view .LVU93
+ 347 014e 7047     		bx	lr
+ 348              	.LVL31:
+ 349              	.L22:
+  34:Lib/compute/wave/wave_generator.cpp ****     }
+  35:Lib/compute/wave/wave_generator.cpp ****     else
+  36:Lib/compute/wave/wave_generator.cpp ****     {
+  37:Lib/compute/wave/wave_generator.cpp ****         ret_val = _gain + _offset;   // 方波高电平
+ 350              		.loc 1 37 9 is_stmt 1 view .LVU94
+ 351              		.loc 1 37 19 is_stmt 0 view .LVU95
+ 352 0150 90ED010A 		vldr.32	s0, [r0, #4]
+ 353              		.loc 1 37 27 view .LVU96
+ 354 0154 D0ED027A 		vldr.32	s15, [r0, #8]
+ 355              		.loc 1 37 17 view .LVU97
+ 356 0158 30EE270A 		vadd.f32	s0, s0, s15
+ 357              	.LVL32:
+  38:Lib/compute/wave/wave_generator.cpp ****     }
+  39:Lib/compute/wave/wave_generator.cpp **** 
+  40:Lib/compute/wave/wave_generator.cpp ****     return ret_val;
+ 358              		.loc 1 40 5 is_stmt 1 view .LVU98
+  41:Lib/compute/wave/wave_generator.cpp **** }
+ 359              		.loc 1 41 1 is_stmt 0 view .LVU99
+ 360 015c 7047     		bx	lr
+ 361              		.cfi_endproc
+ 362              	.LFE997:
+ 364              		.align	1
+ 365              		.global	_ZN13WaveGenerator23_generate_triangle_waveEv
+ 366              		.syntax unified
+ 367              		.thumb
+ 368              		.thumb_func
+ 370              	_ZN13WaveGenerator23_generate_triangle_waveEv:
+ARM GAS  /tmp/ccHE7a1Q.s 			page 9
+
+
+ 371              	.LVL33:
+ 372              	.LFB998:
+  42:Lib/compute/wave/wave_generator.cpp **** 
+  43:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::_generate_triangle_wave(void) // 三角波计算
+  44:Lib/compute/wave/wave_generator.cpp **** {
+ 373              		.loc 1 44 1 is_stmt 1 view -0
+ 374              		.cfi_startproc
+ 375              		@ args = 0, pretend = 0, frame = 0
+ 376              		@ frame_needed = 0, uses_anonymous_args = 0
+ 377              		@ link register save eliminated.
+  45:Lib/compute/wave/wave_generator.cpp ****     float ret_val;
+ 378              		.loc 1 45 5 view .LVU101
+  46:Lib/compute/wave/wave_generator.cpp **** 
+  47:Lib/compute/wave/wave_generator.cpp ****     // 前半周期上升，后半周期下降
+  48:Lib/compute/wave/wave_generator.cpp ****     if (_current_tick < (_period_tick / 2))
+ 379              		.loc 1 48 5 view .LVU102
+ 380              		.loc 1 48 9 is_stmt 0 view .LVU103
+ 381 015e 0388     		ldrh	r3, [r0]
+ 382              		.loc 1 48 26 view .LVU104
+ 383 0160 4288     		ldrh	r2, [r0, #2]
+ 384              		.loc 1 48 5 view .LVU105
+ 385 0162 B3EB520F 		cmp	r3, r2, lsr #1
+ 386 0166 1AD2     		bcs	.L25
+  49:Lib/compute/wave/wave_generator.cpp ****     {
+  50:Lib/compute/wave/wave_generator.cpp ****         ret_val = _gain * (4.0f * _current_tick / _period_tick - 1.0f) + _offset;  // 上升段
+ 387              		.loc 1 50 9 is_stmt 1 view .LVU106
+ 388              		.loc 1 50 19 is_stmt 0 view .LVU107
+ 389 0168 90ED010A 		vldr.32	s0, [r0, #4]
+ 390              		.loc 1 50 33 view .LVU108
+ 391 016c 07EE903A 		vmov	s15, r3	@ int
+ 392 0170 F8EEE77A 		vcvt.f32.s32	s15, s15
+ 393 0174 B1EE007A 		vmov.f32	s14, #4.0e+0
+ 394 0178 67EE877A 		vmul.f32	s15, s15, s14
+ 395              		.loc 1 50 49 view .LVU109
+ 396 017c 07EE102A 		vmov	s14, r2	@ int
+ 397 0180 B8EEC77A 		vcvt.f32.s32	s14, s14
+ 398 0184 C7EE876A 		vdiv.f32	s13, s15, s14
+ 399              		.loc 1 50 64 view .LVU110
+ 400 0188 F7EE007A 		vmov.f32	s15, #1.0e+0
+ 401 018c 76EEE77A 		vsub.f32	s15, s13, s15
+ 402              		.loc 1 50 25 view .LVU111
+ 403 0190 20EE270A 		vmul.f32	s0, s0, s15
+ 404              		.loc 1 50 74 view .LVU112
+ 405 0194 D0ED027A 		vldr.32	s15, [r0, #8]
+ 406              		.loc 1 50 17 view .LVU113
+ 407 0198 30EE270A 		vadd.f32	s0, s0, s15
+ 408              	.LVL34:
+ 409              		.loc 1 50 17 view .LVU114
+ 410 019c 7047     		bx	lr
+ 411              	.LVL35:
+ 412              	.L25:
+  51:Lib/compute/wave/wave_generator.cpp ****     }
+  52:Lib/compute/wave/wave_generator.cpp ****     else
+  53:Lib/compute/wave/wave_generator.cpp ****     {
+  54:Lib/compute/wave/wave_generator.cpp ****         ret_val = _gain * (4.0f * (_period_tick - _current_tick) / _period_tick - 1.0f) + _offset; 
+ 413              		.loc 1 54 9 is_stmt 1 view .LVU115
+ 414              		.loc 1 54 19 is_stmt 0 view .LVU116
+ARM GAS  /tmp/ccHE7a1Q.s 			page 10
+
+
+ 415 019e 90ED010A 		vldr.32	s0, [r0, #4]
+ 416              		.loc 1 54 49 view .LVU117
+ 417 01a2 D31A     		subs	r3, r2, r3
+ 418 01a4 07EE903A 		vmov	s15, r3	@ int
+ 419              		.loc 1 54 33 view .LVU118
+ 420 01a8 F8EEE77A 		vcvt.f32.s32	s15, s15
+ 421 01ac B1EE007A 		vmov.f32	s14, #4.0e+0
+ 422 01b0 67EE877A 		vmul.f32	s15, s15, s14
+ 423              		.loc 1 54 66 view .LVU119
+ 424 01b4 07EE102A 		vmov	s14, r2	@ int
+ 425 01b8 B8EEC77A 		vcvt.f32.s32	s14, s14
+ 426 01bc C7EE876A 		vdiv.f32	s13, s15, s14
+ 427              		.loc 1 54 81 view .LVU120
+ 428 01c0 F7EE007A 		vmov.f32	s15, #1.0e+0
+ 429 01c4 76EEE77A 		vsub.f32	s15, s13, s15
+ 430              		.loc 1 54 25 view .LVU121
+ 431 01c8 20EE270A 		vmul.f32	s0, s0, s15
+ 432              		.loc 1 54 91 view .LVU122
+ 433 01cc D0ED027A 		vldr.32	s15, [r0, #8]
+ 434              		.loc 1 54 17 view .LVU123
+ 435 01d0 30EE270A 		vadd.f32	s0, s0, s15
+ 436              	.LVL36:
+  55:Lib/compute/wave/wave_generator.cpp ****     }
+  56:Lib/compute/wave/wave_generator.cpp **** 
+  57:Lib/compute/wave/wave_generator.cpp ****     return ret_val;
+ 437              		.loc 1 57 5 is_stmt 1 view .LVU124
+  58:Lib/compute/wave/wave_generator.cpp **** }
+ 438              		.loc 1 58 1 is_stmt 0 view .LVU125
+ 439 01d4 7047     		bx	lr
+ 440              		.cfi_endproc
+ 441              	.LFE998:
+ 443              		.align	1
+ 444              		.global	_ZN13WaveGenerator23_generate_sawtooth_waveEv
+ 445              		.syntax unified
+ 446              		.thumb
+ 447              		.thumb_func
+ 449              	_ZN13WaveGenerator23_generate_sawtooth_waveEv:
+ 450              	.LVL37:
+ 451              	.LFB999:
+  59:Lib/compute/wave/wave_generator.cpp **** 
+  60:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::_generate_sawtooth_wave(void) // 锯齿波计算
+  61:Lib/compute/wave/wave_generator.cpp **** {
+ 452              		.loc 1 61 1 is_stmt 1 view -0
+ 453              		.cfi_startproc
+ 454              		@ args = 0, pretend = 0, frame = 0
+ 455              		@ frame_needed = 0, uses_anonymous_args = 0
+ 456              		@ link register save eliminated.
+  62:Lib/compute/wave/wave_generator.cpp ****     // 锯齿波从 -gain 线性变化到 gain
+  63:Lib/compute/wave/wave_generator.cpp ****     float ret_val = _gain * (2.0f * _current_tick / _period_tick - 1.0f) + _offset;
+ 457              		.loc 1 63 5 view .LVU127
+ 458              		.loc 1 63 21 is_stmt 0 view .LVU128
+ 459 01d6 90ED010A 		vldr.32	s0, [r0, #4]
+ 460              		.loc 1 63 37 view .LVU129
+ 461 01da 0388     		ldrh	r3, [r0]
+ 462 01dc 07EE903A 		vmov	s15, r3	@ int
+ 463              		.loc 1 63 35 view .LVU130
+ 464 01e0 F8EEE77A 		vcvt.f32.s32	s15, s15
+ARM GAS  /tmp/ccHE7a1Q.s 			page 11
+
+
+ 465 01e4 77EEA77A 		vadd.f32	s15, s15, s15
+ 466              		.loc 1 63 53 view .LVU131
+ 467 01e8 4388     		ldrh	r3, [r0, #2]
+ 468 01ea 06EE903A 		vmov	s13, r3	@ int
+ 469              		.loc 1 63 51 view .LVU132
+ 470 01ee F8EEE66A 		vcvt.f32.s32	s13, s13
+ 471 01f2 87EEA67A 		vdiv.f32	s14, s15, s13
+ 472              		.loc 1 63 66 view .LVU133
+ 473 01f6 F7EE007A 		vmov.f32	s15, #1.0e+0
+ 474 01fa 77EE677A 		vsub.f32	s15, s14, s15
+ 475              		.loc 1 63 27 view .LVU134
+ 476 01fe 60EE277A 		vmul.f32	s15, s0, s15
+ 477              		.loc 1 63 76 view .LVU135
+ 478 0202 90ED020A 		vldr.32	s0, [r0, #8]
+ 479              	.LVL38:
+  64:Lib/compute/wave/wave_generator.cpp **** 
+  65:Lib/compute/wave/wave_generator.cpp ****     return ret_val;
+ 480              		.loc 1 65 5 is_stmt 1 view .LVU136
+  66:Lib/compute/wave/wave_generator.cpp **** }
+ 481              		.loc 1 66 1 is_stmt 0 view .LVU137
+ 482 0206 37EE800A 		vadd.f32	s0, s15, s0
+ 483              	.LVL39:
+ 484              		.loc 1 66 1 view .LVU138
+ 485 020a 7047     		bx	lr
+ 486              		.cfi_endproc
+ 487              	.LFE999:
+ 489              		.align	1
+ 490              		.global	_ZN13WaveGenerator19_generate_step_waveEv
+ 491              		.syntax unified
+ 492              		.thumb
+ 493              		.thumb_func
+ 495              	_ZN13WaveGenerator19_generate_step_waveEv:
+ 496              	.LVL40:
+ 497              	.LFB1000:
+  67:Lib/compute/wave/wave_generator.cpp **** 
+  68:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::_generate_step_wave(void) // 阶梯波计算
+  69:Lib/compute/wave/wave_generator.cpp **** {
+ 498              		.loc 1 69 1 is_stmt 1 view -0
+ 499              		.cfi_startproc
+ 500              		@ args = 0, pretend = 0, frame = 0
+ 501              		@ frame_needed = 0, uses_anonymous_args = 0
+ 502              		@ link register save eliminated.
+  70:Lib/compute/wave/wave_generator.cpp ****     // 没有配置阶梯表时输出0
+  71:Lib/compute/wave/wave_generator.cpp ****     if (_step_table == nullptr || _step_table_size == 0)
+ 503              		.loc 1 71 5 view .LVU140
+ 504              		.loc 1 71 9 is_stmt 0 view .LVU141
+ 505 020c 036A     		ldr	r3, [r0, #32]
+ 506              		.loc 1 71 5 view .LVU142
+ 507 020e ABB1     		cbz	r3, .L30
+ 508              		.loc 1 71 35 discriminator 1 view .LVU143
+ 509 0210 828C     		ldrh	r2, [r0, #36]
+ 510              		.loc 1 71 32 discriminator 1 view .LVU144
+ 511 0212 B2B1     		cbz	r2, .L31
+  72:Lib/compute/wave/wave_generator.cpp ****     {
+  73:Lib/compute/wave/wave_generator.cpp ****         return 0.0f;
+  74:Lib/compute/wave/wave_generator.cpp ****     }
+  75:Lib/compute/wave/wave_generator.cpp **** 
+ARM GAS  /tmp/ccHE7a1Q.s 			page 12
+
+
+  76:Lib/compute/wave/wave_generator.cpp ****     // 根据当前周期位置计算查表索引
+  77:Lib/compute/wave/wave_generator.cpp ****     int index = _current_tick / (_period_tick / _step_table_size);
+ 512              		.loc 1 77 5 is_stmt 1 view .LVU145
+ 513              		.loc 1 77 17 is_stmt 0 view .LVU146
+ 514 0214 0188     		ldrh	r1, [r0]
+ 515              		.loc 1 77 34 view .LVU147
+ 516 0216 B0F802C0 		ldrh	ip, [r0, #2]
+ 517              		.loc 1 77 47 view .LVU148
+ 518 021a BCFBF2F2 		udiv	r2, ip, r2
+ 519              		.loc 1 77 31 view .LVU149
+ 520 021e B1FBF2F2 		udiv	r2, r1, r2
+ 521              	.LVL41:
+  78:Lib/compute/wave/wave_generator.cpp **** 
+  79:Lib/compute/wave/wave_generator.cpp ****     return _gain * _step_table[index] + _offset;  // 输出阶梯波
+ 522              		.loc 1 79 5 is_stmt 1 view .LVU150
+ 523              		.loc 1 79 12 is_stmt 0 view .LVU151
+ 524 0222 90ED010A 		vldr.32	s0, [r0, #4]
+ 525              		.loc 1 79 37 view .LVU152
+ 526 0226 03EB8203 		add	r3, r3, r2, lsl #2
+ 527 022a D3ED007A 		vldr.32	s15, [r3]
+ 528              		.loc 1 79 18 view .LVU153
+ 529 022e 20EE270A 		vmul.f32	s0, s0, s15
+ 530              		.loc 1 79 41 view .LVU154
+ 531 0232 D0ED027A 		vldr.32	s15, [r0, #8]
+ 532 0236 30EE270A 		vadd.f32	s0, s0, s15
+ 533 023a 7047     		bx	lr
+ 534              	.LVL42:
+ 535              	.L30:
+  73:Lib/compute/wave/wave_generator.cpp ****     }
+ 536              		.loc 1 73 16 view .LVU155
+ 537 023c 9FED020A 		vldr.32	s0, .L32
+ 538 0240 7047     		bx	lr
+ 539              	.L31:
+ 540 0242 9FED010A 		vldr.32	s0, .L32
+  80:Lib/compute/wave/wave_generator.cpp **** }
+ 541              		.loc 1 80 1 view .LVU156
+ 542 0246 7047     		bx	lr
+ 543              	.L33:
+ 544              		.align	2
+ 545              	.L32:
+ 546 0248 00000000 		.word	0
+ 547              		.cfi_endproc
+ 548              	.LFE1000:
+ 550              		.align	1
+ 551              		.global	_ZN13WaveGenerator20_generate_const_waveEv
+ 552              		.syntax unified
+ 553              		.thumb
+ 554              		.thumb_func
+ 556              	_ZN13WaveGenerator20_generate_const_waveEv:
+ 557              	.LVL43:
+ 558              	.LFB1001:
+  81:Lib/compute/wave/wave_generator.cpp **** 
+  82:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::_generate_const_wave(void) // 恒定值计算
+  83:Lib/compute/wave/wave_generator.cpp **** {
+ 559              		.loc 1 83 1 is_stmt 1 view -0
+ 560              		.cfi_startproc
+ 561              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /tmp/ccHE7a1Q.s 			page 13
+
+
+ 562              		@ frame_needed = 0, uses_anonymous_args = 0
+ 563              		@ link register save eliminated.
+  84:Lib/compute/wave/wave_generator.cpp ****     return _gain;  // 恒定输出幅值
+ 564              		.loc 1 84 5 view .LVU158
+  85:Lib/compute/wave/wave_generator.cpp **** }
+ 565              		.loc 1 85 1 is_stmt 0 view .LVU159
+ 566 024c 90ED010A 		vldr.32	s0, [r0, #4]
+ 567 0250 7047     		bx	lr
+ 568              		.cfi_endproc
+ 569              	.LFE1001:
+ 571              		.align	1
+ 572              		.global	_ZN13WaveGenerator4nextEt
+ 573              		.syntax unified
+ 574              		.thumb
+ 575              		.thumb_func
+ 577              	_ZN13WaveGenerator4nextEt:
+ 578              	.LVL44:
+ 579              	.LFB1002:
+  86:Lib/compute/wave/wave_generator.cpp **** 
+  87:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::next(uint16_t delta_tick)
+  88:Lib/compute/wave/wave_generator.cpp **** {
+ 580              		.loc 1 88 1 is_stmt 1 view -0
+ 581              		.cfi_startproc
+ 582              		@ args = 0, pretend = 0, frame = 0
+ 583              		@ frame_needed = 0, uses_anonymous_args = 0
+ 584              		.loc 1 88 1 is_stmt 0 view .LVU161
+ 585 0252 10B5     		push	{r4, lr}
+ 586              		.cfi_def_cfa_offset 8
+ 587              		.cfi_offset 4, -8
+ 588              		.cfi_offset 14, -4
+ 589 0254 0446     		mov	r4, r0
+  89:Lib/compute/wave/wave_generator.cpp ****     float ret_val = 0.0f;
+ 590              		.loc 1 89 5 is_stmt 1 view .LVU162
+ 591              	.LVL45:
+  90:Lib/compute/wave/wave_generator.cpp **** 
+  91:Lib/compute/wave/wave_generator.cpp ****     _update_status(delta_tick);  // 更新当前波形状态
+ 592              		.loc 1 91 5 view .LVU163
+ 593              		.loc 1 91 19 is_stmt 0 view .LVU164
+ 594 0256 FFF7FEFF 		bl	_ZN13WaveGenerator14_update_statusEt
+ 595              	.LVL46:
+  92:Lib/compute/wave/wave_generator.cpp **** 
+  93:Lib/compute/wave/wave_generator.cpp ****     // 根据当前波形类型生成对应输出
+  94:Lib/compute/wave/wave_generator.cpp ****     switch (_wave_type)
+ 596              		.loc 1 94 5 is_stmt 1 view .LVU165
+ 597              		.loc 1 94 13 is_stmt 0 view .LVU166
+ 598 025a A369     		ldr	r3, [r4, #24]
+ 599              		.loc 1 94 5 view .LVU167
+ 600 025c 013B     		subs	r3, r3, #1
+ 601 025e 052B     		cmp	r3, #5
+ 602 0260 1CD8     		bhi	.L44
+ 603 0262 DFE803F0 		tbb	[pc, r3]
+ 604              	.L38:
+ 605 0266 03       		.byte	(.L43-.L38)/2
+ 606 0267 07       		.byte	(.L42-.L38)/2
+ 607 0268 0B       		.byte	(.L41-.L38)/2
+ 608 0269 0F       		.byte	(.L40-.L38)/2
+ 609 026a 13       		.byte	(.L39-.L38)/2
+ARM GAS  /tmp/ccHE7a1Q.s 			page 14
+
+
+ 610 026b 17       		.byte	(.L37-.L38)/2
+ 611              		.p2align 1
+ 612              	.L43:
+  95:Lib/compute/wave/wave_generator.cpp ****     {
+  96:Lib/compute/wave/wave_generator.cpp ****     case WaveType::NONE:
+  97:Lib/compute/wave/wave_generator.cpp ****         ret_val = 0.0f;  // 无输出
+  98:Lib/compute/wave/wave_generator.cpp ****         break;
+  99:Lib/compute/wave/wave_generator.cpp **** 
+ 100:Lib/compute/wave/wave_generator.cpp ****     case WaveType::SINE:
+ 613              		.loc 1 100 5 is_stmt 1 view .LVU168
+ 101:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_sine_wave();  // 正弦波
+ 614              		.loc 1 101 9 view .LVU169
+ 615              		.loc 1 101 38 is_stmt 0 view .LVU170
+ 616 026c 2046     		mov	r0, r4
+ 617 026e FFF7FEFF 		bl	_ZN13WaveGenerator19_generate_sine_waveEv
+ 618              	.LVL47:
+ 102:Lib/compute/wave/wave_generator.cpp ****         break;
+ 619              		.loc 1 102 9 is_stmt 1 view .LVU171
+ 620              	.L35:
+ 103:Lib/compute/wave/wave_generator.cpp **** 
+ 104:Lib/compute/wave/wave_generator.cpp ****     case WaveType::SQUARE:
+ 105:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_square_wave();  // 方波
+ 106:Lib/compute/wave/wave_generator.cpp ****         break;
+ 107:Lib/compute/wave/wave_generator.cpp **** 
+ 108:Lib/compute/wave/wave_generator.cpp ****     case WaveType::TRIANGLE:
+ 109:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_triangle_wave();  // 三角波
+ 110:Lib/compute/wave/wave_generator.cpp ****         break;
+ 111:Lib/compute/wave/wave_generator.cpp **** 
+ 112:Lib/compute/wave/wave_generator.cpp ****     case WaveType::SAWTOOTH:
+ 113:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_sawtooth_wave();  // 锯齿波
+ 114:Lib/compute/wave/wave_generator.cpp ****         break;
+ 115:Lib/compute/wave/wave_generator.cpp **** 
+ 116:Lib/compute/wave/wave_generator.cpp ****     case WaveType::STEP:
+ 117:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_step_wave();  // 阶梯波
+ 118:Lib/compute/wave/wave_generator.cpp ****         break;
+ 119:Lib/compute/wave/wave_generator.cpp **** 
+ 120:Lib/compute/wave/wave_generator.cpp ****     case WaveType::CONST:
+ 121:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_const_wave();  // 恒定值
+ 122:Lib/compute/wave/wave_generator.cpp ****         break;
+ 123:Lib/compute/wave/wave_generator.cpp **** 
+ 124:Lib/compute/wave/wave_generator.cpp ****     default:
+ 125:Lib/compute/wave/wave_generator.cpp ****         ret_val = 0.0f;  // 异常类型默认输出0
+ 126:Lib/compute/wave/wave_generator.cpp ****         break;
+ 127:Lib/compute/wave/wave_generator.cpp ****     }
+ 128:Lib/compute/wave/wave_generator.cpp **** 
+ 129:Lib/compute/wave/wave_generator.cpp ****     return ret_val;
+ 130:Lib/compute/wave/wave_generator.cpp **** }...
+ 621              		.loc 1 130 1 is_stmt 0 view .LVU172
+ 622 0272 10BD     		pop	{r4, pc}
+ 623              	.LVL48:
+ 624              	.L42:
+ 104:Lib/compute/wave/wave_generator.cpp ****     case WaveType::SQUARE:
+ 625              		.loc 1 104 5 is_stmt 1 view .LVU173
+ 105:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_square_wave();  // 方波
+ 626              		.loc 1 105 9 view .LVU174
+ 105:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_square_wave();  // 方波
+ 627              		.loc 1 105 40 is_stmt 0 view .LVU175
+ARM GAS  /tmp/ccHE7a1Q.s 			page 15
+
+
+ 628 0274 2046     		mov	r0, r4
+ 629 0276 FFF7FEFF 		bl	_ZN13WaveGenerator21_generate_square_waveEv
+ 630              	.LVL49:
+ 106:Lib/compute/wave/wave_generator.cpp ****         break;
+ 631              		.loc 1 106 9 is_stmt 1 view .LVU176
+ 632 027a FAE7     		b	.L35
+ 633              	.LVL50:
+ 634              	.L41:
+ 108:Lib/compute/wave/wave_generator.cpp ****     case WaveType::TRIANGLE:
+ 635              		.loc 1 108 5 view .LVU177
+ 109:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_triangle_wave();  // 三角波
+ 636              		.loc 1 109 9 view .LVU178
+ 109:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_triangle_wave();  // 三角波
+ 637              		.loc 1 109 42 is_stmt 0 view .LVU179
+ 638 027c 2046     		mov	r0, r4
+ 639 027e FFF7FEFF 		bl	_ZN13WaveGenerator23_generate_triangle_waveEv
+ 640              	.LVL51:
+ 110:Lib/compute/wave/wave_generator.cpp ****         break;
+ 641              		.loc 1 110 9 is_stmt 1 view .LVU180
+ 642 0282 F6E7     		b	.L35
+ 643              	.LVL52:
+ 644              	.L40:
+ 112:Lib/compute/wave/wave_generator.cpp ****     case WaveType::SAWTOOTH:
+ 645              		.loc 1 112 5 view .LVU181
+ 113:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_sawtooth_wave();  // 锯齿波
+ 646              		.loc 1 113 9 view .LVU182
+ 113:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_sawtooth_wave();  // 锯齿波
+ 647              		.loc 1 113 42 is_stmt 0 view .LVU183
+ 648 0284 2046     		mov	r0, r4
+ 649 0286 FFF7FEFF 		bl	_ZN13WaveGenerator23_generate_sawtooth_waveEv
+ 650              	.LVL53:
+ 114:Lib/compute/wave/wave_generator.cpp ****         break;
+ 651              		.loc 1 114 9 is_stmt 1 view .LVU184
+ 652 028a F2E7     		b	.L35
+ 653              	.LVL54:
+ 654              	.L39:
+ 116:Lib/compute/wave/wave_generator.cpp ****     case WaveType::STEP:
+ 655              		.loc 1 116 5 view .LVU185
+ 117:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_step_wave();  // 阶梯波
+ 656              		.loc 1 117 9 view .LVU186
+ 117:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_step_wave();  // 阶梯波
+ 657              		.loc 1 117 38 is_stmt 0 view .LVU187
+ 658 028c 2046     		mov	r0, r4
+ 659 028e FFF7FEFF 		bl	_ZN13WaveGenerator19_generate_step_waveEv
+ 660              	.LVL55:
+ 118:Lib/compute/wave/wave_generator.cpp ****         break;
+ 661              		.loc 1 118 9 is_stmt 1 view .LVU188
+ 662 0292 EEE7     		b	.L35
+ 663              	.LVL56:
+ 664              	.L37:
+ 120:Lib/compute/wave/wave_generator.cpp ****     case WaveType::CONST:
+ 665              		.loc 1 120 5 view .LVU189
+ 121:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_const_wave();  // 恒定值
+ 666              		.loc 1 121 9 view .LVU190
+ 121:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_const_wave();  // 恒定值
+ 667              		.loc 1 121 39 is_stmt 0 view .LVU191
+ 668 0294 2046     		mov	r0, r4
+ARM GAS  /tmp/ccHE7a1Q.s 			page 16
+
+
+ 669 0296 FFF7FEFF 		bl	_ZN13WaveGenerator20_generate_const_waveEv
+ 670              	.LVL57:
+ 122:Lib/compute/wave/wave_generator.cpp ****         break;
+ 671              		.loc 1 122 9 is_stmt 1 view .LVU192
+ 672 029a EAE7     		b	.L35
+ 673              	.LVL58:
+ 674              	.L44:
+  94:Lib/compute/wave/wave_generator.cpp ****     switch (_wave_type)
+ 675              		.loc 1 94 5 is_stmt 0 view .LVU193
+ 676 029c 9FED010A 		vldr.32	s0, .L46
+ 129:Lib/compute/wave/wave_generator.cpp ****     return ret_val;
+ 677              		.loc 1 129 5 is_stmt 1 view .LVU194
+ 129:Lib/compute/wave/wave_generator.cpp ****     return ret_val;
+ 678              		.loc 1 129 12 is_stmt 0 view .LVU195
+ 679 02a0 E7E7     		b	.L35
+ 680              	.L47:
+ 681 02a2 00BF     		.align	2
+ 682              	.L46:
+ 683 02a4 00000000 		.word	0
+ 684              		.cfi_endproc
+ 685              	.LFE1002:
+ 687              	.Letext0:
+ 688              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 689              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 690              		.file 5 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+ 691              		.file 6 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
+ 692              		.file 7 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
+ 693              		.file 8 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
+ 694              		.file 9 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
+ 695              		.file 10 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
+ 696              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
+ 697              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
+ 698              		.file 13 "Lib/compute/wave/wave_generator.hpp"
+ARM GAS  /tmp/ccHE7a1Q.s 			page 17
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 wave_generator.cpp
+     /tmp/ccHE7a1Q.s:20     .text:00000000 $t
+     /tmp/ccHE7a1Q.s:25     .text:00000000 f1
+     /tmp/ccHE7a1Q.s:86     .text:00000044 $d
+     /tmp/ccHE7a1Q.s:95     .text:0000005c $t
+     /tmp/ccHE7a1Q.s:100    .text:0000005c fast_sin
+     /tmp/ccHE7a1Q.s:177    .text:000000bc $d
+     /tmp/ccHE7a1Q.s:182    .text:000000c4 $t
+     /tmp/ccHE7a1Q.s:188    .text:000000c4 _ZN13WaveGenerator14_update_statusEt
+     /tmp/ccHE7a1Q.s:256    .text:000000f2 _ZN13WaveGenerator19_generate_sine_waveEv
+     /tmp/ccHE7a1Q.s:311    .text:00000134 $d
+     /tmp/ccHE7a1Q.s:315    .text:00000138 $t
+     /tmp/ccHE7a1Q.s:321    .text:00000138 _ZN13WaveGenerator21_generate_square_waveEv
+     /tmp/ccHE7a1Q.s:370    .text:0000015e _ZN13WaveGenerator23_generate_triangle_waveEv
+     /tmp/ccHE7a1Q.s:449    .text:000001d6 _ZN13WaveGenerator23_generate_sawtooth_waveEv
+     /tmp/ccHE7a1Q.s:495    .text:0000020c _ZN13WaveGenerator19_generate_step_waveEv
+     /tmp/ccHE7a1Q.s:546    .text:00000248 $d
+     /tmp/ccHE7a1Q.s:550    .text:0000024c $t
+     /tmp/ccHE7a1Q.s:556    .text:0000024c _ZN13WaveGenerator20_generate_const_waveEv
+     /tmp/ccHE7a1Q.s:577    .text:00000252 _ZN13WaveGenerator4nextEt
+     /tmp/ccHE7a1Q.s:605    .text:00000266 $d
+     /tmp/ccHE7a1Q.s:611    .text:0000026c $t
+     /tmp/ccHE7a1Q.s:683    .text:000002a4 $d
+
+NO UNDEFINED SYMBOLS

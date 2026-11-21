@@ -1,0 +1,638 @@
+ARM GAS  /tmp/ccoChOG2.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"Task_Test.cpp"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "My_Top/Task/Task_Test.cpp"
+  20              		.section	.rodata.str1.4,"aMS",%progbits,1
+  21              		.align	2
+  22              	.LC0:
+  23 0000 E58E86E5 		.ascii	"\345\216\206\345\217\262\346\234\200\344\275\216\346"
+  23      8FB2E69C 
+  23      80E4BD8E 
+  23      E6
+  24 000d A088E589 		.ascii	"\240\210\345\211\251\344\275\231 Sys:%d VofaRx:%d C"
+  24      A9E4BD99 
+  24      20537973 
+  24      3A256420 
+  24      566F6661 
+  25 0028 4C493A25 		.ascii	"LI:%d Can:%d Pub:%d VofaTx:%d \350\207\252\345\267\261"
+  25      64204361 
+  25      6E3A2564 
+  25      20507562 
+  25      3A256420 
+  26 004c 3A256420 		.ascii	":%d \345\240\206\345\211\251\344\275\231:%d / %d\015"
+  26      E5A086E5 
+  26      89A9E4BD 
+  26      993A2564 
+  26      202F2025 
+  27 0062 0A00     		.ascii	"\012\000"
+  28              		.text
+  29              		.align	1
+  30              		.global	_Z8look_memv
+  31              		.syntax unified
+  32              		.thumb
+  33              		.thumb_func
+  35              	_Z8look_memv:
+  36              	.LFB1378:
+   1:My_Top/Task/Task_Test.cpp **** 
+   2:My_Top/Task/Task_Test.cpp **** #include "FreeRTOS.h"
+   3:My_Top/Task/Task_Test.cpp **** #include "task.h"
+   4:My_Top/Task/Task_Test.cpp **** #include "MC_Serial.hpp"
+   5:My_Top/Task/Task_Test.cpp **** #include "My_Vofa.hpp"
+   6:My_Top/Task/Task_Test.cpp **** #include "uorb.hpp"
+   7:My_Top/Task/Task_Test.cpp **** #include "bsp.hpp"
+ARM GAS  /tmp/ccoChOG2.s 			page 2
+
+
+   8:My_Top/Task/Task_Test.cpp **** #include "FocMotor_ClosedLoop.hpp"
+   9:My_Top/Task/Task_Test.cpp **** #include "My_FM24V02A.hpp"
+  10:My_Top/Task/Task_Test.cpp **** 
+  11:My_Top/Task/Task_Test.cpp **** extern TaskHandle_t SystemInitHandle;
+  12:My_Top/Task/Task_Test.cpp **** extern TaskHandle_t TestHandle;
+  13:My_Top/Task/Task_Test.cpp **** extern TaskHandle_t Task_VofaRxHandle;
+  14:My_Top/Task/Task_Test.cpp **** extern TaskHandle_t DroneCANHandle;
+  15:My_Top/Task/Task_Test.cpp **** extern TaskHandle_t MotorPubHandle;
+  16:My_Top/Task/Task_Test.cpp **** extern TaskHandle_t CLIHandle;
+  17:My_Top/Task/Task_Test.cpp **** extern TaskHandle_t VofaTxHandle;
+  18:My_Top/Task/Task_Test.cpp **** 
+  19:My_Top/Task/Task_Test.cpp **** void look_mem(void)
+  20:My_Top/Task/Task_Test.cpp **** {
+  37              		.loc 1 20 1 view -0
+  38              		.cfi_startproc
+  39              		@ args = 0, pretend = 0, frame = 0
+  40              		@ frame_needed = 0, uses_anonymous_args = 0
+  41 0000 2DE9F047 		push	{r4, r5, r6, r7, r8, r9, r10, lr}
+  42              		.cfi_def_cfa_offset 32
+  43              		.cfi_offset 4, -32
+  44              		.cfi_offset 5, -28
+  45              		.cfi_offset 6, -24
+  46              		.cfi_offset 7, -20
+  47              		.cfi_offset 8, -16
+  48              		.cfi_offset 9, -12
+  49              		.cfi_offset 10, -8
+  50              		.cfi_offset 14, -4
+  51 0004 86B0     		sub	sp, sp, #24
+  52              		.cfi_def_cfa_offset 56
+  21:My_Top/Task/Task_Test.cpp ****     printf("历史最低栈剩余 Sys:%d VofaRx:%d CLI:%d Can:%d Pub:%d VofaTx:%d 自己:%d 堆剩�
+  53              		.loc 1 21 5 view .LVU1
+  54              		.loc 1 21 11 is_stmt 0 view .LVU2
+  55 0006 1B4B     		ldr	r3, .L3
+  56 0008 1868     		ldr	r0, [r3]
+  57 000a FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  58              	.LVL0:
+  59 000e 0446     		mov	r4, r0
+  60              		.loc 1 21 11 discriminator 1 view .LVU3
+  61 0010 194B     		ldr	r3, .L3+4
+  62 0012 1868     		ldr	r0, [r3]
+  63 0014 FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  64              	.LVL1:
+  65 0018 0546     		mov	r5, r0
+  66              		.loc 1 21 11 discriminator 2 view .LVU4
+  67 001a 184B     		ldr	r3, .L3+8
+  68 001c 1868     		ldr	r0, [r3]
+  69 001e FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  70              	.LVL2:
+  71 0022 0646     		mov	r6, r0
+  72              		.loc 1 21 11 discriminator 3 view .LVU5
+  73 0024 164B     		ldr	r3, .L3+12
+  74 0026 1868     		ldr	r0, [r3]
+  75 0028 FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  76              	.LVL3:
+  77 002c 0746     		mov	r7, r0
+  78              		.loc 1 21 11 discriminator 4 view .LVU6
+  79 002e 154B     		ldr	r3, .L3+16
+ARM GAS  /tmp/ccoChOG2.s 			page 3
+
+
+  80 0030 1868     		ldr	r0, [r3]
+  81 0032 FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  82              	.LVL4:
+  83 0036 8046     		mov	r8, r0
+  84              		.loc 1 21 11 discriminator 5 view .LVU7
+  85 0038 134B     		ldr	r3, .L3+20
+  86 003a 1868     		ldr	r0, [r3]
+  87 003c FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  88              	.LVL5:
+  89 0040 8146     		mov	r9, r0
+  90              		.loc 1 21 11 discriminator 6 view .LVU8
+  91 0042 0020     		movs	r0, #0
+  92 0044 FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  93              	.LVL6:
+  94 0048 8246     		mov	r10, r0
+  95              		.loc 1 21 11 discriminator 7 view .LVU9
+  96 004a FFF7FEFF 		bl	xPortGetFreeHeapSize
+  97              	.LVL7:
+  98              		.loc 1 21 11 discriminator 8 view .LVU10
+  99 004e 0F4B     		ldr	r3, .L3+24
+ 100 0050 0593     		str	r3, [sp, #20]
+ 101 0052 0490     		str	r0, [sp, #16]
+ 102 0054 CDF80CA0 		str	r10, [sp, #12]
+ 103 0058 CDF80890 		str	r9, [sp, #8]
+ 104 005c CDF80480 		str	r8, [sp, #4]
+ 105 0060 0097     		str	r7, [sp]
+ 106 0062 3346     		mov	r3, r6
+ 107 0064 2A46     		mov	r2, r5
+ 108 0066 2146     		mov	r1, r4
+ 109 0068 0948     		ldr	r0, .L3+28
+ 110 006a FFF7FEFF 		bl	printf_
+ 111              	.LVL8:
+  22:My_Top/Task/Task_Test.cpp ****            uxTaskGetStackHighWaterMark(SystemInitHandle),
+  23:My_Top/Task/Task_Test.cpp ****            uxTaskGetStackHighWaterMark(Task_VofaRxHandle),
+  24:My_Top/Task/Task_Test.cpp ****            uxTaskGetStackHighWaterMark(CLIHandle),
+  25:My_Top/Task/Task_Test.cpp ****            uxTaskGetStackHighWaterMark(DroneCANHandle),
+  26:My_Top/Task/Task_Test.cpp ****            uxTaskGetStackHighWaterMark(MotorPubHandle),
+  27:My_Top/Task/Task_Test.cpp ****            uxTaskGetStackHighWaterMark(VofaTxHandle),
+  28:My_Top/Task/Task_Test.cpp ****            uxTaskGetStackHighWaterMark(NULL), // 自己的任务栈
+  29:My_Top/Task/Task_Test.cpp ****            xPortGetFreeHeapSize(), configTOTAL_HEAP_SIZE);
+  30:My_Top/Task/Task_Test.cpp **** }
+ 112              		.loc 1 30 1 view .LVU11
+ 113 006e 06B0     		add	sp, sp, #24
+ 114              		.cfi_def_cfa_offset 32
+ 115              		@ sp needed
+ 116 0070 BDE8F087 		pop	{r4, r5, r6, r7, r8, r9, r10, pc}
+ 117              	.L4:
+ 118              		.align	2
+ 119              	.L3:
+ 120 0074 00000000 		.word	SystemInitHandle
+ 121 0078 00000000 		.word	Task_VofaRxHandle
+ 122 007c 00000000 		.word	CLIHandle
+ 123 0080 00000000 		.word	DroneCANHandle
+ 124 0084 00000000 		.word	MotorPubHandle
+ 125 0088 00000000 		.word	VofaTxHandle
+ 126 008c 80380100 		.word	80000
+ 127 0090 00000000 		.word	.LC0
+ARM GAS  /tmp/ccoChOG2.s 			page 4
+
+
+ 128              		.cfi_endproc
+ 129              	.LFE1378:
+ 131              		.align	1
+ 132              		.global	_Z9test_lajiv
+ 133              		.syntax unified
+ 134              		.thumb
+ 135              		.thumb_func
+ 137              	_Z9test_lajiv:
+ 138              	.LFB1379:
+  31:My_Top/Task/Task_Test.cpp **** 
+  32:My_Top/Task/Task_Test.cpp **** uint8_t add[]= {0x22,0x01,0x02,0x03,0x04,0x05,0x06,0x07,0x08,0x09,0x0a,0x0d,0x10,0x11,0x12,0x16,0x7
+  33:My_Top/Task/Task_Test.cpp **** uint8_t data_tx[]= {0x00,0x00,0x80,0xff,0x03,0x00,0x07,0x00,0x00,0xa5,0xa5,0x88,0x00,0xaC,0x02,0x08
+  34:My_Top/Task/Task_Test.cpp **** 
+  35:My_Top/Task/Task_Test.cpp **** uint8_t len = sizeof(data_tx)/sizeof(data_tx[0]);
+  36:My_Top/Task/Task_Test.cpp **** uint8_t data_rx1[20], data_rx2[20], data_rx3[20], data_rx4[20],data_rx5[20];
+  37:My_Top/Task/Task_Test.cpp **** 
+  38:My_Top/Task/Task_Test.cpp **** float DR1 = 0.1;//0.92极限
+  39:My_Top/Task/Task_Test.cpp **** float DR2 = 0.3;//0.47
+  40:My_Top/Task/Task_Test.cpp **** float DR3 = 0.8;//0.45
+  41:My_Top/Task/Task_Test.cpp **** float ARR = 5250;
+  42:My_Top/Task/Task_Test.cpp **** void test_laji()
+  43:My_Top/Task/Task_Test.cpp **** {
+ 139              		.loc 1 43 1 is_stmt 1 view -0
+ 140              		.cfi_startproc
+ 141              		@ args = 0, pretend = 0, frame = 0
+ 142              		@ frame_needed = 0, uses_anonymous_args = 0
+ 143 0094 10B5     		push	{r4, lr}
+ 144              		.cfi_def_cfa_offset 8
+ 145              		.cfi_offset 4, -8
+ 146              		.cfi_offset 14, -4
+  44:My_Top/Task/Task_Test.cpp ****     vTaskDelay(pdMS_TO_TICKS(300));
+ 147              		.loc 1 44 5 view .LVU13
+ 148              		.loc 1 44 15 is_stmt 0 view .LVU14
+ 149 0096 4FF49670 		mov	r0, #300
+ 150 009a FFF7FEFF 		bl	vTaskDelay
+ 151              	.LVL9:
+  45:My_Top/Task/Task_Test.cpp **** 
+  46:My_Top/Task/Task_Test.cpp ****     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_11, GPIO_PIN_SET);
+ 152              		.loc 1 46 5 is_stmt 1 view .LVU15
+ 153              		.loc 1 46 22 is_stmt 0 view .LVU16
+ 154 009e 0122     		movs	r2, #1
+ 155 00a0 4FF40061 		mov	r1, #2048
+ 156 00a4 4FF09040 		mov	r0, #1207959552
+ 157 00a8 FFF7FEFF 		bl	HAL_GPIO_WritePin
+ 158              	.LVL10:
+  47:My_Top/Task/Task_Test.cpp ****     
+  48:My_Top/Task/Task_Test.cpp ****     __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, (uint16_t)(ARR*DR1));
+ 159              		.loc 1 48 5 is_stmt 1 view .LVU17
+ 160 00ac 274A     		ldr	r2, .L7
+ 161 00ae D2ED007A 		vldr.32	s15, [r2]
+ 162 00b2 92ED017A 		vldr.32	s14, [r2, #4]
+ 163 00b6 27EE877A 		vmul.f32	s14, s15, s14
+ 164 00ba 254C     		ldr	r4, .L7+4
+ 165 00bc 2168     		ldr	r1, [r4]
+ 166 00be BCEEC77A 		vcvt.u32.f32	s14, s14
+ 167 00c2 17EE103A 		vmov	r3, s14	@ int
+ 168 00c6 9BB2     		uxth	r3, r3
+ARM GAS  /tmp/ccoChOG2.s 			page 5
+
+
+ 169 00c8 4B63     		str	r3, [r1, #52]
+  49:My_Top/Task/Task_Test.cpp ****     __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_2, (uint16_t)(ARR*DR2));
+ 170              		.loc 1 49 5 view .LVU18
+ 171 00ca 92ED027A 		vldr.32	s14, [r2, #8]
+ 172 00ce 27EE877A 		vmul.f32	s14, s15, s14
+ 173 00d2 BCEEC77A 		vcvt.u32.f32	s14, s14
+ 174 00d6 17EE103A 		vmov	r3, s14	@ int
+ 175 00da 9BB2     		uxth	r3, r3
+ 176 00dc 8B63     		str	r3, [r1, #56]
+  50:My_Top/Task/Task_Test.cpp ****     __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_3, (uint16_t)(ARR*DR3));        
+ 177              		.loc 1 50 5 view .LVU19
+ 178 00de 92ED037A 		vldr.32	s14, [r2, #12]
+ 179 00e2 67EE877A 		vmul.f32	s15, s15, s14
+ 180 00e6 FCEEE77A 		vcvt.u32.f32	s15, s15
+ 181 00ea 17EE903A 		vmov	r3, s15	@ int
+ 182 00ee 9BB2     		uxth	r3, r3
+ 183 00f0 CB63     		str	r3, [r1, #60]
+  51:My_Top/Task/Task_Test.cpp **** 
+  52:My_Top/Task/Task_Test.cpp ****     HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1);
+ 184              		.loc 1 52 5 view .LVU20
+ 185              		.loc 1 52 22 is_stmt 0 view .LVU21
+ 186 00f2 0021     		movs	r1, #0
+ 187 00f4 2046     		mov	r0, r4
+ 188 00f6 FFF7FEFF 		bl	HAL_TIM_PWM_Start
+ 189              	.LVL11:
+  53:My_Top/Task/Task_Test.cpp ****     HAL_TIMEx_PWMN_Start(&htim1, TIM_CHANNEL_1);
+ 190              		.loc 1 53 5 is_stmt 1 view .LVU22
+ 191              		.loc 1 53 25 is_stmt 0 view .LVU23
+ 192 00fa 0021     		movs	r1, #0
+ 193 00fc 2046     		mov	r0, r4
+ 194 00fe FFF7FEFF 		bl	HAL_TIMEx_PWMN_Start
+ 195              	.LVL12:
+  54:My_Top/Task/Task_Test.cpp ****     HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_2);
+ 196              		.loc 1 54 5 is_stmt 1 view .LVU24
+ 197              		.loc 1 54 22 is_stmt 0 view .LVU25
+ 198 0102 0421     		movs	r1, #4
+ 199 0104 2046     		mov	r0, r4
+ 200 0106 FFF7FEFF 		bl	HAL_TIM_PWM_Start
+ 201              	.LVL13:
+  55:My_Top/Task/Task_Test.cpp ****     HAL_TIMEx_PWMN_Start(&htim1, TIM_CHANNEL_2);
+ 202              		.loc 1 55 5 is_stmt 1 view .LVU26
+ 203              		.loc 1 55 25 is_stmt 0 view .LVU27
+ 204 010a 0421     		movs	r1, #4
+ 205 010c 2046     		mov	r0, r4
+ 206 010e FFF7FEFF 		bl	HAL_TIMEx_PWMN_Start
+ 207              	.LVL14:
+  56:My_Top/Task/Task_Test.cpp ****     HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_3);
+ 208              		.loc 1 56 5 is_stmt 1 view .LVU28
+ 209              		.loc 1 56 22 is_stmt 0 view .LVU29
+ 210 0112 0821     		movs	r1, #8
+ 211 0114 2046     		mov	r0, r4
+ 212 0116 FFF7FEFF 		bl	HAL_TIM_PWM_Start
+ 213              	.LVL15:
+  57:My_Top/Task/Task_Test.cpp ****     HAL_TIMEx_PWMN_Start(&htim1, TIM_CHANNEL_3);
+ 214              		.loc 1 57 5 is_stmt 1 view .LVU30
+ 215              		.loc 1 57 25 is_stmt 0 view .LVU31
+ 216 011a 0821     		movs	r1, #8
+ARM GAS  /tmp/ccoChOG2.s 			page 6
+
+
+ 217 011c 2046     		mov	r0, r4
+ 218 011e FFF7FEFF 		bl	HAL_TIMEx_PWMN_Start
+ 219              	.LVL16:
+  58:My_Top/Task/Task_Test.cpp ****     __HAL_TIM_ENABLE(&htim1); // 使能定时器外设
+ 220              		.loc 1 58 5 is_stmt 1 view .LVU32
+ 221 0122 2268     		ldr	r2, [r4]
+ 222 0124 1368     		ldr	r3, [r2]
+ 223 0126 43F00103 		orr	r3, r3, #1
+ 224 012a 1360     		str	r3, [r2]
+  59:My_Top/Task/Task_Test.cpp **** 
+  60:My_Top/Task/Task_Test.cpp **** 
+  61:My_Top/Task/Task_Test.cpp ****     vTaskDelay(pdMS_TO_TICKS(100));
+ 225              		.loc 1 61 5 view .LVU33
+ 226              		.loc 1 61 15 is_stmt 0 view .LVU34
+ 227 012c 6420     		movs	r0, #100
+ 228 012e FFF7FEFF 		bl	vTaskDelay
+ 229              	.LVL17:
+  62:My_Top/Task/Task_Test.cpp ****     M1.Current_Auto_Calibration(true);
+ 230              		.loc 1 62 5 is_stmt 1 view .LVU35
+ 231              		.loc 1 62 32 is_stmt 0 view .LVU36
+ 232 0132 084C     		ldr	r4, .L7+8
+ 233 0134 0121     		movs	r1, #1
+ 234 0136 2046     		mov	r0, r4
+ 235 0138 FFF7FEFF 		bl	_ZN9FOC_Motor24Current_Auto_CalibrationEb
+ 236              	.LVL18:
+  63:My_Top/Task/Task_Test.cpp ****     vTaskDelay(pdMS_TO_TICKS(100));
+ 237              		.loc 1 63 5 is_stmt 1 view .LVU37
+ 238              		.loc 1 63 15 is_stmt 0 view .LVU38
+ 239 013c 6420     		movs	r0, #100
+ 240 013e FFF7FEFF 		bl	vTaskDelay
+ 241              	.LVL19:
+  64:My_Top/Task/Task_Test.cpp ****     M1.Current_Auto_Calibration(false);
+ 242              		.loc 1 64 5 is_stmt 1 view .LVU39
+ 243              		.loc 1 64 32 is_stmt 0 view .LVU40
+ 244 0142 0021     		movs	r1, #0
+ 245 0144 2046     		mov	r0, r4
+ 246 0146 FFF7FEFF 		bl	_ZN9FOC_Motor24Current_Auto_CalibrationEb
+ 247              	.LVL20:
+  65:My_Top/Task/Task_Test.cpp **** }
+ 248              		.loc 1 65 1 view .LVU41
+ 249 014a 10BD     		pop	{r4, pc}
+ 250              	.L8:
+ 251              		.align	2
+ 252              	.L7:
+ 253 014c 00000000 		.word	.LANCHOR0
+ 254 0150 00000000 		.word	htim1
+ 255 0154 00000000 		.word	M1
+ 256              		.cfi_endproc
+ 257              	.LFE1379:
+ 259              		.section	.rodata.str1.4
+ 260              		.align	2
+ 261              	.LC1:
+ 262 0064 312DE4BB 		.ascii	"1-\344\273\273\345\212\241\345\220\257\345\212\250\344"
+ 262      BBE58AA1 
+ 262      E590AFE5 
+ 262      8AA8E4
+ 263 0073 B8AD0D0A 		.ascii	"\270\255\015\012\000"
+ARM GAS  /tmp/ccoChOG2.s 			page 7
+
+
+ 263      00
+ 264              		.text
+ 265              		.align	1
+ 266              		.global	_Z9Task_TestPv
+ 267              		.syntax unified
+ 268              		.thumb
+ 269              		.thumb_func
+ 271              	_Z9Task_TestPv:
+ 272              	.LVL21:
+ 273              	.LFB1380:
+  66:My_Top/Task/Task_Test.cpp **** 
+  67:My_Top/Task/Task_Test.cpp **** HAL_StatusTypeDef ret1, ret2;
+  68:My_Top/Task/Task_Test.cpp **** 
+  69:My_Top/Task/Task_Test.cpp **** void Task_Test(void *argument)
+  70:My_Top/Task/Task_Test.cpp **** {
+ 274              		.loc 1 70 1 is_stmt 1 view -0
+ 275              		.cfi_startproc
+ 276              		@ Volatile: function does not return.
+ 277              		@ args = 0, pretend = 0, frame = 0
+ 278              		@ frame_needed = 0, uses_anonymous_args = 0
+ 279              		.loc 1 70 1 is_stmt 0 view .LVU43
+ 280 0158 80B5     		push	{r7, lr}
+ 281              		.cfi_def_cfa_offset 8
+ 282              		.cfi_offset 7, -8
+ 283              		.cfi_offset 14, -4
+  71:My_Top/Task/Task_Test.cpp ****     printf("1-任务启动中\r\n");
+ 284              		.loc 1 71 5 is_stmt 1 view .LVU44
+ 285              		.loc 1 71 11 is_stmt 0 view .LVU45
+ 286 015a 0F48     		ldr	r0, .L12
+ 287              	.LVL22:
+ 288              		.loc 1 71 11 view .LVU46
+ 289 015c FFF7FEFF 		bl	printf_
+ 290              	.LVL23:
+  72:My_Top/Task/Task_Test.cpp ****     ret1 = FM24V02A0.write(0x00, add, len); //写入多个寄存器
+ 291              		.loc 1 72 5 is_stmt 1 view .LVU47
+ 292              		.loc 1 72 27 is_stmt 0 view .LVU48
+ 293 0160 0E4D     		ldr	r5, .L12+4
+ 294 0162 0F4F     		ldr	r7, .L12+8
+ 295 0164 2B7C     		ldrb	r3, [r5, #16]	@ zero_extendqisi2
+ 296 0166 05F11402 		add	r2, r5, #20
+ 297 016a 0021     		movs	r1, #0
+ 298 016c 3846     		mov	r0, r7
+ 299 016e FFF7FEFF 		bl	_ZN11My_FM24V02A5writeEtPht
+ 300              	.LVL24:
+ 301              		.loc 1 72 10 discriminator 1 view .LVU49
+ 302 0172 0C4E     		ldr	r6, .L12+12
+ 303 0174 3446     		mov	r4, r6
+ 304 0176 04F8040B 		strb	r0, [r4], #4
+  73:My_Top/Task/Task_Test.cpp ****     vTaskDelay(pdMS_TO_TICKS(100));
+ 305              		.loc 1 73 5 is_stmt 1 view .LVU50
+ 306              		.loc 1 73 15 is_stmt 0 view .LVU51
+ 307 017a 6420     		movs	r0, #100
+ 308 017c FFF7FEFF 		bl	vTaskDelay
+ 309              	.LVL25:
+  74:My_Top/Task/Task_Test.cpp ****     ret2 = FM24V02A0.read(0x00, data_rx1, len); //读取多个寄存器
+ 310              		.loc 1 74 5 is_stmt 1 view .LVU52
+ 311              		.loc 1 74 26 is_stmt 0 view .LVU53
+ARM GAS  /tmp/ccoChOG2.s 			page 8
+
+
+ 312 0180 2B7C     		ldrb	r3, [r5, #16]	@ zero_extendqisi2
+ 313 0182 2246     		mov	r2, r4
+ 314 0184 0021     		movs	r1, #0
+ 315 0186 3846     		mov	r0, r7
+ 316 0188 FFF7FEFF 		bl	_ZN11My_FM24V02A4readEtPht
+ 317              	.LVL26:
+ 318              		.loc 1 74 10 discriminator 1 view .LVU54
+ 319 018c 3076     		strb	r0, [r6, #24]
+ 320              	.L10:
+  75:My_Top/Task/Task_Test.cpp ****     
+  76:My_Top/Task/Task_Test.cpp **** 
+  77:My_Top/Task/Task_Test.cpp ****     // test_laji();
+  78:My_Top/Task/Task_Test.cpp ****     while (1)
+ 321              		.loc 1 78 5 is_stmt 1 view .LVU55
+  79:My_Top/Task/Task_Test.cpp ****     {
+  80:My_Top/Task/Task_Test.cpp ****         
+  81:My_Top/Task/Task_Test.cpp ****         // printf("laji:%d\r\n",M1.laji);     
+  82:My_Top/Task/Task_Test.cpp ****         // M1.laji++;
+  83:My_Top/Task/Task_Test.cpp ****         vTaskDelay(pdMS_TO_TICKS(500));
+ 322              		.loc 1 83 9 discriminator 1 view .LVU56
+ 323              		.loc 1 83 19 is_stmt 0 discriminator 1 view .LVU57
+ 324 018e 4FF4FA70 		mov	r0, #500
+ 325 0192 FFF7FEFF 		bl	vTaskDelay
+ 326              	.LVL27:
+  78:My_Top/Task/Task_Test.cpp ****     {
+ 327              		.loc 1 78 5 is_stmt 1 view .LVU58
+ 328 0196 FAE7     		b	.L10
+ 329              	.L13:
+ 330              		.align	2
+ 331              	.L12:
+ 332 0198 64000000 		.word	.LC1
+ 333 019c 00000000 		.word	.LANCHOR0
+ 334 01a0 00000000 		.word	FM24V02A0
+ 335 01a4 00000000 		.word	.LANCHOR1
+ 336              		.cfi_endproc
+ 337              	.LFE1380:
+ 339              		.global	ret2
+ 340              		.global	ret1
+ 341              		.global	ARR
+ 342              		.global	DR3
+ 343              		.global	DR2
+ 344              		.global	DR1
+ 345              		.global	data_rx5
+ 346              		.global	data_rx4
+ 347              		.global	data_rx3
+ 348              		.global	data_rx2
+ 349              		.global	data_rx1
+ 350              		.global	len
+ 351              		.global	data_tx
+ 352              		.global	add
+ 353              		.data
+ 354              		.align	2
+ 355              		.set	.LANCHOR0,. + 0
+ 358              	ARR:
+ 359 0000 0010A445 		.word	1168379904
+ 362              	DR1:
+ 363 0004 CDCCCC3D 		.word	1036831949
+ARM GAS  /tmp/ccoChOG2.s 			page 9
+
+
+ 366              	DR2:
+ 367 0008 9A99993E 		.word	1050253722
+ 370              	DR3:
+ 371 000c CDCC4C3F 		.word	1061997773
+ 374              	len:
+ 375 0010 11       		.byte	17
+ 376 0011 000000   		.space	3
+ 379              	add:
+ 380 0014 22010203 		.ascii	"\"\001\002\003\004\005\006\007\010\011\012\015\020\021"
+ 380      04050607 
+ 380      08090A0D 
+ 380      1011
+ 381 0022 121672   		.ascii	"\022\026r"
+ 382 0025 000000   		.space	3
+ 385              	data_tx:
+ 386 0028 000080FF 		.ascii	"\000\000\200\377\003\000\007\000\000\245\245\210\000"
+ 386      03000700 
+ 386      00A5A588 
+ 386      00
+ 387 0035 AC020800 		.ascii	"\254\002\010\000"
+ 388              		.bss
+ 389              		.align	2
+ 390              		.set	.LANCHOR1,. + 0
+ 393              	ret1:
+ 394 0000 00       		.space	1
+ 395 0001 000000   		.space	3
+ 398              	data_rx1:
+ 399 0004 00000000 		.space	20
+ 399      00000000 
+ 399      00000000 
+ 399      00000000 
+ 399      00000000 
+ 402              	ret2:
+ 403 0018 00       		.space	1
+ 404 0019 000000   		.space	3
+ 407              	data_rx5:
+ 408 001c 00000000 		.space	20
+ 408      00000000 
+ 408      00000000 
+ 408      00000000 
+ 408      00000000 
+ 411              	data_rx4:
+ 412 0030 00000000 		.space	20
+ 412      00000000 
+ 412      00000000 
+ 412      00000000 
+ 412      00000000 
+ 415              	data_rx3:
+ 416 0044 00000000 		.space	20
+ 416      00000000 
+ 416      00000000 
+ 416      00000000 
+ 416      00000000 
+ 419              	data_rx2:
+ 420 0058 00000000 		.space	20
+ 420      00000000 
+ 420      00000000 
+ARM GAS  /tmp/ccoChOG2.s 			page 10
+
+
+ 420      00000000 
+ 420      00000000 
+ 421              		.text
+ 422              	.Letext0:
+ 423              		.file 2 "/opt/arm-gnu-toolchain-14.2/lib/gcc/arm-none-eabi/14.2.1/include/stddef.h"
+ 424              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 425              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 426              		.file 5 "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h"
+ 427              		.file 6 "Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
+ 428              		.file 7 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 429              		.file 8 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
+ 430              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ 431              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
+ 432              		.file 11 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 433              		.file 12 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
+ 434              		.file 13 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
+ 435              		.file 14 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
+ 436              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+ 437              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
+ 438              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
+ 439              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
+ 440              		.file 19 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cstdlib"
+ 441              		.file 20 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
+ 442              		.file 21 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
+ 443              		.file 22 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/stdlib.h"
+ 444              		.file 23 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
+ 445              		.file 24 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
+ 446              		.file 25 "Lib/compute/ex_math.hpp"
+ 447              		.file 26 "My_Top/System/bsp.hpp"
+ 448              		.file 27 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/stdlib.h"
+ 449              		.file 28 "Lib/compute/pid/pid.hpp"
+ 450              		.file 29 "Lib/compute/pid/pll.hpp"
+ 451              		.file 30 "Lib/compute/pid/foc_math.hpp"
+ 452              		.file 31 "Lib/compute/pid/LQR.hpp"
+ 453              		.file 32 "My_Top/System/current_read.hpp"
+ 454              		.file 33 "My_Top/System/encoder.hpp"
+ 455              		.file 34 "Lib/compute/wave/wave_generator.hpp"
+ 456              		.file 35 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
+ 457              		.file 36 "My_Top/EEPROM/My_FM24V02A.hpp"
+ 458              		.file 37 "Core/Inc/tim.h"
+ 459              		.file 38 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h"
+ 460              		.file 39 "Lib/serial/printf.h"
+ 461              		.file 40 "Middlewares/Third_Party/FreeRTOS/Source/include/portable.h"
+ARM GAS  /tmp/ccoChOG2.s 			page 11
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 Task_Test.cpp
+     /tmp/ccoChOG2.s:21     .rodata.str1.4:00000000 $d
+     /tmp/ccoChOG2.s:29     .text:00000000 $t
+     /tmp/ccoChOG2.s:35     .text:00000000 _Z8look_memv
+     /tmp/ccoChOG2.s:120    .text:00000074 $d
+     /tmp/ccoChOG2.s:131    .text:00000094 $t
+     /tmp/ccoChOG2.s:137    .text:00000094 _Z9test_lajiv
+     /tmp/ccoChOG2.s:253    .text:0000014c $d
+     /tmp/ccoChOG2.s:265    .text:00000158 $t
+     /tmp/ccoChOG2.s:271    .text:00000158 _Z9Task_TestPv
+     /tmp/ccoChOG2.s:332    .text:00000198 $d
+     /tmp/ccoChOG2.s:402    .bss:00000018 ret2
+     /tmp/ccoChOG2.s:393    .bss:00000000 ret1
+     /tmp/ccoChOG2.s:358    .data:00000000 ARR
+     /tmp/ccoChOG2.s:370    .data:0000000c DR3
+     /tmp/ccoChOG2.s:366    .data:00000008 DR2
+     /tmp/ccoChOG2.s:362    .data:00000004 DR1
+     /tmp/ccoChOG2.s:407    .bss:0000001c data_rx5
+     /tmp/ccoChOG2.s:411    .bss:00000030 data_rx4
+     /tmp/ccoChOG2.s:415    .bss:00000044 data_rx3
+     /tmp/ccoChOG2.s:419    .bss:00000058 data_rx2
+     /tmp/ccoChOG2.s:398    .bss:00000004 data_rx1
+     /tmp/ccoChOG2.s:374    .data:00000010 len
+     /tmp/ccoChOG2.s:385    .data:00000028 data_tx
+     /tmp/ccoChOG2.s:379    .data:00000014 add
+     /tmp/ccoChOG2.s:354    .data:00000000 $d
+     /tmp/ccoChOG2.s:389    .bss:00000000 $d
+
+UNDEFINED SYMBOLS
+uxTaskGetStackHighWaterMark
+xPortGetFreeHeapSize
+printf_
+SystemInitHandle
+Task_VofaRxHandle
+CLIHandle
+DroneCANHandle
+MotorPubHandle
+VofaTxHandle
+vTaskDelay
+HAL_GPIO_WritePin
+HAL_TIM_PWM_Start
+HAL_TIMEx_PWMN_Start
+_ZN9FOC_Motor24Current_Auto_CalibrationEb
+htim1
+M1
+_ZN11My_FM24V02A5writeEtPht
+_ZN11My_FM24V02A4readEtPht
+FM24V02A0

@@ -1,0 +1,513 @@
+ARM GAS  /tmp/ccAlbaaD.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"dac.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "Core/Src/dac.c"
+  20              		.section	.text.MX_DAC1_Init,"ax",%progbits
+  21              		.align	1
+  22              		.global	MX_DAC1_Init
+  23              		.syntax unified
+  24              		.thumb
+  25              		.thumb_func
+  27              	MX_DAC1_Init:
+  28              	.LFB329:
+   1:Core/Src/dac.c **** /* USER CODE BEGIN Header */
+   2:Core/Src/dac.c **** /**
+   3:Core/Src/dac.c ****   ******************************************************************************
+   4:Core/Src/dac.c ****   * @file    dac.c
+   5:Core/Src/dac.c ****   * @brief   This file provides code for the configuration
+   6:Core/Src/dac.c ****   *          of the DAC instances.
+   7:Core/Src/dac.c ****   ******************************************************************************
+   8:Core/Src/dac.c ****   * @attention
+   9:Core/Src/dac.c ****   *
+  10:Core/Src/dac.c ****   * Copyright (c) 2026 STMicroelectronics.
+  11:Core/Src/dac.c ****   * All rights reserved.
+  12:Core/Src/dac.c ****   *
+  13:Core/Src/dac.c ****   * This software is licensed under terms that can be found in the LICENSE file
+  14:Core/Src/dac.c ****   * in the root directory of this software component.
+  15:Core/Src/dac.c ****   * If no LICENSE file comes with this software, it is provided AS-IS.
+  16:Core/Src/dac.c ****   *
+  17:Core/Src/dac.c ****   ******************************************************************************
+  18:Core/Src/dac.c ****   */
+  19:Core/Src/dac.c **** /* USER CODE END Header */
+  20:Core/Src/dac.c **** /* Includes ------------------------------------------------------------------*/
+  21:Core/Src/dac.c **** #include "dac.h"
+  22:Core/Src/dac.c **** 
+  23:Core/Src/dac.c **** /* USER CODE BEGIN 0 */
+  24:Core/Src/dac.c **** 
+  25:Core/Src/dac.c **** /* USER CODE END 0 */
+  26:Core/Src/dac.c **** 
+  27:Core/Src/dac.c **** DAC_HandleTypeDef hdac1;
+  28:Core/Src/dac.c **** 
+  29:Core/Src/dac.c **** /* DAC1 init function */
+  30:Core/Src/dac.c **** void MX_DAC1_Init(void)
+ARM GAS  /tmp/ccAlbaaD.s 			page 2
+
+
+  31:Core/Src/dac.c **** {
+  29              		.loc 1 31 1 view -0
+  30              		.cfi_startproc
+  31              		@ args = 0, pretend = 0, frame = 48
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+  33 0000 00B5     		push	{lr}
+  34              		.cfi_def_cfa_offset 4
+  35              		.cfi_offset 14, -4
+  36 0002 8DB0     		sub	sp, sp, #52
+  37              		.cfi_def_cfa_offset 56
+  32:Core/Src/dac.c **** 
+  33:Core/Src/dac.c ****   /* USER CODE BEGIN DAC1_Init 0 */
+  34:Core/Src/dac.c **** 
+  35:Core/Src/dac.c ****   /* USER CODE END DAC1_Init 0 */
+  36:Core/Src/dac.c **** 
+  37:Core/Src/dac.c ****   DAC_ChannelConfTypeDef sConfig = {0};
+  38              		.loc 1 37 3 view .LVU1
+  39              		.loc 1 37 26 is_stmt 0 view .LVU2
+  40 0004 3022     		movs	r2, #48
+  41 0006 0021     		movs	r1, #0
+  42 0008 6846     		mov	r0, sp
+  43 000a FFF7FEFF 		bl	memset
+  44              	.LVL0:
+  38:Core/Src/dac.c **** 
+  39:Core/Src/dac.c ****   /* USER CODE BEGIN DAC1_Init 1 */
+  40:Core/Src/dac.c **** 
+  41:Core/Src/dac.c ****   /* USER CODE END DAC1_Init 1 */
+  42:Core/Src/dac.c **** 
+  43:Core/Src/dac.c ****   /** DAC Initialization
+  44:Core/Src/dac.c ****   */
+  45:Core/Src/dac.c ****   hdac1.Instance = DAC1;
+  45              		.loc 1 45 3 is_stmt 1 view .LVU3
+  46              		.loc 1 45 18 is_stmt 0 view .LVU4
+  47 000e 1548     		ldr	r0, .L9
+  48 0010 154B     		ldr	r3, .L9+4
+  49 0012 0360     		str	r3, [r0]
+  46:Core/Src/dac.c ****   if (HAL_DAC_Init(&hdac1) != HAL_OK)
+  50              		.loc 1 46 3 is_stmt 1 view .LVU5
+  51              		.loc 1 46 7 is_stmt 0 view .LVU6
+  52 0014 FFF7FEFF 		bl	HAL_DAC_Init
+  53              	.LVL1:
+  54              		.loc 1 46 6 discriminator 1 view .LVU7
+  55 0018 D8B9     		cbnz	r0, .L6
+  56              	.L2:
+  47:Core/Src/dac.c ****   {
+  48:Core/Src/dac.c ****     Error_Handler();
+  49:Core/Src/dac.c ****   }
+  50:Core/Src/dac.c **** 
+  51:Core/Src/dac.c ****   /** DAC channel OUT1 config
+  52:Core/Src/dac.c ****   */
+  53:Core/Src/dac.c ****   sConfig.DAC_HighFrequency = DAC_HIGH_FREQUENCY_INTERFACE_MODE_AUTOMATIC;
+  57              		.loc 1 53 3 is_stmt 1 view .LVU8
+  58              		.loc 1 53 29 is_stmt 0 view .LVU9
+  59 001a 0223     		movs	r3, #2
+  60 001c 0093     		str	r3, [sp]
+  54:Core/Src/dac.c ****   sConfig.DAC_DMADoubleDataMode = DISABLE;
+  61              		.loc 1 54 3 is_stmt 1 view .LVU10
+ARM GAS  /tmp/ccAlbaaD.s 			page 3
+
+
+  62              		.loc 1 54 33 is_stmt 0 view .LVU11
+  63 001e 0022     		movs	r2, #0
+  64 0020 8DF80420 		strb	r2, [sp, #4]
+  55:Core/Src/dac.c ****   sConfig.DAC_SignedFormat = DISABLE;
+  65              		.loc 1 55 3 is_stmt 1 view .LVU12
+  66              		.loc 1 55 28 is_stmt 0 view .LVU13
+  67 0024 8DF80520 		strb	r2, [sp, #5]
+  56:Core/Src/dac.c ****   sConfig.DAC_SampleAndHold = DAC_SAMPLEANDHOLD_DISABLE;
+  68              		.loc 1 56 3 is_stmt 1 view .LVU14
+  69              		.loc 1 56 29 is_stmt 0 view .LVU15
+  70 0028 0292     		str	r2, [sp, #8]
+  57:Core/Src/dac.c ****   sConfig.DAC_Trigger = DAC_TRIGGER_NONE;
+  71              		.loc 1 57 3 is_stmt 1 view .LVU16
+  72              		.loc 1 57 23 is_stmt 0 view .LVU17
+  73 002a 0392     		str	r2, [sp, #12]
+  58:Core/Src/dac.c ****   sConfig.DAC_Trigger2 = DAC_TRIGGER_NONE;
+  74              		.loc 1 58 3 is_stmt 1 view .LVU18
+  75              		.loc 1 58 24 is_stmt 0 view .LVU19
+  76 002c 0492     		str	r2, [sp, #16]
+  59:Core/Src/dac.c ****   sConfig.DAC_OutputBuffer = DAC_OUTPUTBUFFER_ENABLE;
+  77              		.loc 1 59 3 is_stmt 1 view .LVU20
+  78              		.loc 1 59 28 is_stmt 0 view .LVU21
+  79 002e 0592     		str	r2, [sp, #20]
+  60:Core/Src/dac.c ****   sConfig.DAC_ConnectOnChipPeripheral = DAC_CHIPCONNECT_EXTERNAL;
+  80              		.loc 1 60 3 is_stmt 1 view .LVU22
+  81              		.loc 1 60 39 is_stmt 0 view .LVU23
+  82 0030 0123     		movs	r3, #1
+  83 0032 0693     		str	r3, [sp, #24]
+  61:Core/Src/dac.c ****   sConfig.DAC_UserTrimming = DAC_TRIMMING_FACTORY;
+  84              		.loc 1 61 3 is_stmt 1 view .LVU24
+  85              		.loc 1 61 28 is_stmt 0 view .LVU25
+  86 0034 0792     		str	r2, [sp, #28]
+  62:Core/Src/dac.c ****   if (HAL_DAC_ConfigChannel(&hdac1, &sConfig, DAC_CHANNEL_1) != HAL_OK)
+  87              		.loc 1 62 3 is_stmt 1 view .LVU26
+  88              		.loc 1 62 7 is_stmt 0 view .LVU27
+  89 0036 6946     		mov	r1, sp
+  90 0038 0A48     		ldr	r0, .L9
+  91 003a FFF7FEFF 		bl	HAL_DAC_ConfigChannel
+  92              	.LVL2:
+  93              		.loc 1 62 6 discriminator 1 view .LVU28
+  94 003e 58B9     		cbnz	r0, .L7
+  95              	.L3:
+  63:Core/Src/dac.c ****   {
+  64:Core/Src/dac.c ****     Error_Handler();
+  65:Core/Src/dac.c ****   }
+  66:Core/Src/dac.c **** 
+  67:Core/Src/dac.c ****   /** DAC channel OUT2 config
+  68:Core/Src/dac.c ****   */
+  69:Core/Src/dac.c ****   if (HAL_DAC_ConfigChannel(&hdac1, &sConfig, DAC_CHANNEL_2) != HAL_OK)
+  96              		.loc 1 69 3 is_stmt 1 view .LVU29
+  97              		.loc 1 69 7 is_stmt 0 view .LVU30
+  98 0040 1022     		movs	r2, #16
+  99 0042 6946     		mov	r1, sp
+ 100 0044 0748     		ldr	r0, .L9
+ 101 0046 FFF7FEFF 		bl	HAL_DAC_ConfigChannel
+ 102              	.LVL3:
+ 103              		.loc 1 69 6 discriminator 1 view .LVU31
+ARM GAS  /tmp/ccAlbaaD.s 			page 4
+
+
+ 104 004a 40B9     		cbnz	r0, .L8
+ 105              	.L1:
+  70:Core/Src/dac.c ****   {
+  71:Core/Src/dac.c ****     Error_Handler();
+  72:Core/Src/dac.c ****   }
+  73:Core/Src/dac.c ****   /* USER CODE BEGIN DAC1_Init 2 */
+  74:Core/Src/dac.c **** 
+  75:Core/Src/dac.c ****   /* USER CODE END DAC1_Init 2 */
+  76:Core/Src/dac.c **** 
+  77:Core/Src/dac.c **** }
+ 106              		.loc 1 77 1 view .LVU32
+ 107 004c 0DB0     		add	sp, sp, #52
+ 108              		.cfi_remember_state
+ 109              		.cfi_def_cfa_offset 4
+ 110              		@ sp needed
+ 111 004e 5DF804FB 		ldr	pc, [sp], #4
+ 112              	.L6:
+ 113              		.cfi_restore_state
+  48:Core/Src/dac.c ****   }
+ 114              		.loc 1 48 5 is_stmt 1 view .LVU33
+ 115 0052 FFF7FEFF 		bl	Error_Handler
+ 116              	.LVL4:
+ 117 0056 E0E7     		b	.L2
+ 118              	.L7:
+  64:Core/Src/dac.c ****   }
+ 119              		.loc 1 64 5 view .LVU34
+ 120 0058 FFF7FEFF 		bl	Error_Handler
+ 121              	.LVL5:
+ 122 005c F0E7     		b	.L3
+ 123              	.L8:
+  71:Core/Src/dac.c ****   }
+ 124              		.loc 1 71 5 view .LVU35
+ 125 005e FFF7FEFF 		bl	Error_Handler
+ 126              	.LVL6:
+ 127              		.loc 1 77 1 is_stmt 0 view .LVU36
+ 128 0062 F3E7     		b	.L1
+ 129              	.L10:
+ 130              		.align	2
+ 131              	.L9:
+ 132 0064 00000000 		.word	hdac1
+ 133 0068 00080050 		.word	1342179328
+ 134              		.cfi_endproc
+ 135              	.LFE329:
+ 137              		.section	.text.HAL_DAC_MspInit,"ax",%progbits
+ 138              		.align	1
+ 139              		.global	HAL_DAC_MspInit
+ 140              		.syntax unified
+ 141              		.thumb
+ 142              		.thumb_func
+ 144              	HAL_DAC_MspInit:
+ 145              	.LVL7:
+ 146              	.LFB330:
+  78:Core/Src/dac.c **** 
+  79:Core/Src/dac.c **** void HAL_DAC_MspInit(DAC_HandleTypeDef* dacHandle)
+  80:Core/Src/dac.c **** {
+ 147              		.loc 1 80 1 is_stmt 1 view -0
+ 148              		.cfi_startproc
+ARM GAS  /tmp/ccAlbaaD.s 			page 5
+
+
+ 149              		@ args = 0, pretend = 0, frame = 32
+ 150              		@ frame_needed = 0, uses_anonymous_args = 0
+ 151              		.loc 1 80 1 is_stmt 0 view .LVU38
+ 152 0000 00B5     		push	{lr}
+ 153              		.cfi_def_cfa_offset 4
+ 154              		.cfi_offset 14, -4
+ 155 0002 89B0     		sub	sp, sp, #36
+ 156              		.cfi_def_cfa_offset 40
+  81:Core/Src/dac.c **** 
+  82:Core/Src/dac.c ****   GPIO_InitTypeDef GPIO_InitStruct = {0};
+ 157              		.loc 1 82 3 is_stmt 1 view .LVU39
+ 158              		.loc 1 82 20 is_stmt 0 view .LVU40
+ 159 0004 0023     		movs	r3, #0
+ 160 0006 0393     		str	r3, [sp, #12]
+ 161 0008 0493     		str	r3, [sp, #16]
+ 162 000a 0593     		str	r3, [sp, #20]
+ 163 000c 0693     		str	r3, [sp, #24]
+ 164 000e 0793     		str	r3, [sp, #28]
+  83:Core/Src/dac.c ****   if(dacHandle->Instance==DAC1)
+ 165              		.loc 1 83 3 is_stmt 1 view .LVU41
+ 166              		.loc 1 83 15 is_stmt 0 view .LVU42
+ 167 0010 0268     		ldr	r2, [r0]
+ 168              		.loc 1 83 5 view .LVU43
+ 169 0012 134B     		ldr	r3, .L15
+ 170 0014 9A42     		cmp	r2, r3
+ 171 0016 02D0     		beq	.L14
+ 172              	.LVL8:
+ 173              	.L11:
+  84:Core/Src/dac.c ****   {
+  85:Core/Src/dac.c ****   /* USER CODE BEGIN DAC1_MspInit 0 */
+  86:Core/Src/dac.c **** 
+  87:Core/Src/dac.c ****   /* USER CODE END DAC1_MspInit 0 */
+  88:Core/Src/dac.c ****     /* DAC1 clock enable */
+  89:Core/Src/dac.c ****     __HAL_RCC_DAC1_CLK_ENABLE();
+  90:Core/Src/dac.c **** 
+  91:Core/Src/dac.c ****     __HAL_RCC_GPIOA_CLK_ENABLE();
+  92:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+  93:Core/Src/dac.c ****     PA4     ------> DAC1_OUT1
+  94:Core/Src/dac.c ****     PA5     ------> DAC1_OUT2
+  95:Core/Src/dac.c ****     */
+  96:Core/Src/dac.c ****     GPIO_InitStruct.Pin = GPIO_PIN_4|GPIO_PIN_5;
+  97:Core/Src/dac.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+  98:Core/Src/dac.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+  99:Core/Src/dac.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+ 100:Core/Src/dac.c **** 
+ 101:Core/Src/dac.c ****   /* USER CODE BEGIN DAC1_MspInit 1 */
+ 102:Core/Src/dac.c **** 
+ 103:Core/Src/dac.c ****   /* USER CODE END DAC1_MspInit 1 */
+ 104:Core/Src/dac.c ****   }
+ 105:Core/Src/dac.c **** }
+ 174              		.loc 1 105 1 view .LVU44
+ 175 0018 09B0     		add	sp, sp, #36
+ 176              		.cfi_remember_state
+ 177              		.cfi_def_cfa_offset 4
+ 178              		@ sp needed
+ 179 001a 5DF804FB 		ldr	pc, [sp], #4
+ 180              	.LVL9:
+ARM GAS  /tmp/ccAlbaaD.s 			page 6
+
+
+ 181              	.L14:
+ 182              		.cfi_restore_state
+  89:Core/Src/dac.c **** 
+ 183              		.loc 1 89 5 is_stmt 1 view .LVU45
+ 184              	.LBB2:
+  89:Core/Src/dac.c **** 
+ 185              		.loc 1 89 5 view .LVU46
+  89:Core/Src/dac.c **** 
+ 186              		.loc 1 89 5 view .LVU47
+ 187 001e 03F17043 		add	r3, r3, #-268435456
+ 188 0022 03F50233 		add	r3, r3, #133120
+ 189 0026 DA6C     		ldr	r2, [r3, #76]
+ 190 0028 42F48032 		orr	r2, r2, #65536
+ 191 002c DA64     		str	r2, [r3, #76]
+  89:Core/Src/dac.c **** 
+ 192              		.loc 1 89 5 view .LVU48
+ 193 002e DA6C     		ldr	r2, [r3, #76]
+ 194 0030 02F48032 		and	r2, r2, #65536
+ 195 0034 0192     		str	r2, [sp, #4]
+  89:Core/Src/dac.c **** 
+ 196              		.loc 1 89 5 view .LVU49
+ 197 0036 019A     		ldr	r2, [sp, #4]
+ 198              	.LBE2:
+  89:Core/Src/dac.c **** 
+ 199              		.loc 1 89 5 view .LVU50
+  91:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+ 200              		.loc 1 91 5 view .LVU51
+ 201              	.LBB3:
+  91:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+ 202              		.loc 1 91 5 view .LVU52
+  91:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+ 203              		.loc 1 91 5 view .LVU53
+ 204 0038 DA6C     		ldr	r2, [r3, #76]
+ 205 003a 42F00102 		orr	r2, r2, #1
+ 206 003e DA64     		str	r2, [r3, #76]
+  91:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+ 207              		.loc 1 91 5 view .LVU54
+ 208 0040 DB6C     		ldr	r3, [r3, #76]
+ 209 0042 03F00103 		and	r3, r3, #1
+ 210 0046 0293     		str	r3, [sp, #8]
+  91:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+ 211              		.loc 1 91 5 view .LVU55
+ 212 0048 029B     		ldr	r3, [sp, #8]
+ 213              	.LBE3:
+  91:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+ 214              		.loc 1 91 5 view .LVU56
+  96:Core/Src/dac.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+ 215              		.loc 1 96 5 view .LVU57
+  96:Core/Src/dac.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+ 216              		.loc 1 96 25 is_stmt 0 view .LVU58
+ 217 004a 3023     		movs	r3, #48
+ 218 004c 0393     		str	r3, [sp, #12]
+  97:Core/Src/dac.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 219              		.loc 1 97 5 is_stmt 1 view .LVU59
+  97:Core/Src/dac.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 220              		.loc 1 97 26 is_stmt 0 view .LVU60
+ 221 004e 0323     		movs	r3, #3
+ARM GAS  /tmp/ccAlbaaD.s 			page 7
+
+
+ 222 0050 0493     		str	r3, [sp, #16]
+  98:Core/Src/dac.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+ 223              		.loc 1 98 5 is_stmt 1 view .LVU61
+  99:Core/Src/dac.c **** 
+ 224              		.loc 1 99 5 view .LVU62
+ 225 0052 03A9     		add	r1, sp, #12
+ 226 0054 4FF09040 		mov	r0, #1207959552
+ 227              	.LVL10:
+  99:Core/Src/dac.c **** 
+ 228              		.loc 1 99 5 is_stmt 0 view .LVU63
+ 229 0058 FFF7FEFF 		bl	HAL_GPIO_Init
+ 230              	.LVL11:
+ 231              		.loc 1 105 1 view .LVU64
+ 232 005c DCE7     		b	.L11
+ 233              	.L16:
+ 234 005e 00BF     		.align	2
+ 235              	.L15:
+ 236 0060 00080050 		.word	1342179328
+ 237              		.cfi_endproc
+ 238              	.LFE330:
+ 240              		.section	.text.HAL_DAC_MspDeInit,"ax",%progbits
+ 241              		.align	1
+ 242              		.global	HAL_DAC_MspDeInit
+ 243              		.syntax unified
+ 244              		.thumb
+ 245              		.thumb_func
+ 247              	HAL_DAC_MspDeInit:
+ 248              	.LVL12:
+ 249              	.LFB331:
+ 106:Core/Src/dac.c **** 
+ 107:Core/Src/dac.c **** void HAL_DAC_MspDeInit(DAC_HandleTypeDef* dacHandle)
+ 108:Core/Src/dac.c **** {
+ 250              		.loc 1 108 1 is_stmt 1 view -0
+ 251              		.cfi_startproc
+ 252              		@ args = 0, pretend = 0, frame = 0
+ 253              		@ frame_needed = 0, uses_anonymous_args = 0
+ 254              		.loc 1 108 1 is_stmt 0 view .LVU66
+ 255 0000 08B5     		push	{r3, lr}
+ 256              		.cfi_def_cfa_offset 8
+ 257              		.cfi_offset 3, -8
+ 258              		.cfi_offset 14, -4
+ 109:Core/Src/dac.c **** 
+ 110:Core/Src/dac.c ****   if(dacHandle->Instance==DAC1)
+ 259              		.loc 1 110 3 is_stmt 1 view .LVU67
+ 260              		.loc 1 110 15 is_stmt 0 view .LVU68
+ 261 0002 0268     		ldr	r2, [r0]
+ 262              		.loc 1 110 5 view .LVU69
+ 263 0004 074B     		ldr	r3, .L21
+ 264 0006 9A42     		cmp	r2, r3
+ 265 0008 00D0     		beq	.L20
+ 266              	.LVL13:
+ 267              	.L17:
+ 111:Core/Src/dac.c ****   {
+ 112:Core/Src/dac.c ****   /* USER CODE BEGIN DAC1_MspDeInit 0 */
+ 113:Core/Src/dac.c **** 
+ 114:Core/Src/dac.c ****   /* USER CODE END DAC1_MspDeInit 0 */
+ 115:Core/Src/dac.c ****     /* Peripheral clock disable */
+ARM GAS  /tmp/ccAlbaaD.s 			page 8
+
+
+ 116:Core/Src/dac.c ****     __HAL_RCC_DAC1_CLK_DISABLE();
+ 117:Core/Src/dac.c **** 
+ 118:Core/Src/dac.c ****     /**DAC1 GPIO Configuration
+ 119:Core/Src/dac.c ****     PA4     ------> DAC1_OUT1
+ 120:Core/Src/dac.c ****     PA5     ------> DAC1_OUT2
+ 121:Core/Src/dac.c ****     */
+ 122:Core/Src/dac.c ****     HAL_GPIO_DeInit(GPIOA, GPIO_PIN_4|GPIO_PIN_5);
+ 123:Core/Src/dac.c **** 
+ 124:Core/Src/dac.c ****   /* USER CODE BEGIN DAC1_MspDeInit 1 */
+ 125:Core/Src/dac.c **** 
+ 126:Core/Src/dac.c ****   /* USER CODE END DAC1_MspDeInit 1 */
+ 127:Core/Src/dac.c ****   }
+ 128:Core/Src/dac.c **** }
+ 268              		.loc 1 128 1 view .LVU70
+ 269 000a 08BD     		pop	{r3, pc}
+ 270              	.LVL14:
+ 271              	.L20:
+ 116:Core/Src/dac.c **** 
+ 272              		.loc 1 116 5 is_stmt 1 view .LVU71
+ 273 000c 064A     		ldr	r2, .L21+4
+ 274 000e D36C     		ldr	r3, [r2, #76]
+ 275 0010 23F48033 		bic	r3, r3, #65536
+ 276 0014 D364     		str	r3, [r2, #76]
+ 122:Core/Src/dac.c **** 
+ 277              		.loc 1 122 5 view .LVU72
+ 278 0016 3021     		movs	r1, #48
+ 279 0018 4FF09040 		mov	r0, #1207959552
+ 280              	.LVL15:
+ 122:Core/Src/dac.c **** 
+ 281              		.loc 1 122 5 is_stmt 0 view .LVU73
+ 282 001c FFF7FEFF 		bl	HAL_GPIO_DeInit
+ 283              	.LVL16:
+ 284              		.loc 1 128 1 view .LVU74
+ 285 0020 F3E7     		b	.L17
+ 286              	.L22:
+ 287 0022 00BF     		.align	2
+ 288              	.L21:
+ 289 0024 00080050 		.word	1342179328
+ 290 0028 00100240 		.word	1073876992
+ 291              		.cfi_endproc
+ 292              	.LFE331:
+ 294              		.global	hdac1
+ 295              		.section	.bss.hdac1,"aw",%nobits
+ 296              		.align	2
+ 299              	hdac1:
+ 300 0000 00000000 		.space	20
+ 300      00000000 
+ 300      00000000 
+ 300      00000000 
+ 300      00000000 
+ 301              		.text
+ 302              	.Letext0:
+ 303              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 304              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 305              		.file 4 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 306              		.file 5 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
+ 307              		.file 6 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ARM GAS  /tmp/ccAlbaaD.s 			page 9
+
+
+ 308              		.file 7 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
+ 309              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 310              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dac.h"
+ 311              		.file 10 "Core/Inc/dac.h"
+ 312              		.file 11 "Core/Inc/main.h"
+ 313              		.file 12 "<built-in>"
+ARM GAS  /tmp/ccAlbaaD.s 			page 10
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 dac.c
+     /tmp/ccAlbaaD.s:21     .text.MX_DAC1_Init:00000000 $t
+     /tmp/ccAlbaaD.s:27     .text.MX_DAC1_Init:00000000 MX_DAC1_Init
+     /tmp/ccAlbaaD.s:132    .text.MX_DAC1_Init:00000064 $d
+     /tmp/ccAlbaaD.s:299    .bss.hdac1:00000000 hdac1
+     /tmp/ccAlbaaD.s:138    .text.HAL_DAC_MspInit:00000000 $t
+     /tmp/ccAlbaaD.s:144    .text.HAL_DAC_MspInit:00000000 HAL_DAC_MspInit
+     /tmp/ccAlbaaD.s:236    .text.HAL_DAC_MspInit:00000060 $d
+     /tmp/ccAlbaaD.s:241    .text.HAL_DAC_MspDeInit:00000000 $t
+     /tmp/ccAlbaaD.s:247    .text.HAL_DAC_MspDeInit:00000000 HAL_DAC_MspDeInit
+     /tmp/ccAlbaaD.s:289    .text.HAL_DAC_MspDeInit:00000024 $d
+     /tmp/ccAlbaaD.s:296    .bss.hdac1:00000000 $d
+
+UNDEFINED SYMBOLS
+memset
+HAL_DAC_Init
+HAL_DAC_ConfigChannel
+Error_Handler
+HAL_GPIO_Init
+HAL_GPIO_DeInit

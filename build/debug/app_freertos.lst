@@ -1,0 +1,274 @@
+ARM GAS  /tmp/ccx33iSY.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"app_freertos.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "Core/Src/app_freertos.c"
+  20              		.section	.text.StartDefaultTask,"ax",%progbits
+  21              		.align	1
+  22              		.global	StartDefaultTask
+  23              		.syntax unified
+  24              		.thumb
+  25              		.thumb_func
+  27              	StartDefaultTask:
+  28              	.LFB334:
+   1:Core/Src/app_freertos.c **** /* USER CODE BEGIN Header */
+   2:Core/Src/app_freertos.c **** /**
+   3:Core/Src/app_freertos.c ****   ******************************************************************************
+   4:Core/Src/app_freertos.c ****   * File Name          : app_freertos.c
+   5:Core/Src/app_freertos.c ****   * Description        : Code for freertos applications
+   6:Core/Src/app_freertos.c ****   ******************************************************************************
+   7:Core/Src/app_freertos.c ****   * @attention
+   8:Core/Src/app_freertos.c ****   *
+   9:Core/Src/app_freertos.c ****   * Copyright (c) 2026 STMicroelectronics.
+  10:Core/Src/app_freertos.c ****   * All rights reserved.
+  11:Core/Src/app_freertos.c ****   *
+  12:Core/Src/app_freertos.c ****   * This software is licensed under terms that can be found in the LICENSE file
+  13:Core/Src/app_freertos.c ****   * in the root directory of this software component.
+  14:Core/Src/app_freertos.c ****   * If no LICENSE file comes with this software, it is provided AS-IS.
+  15:Core/Src/app_freertos.c ****   *
+  16:Core/Src/app_freertos.c ****   ******************************************************************************
+  17:Core/Src/app_freertos.c ****   */
+  18:Core/Src/app_freertos.c **** /* USER CODE END Header */
+  19:Core/Src/app_freertos.c **** 
+  20:Core/Src/app_freertos.c **** /* Includes ------------------------------------------------------------------*/
+  21:Core/Src/app_freertos.c **** #include "FreeRTOS.h"
+  22:Core/Src/app_freertos.c **** #include "task.h"
+  23:Core/Src/app_freertos.c **** #include "main.h"
+  24:Core/Src/app_freertos.c **** #include "cmsis_os.h"
+  25:Core/Src/app_freertos.c **** 
+  26:Core/Src/app_freertos.c **** /* Private includes ----------------------------------------------------------*/
+  27:Core/Src/app_freertos.c **** /* USER CODE BEGIN Includes */
+  28:Core/Src/app_freertos.c **** 
+  29:Core/Src/app_freertos.c **** /* USER CODE END Includes */
+  30:Core/Src/app_freertos.c **** 
+ARM GAS  /tmp/ccx33iSY.s 			page 2
+
+
+  31:Core/Src/app_freertos.c **** /* Private typedef -----------------------------------------------------------*/
+  32:Core/Src/app_freertos.c **** /* USER CODE BEGIN PTD */
+  33:Core/Src/app_freertos.c **** 
+  34:Core/Src/app_freertos.c **** /* USER CODE END PTD */
+  35:Core/Src/app_freertos.c **** 
+  36:Core/Src/app_freertos.c **** /* Private define ------------------------------------------------------------*/
+  37:Core/Src/app_freertos.c **** /* USER CODE BEGIN PD */
+  38:Core/Src/app_freertos.c **** 
+  39:Core/Src/app_freertos.c **** /* USER CODE END PD */
+  40:Core/Src/app_freertos.c **** 
+  41:Core/Src/app_freertos.c **** /* Private macro -------------------------------------------------------------*/
+  42:Core/Src/app_freertos.c **** /* USER CODE BEGIN PM */
+  43:Core/Src/app_freertos.c **** 
+  44:Core/Src/app_freertos.c **** /* USER CODE END PM */
+  45:Core/Src/app_freertos.c **** 
+  46:Core/Src/app_freertos.c **** /* Private variables ---------------------------------------------------------*/
+  47:Core/Src/app_freertos.c **** /* USER CODE BEGIN Variables */
+  48:Core/Src/app_freertos.c **** 
+  49:Core/Src/app_freertos.c **** /* USER CODE END Variables */
+  50:Core/Src/app_freertos.c **** /* Definitions for defaultTask */
+  51:Core/Src/app_freertos.c **** osThreadId_t defaultTaskHandle;
+  52:Core/Src/app_freertos.c **** const osThreadAttr_t defaultTask_attributes = {
+  53:Core/Src/app_freertos.c ****   .name = "defaultTask",
+  54:Core/Src/app_freertos.c ****   .priority = (osPriority_t) osPriorityNormal,
+  55:Core/Src/app_freertos.c ****   .stack_size = 128 * 4
+  56:Core/Src/app_freertos.c **** };
+  57:Core/Src/app_freertos.c **** 
+  58:Core/Src/app_freertos.c **** /* Private function prototypes -----------------------------------------------*/
+  59:Core/Src/app_freertos.c **** /* USER CODE BEGIN FunctionPrototypes */
+  60:Core/Src/app_freertos.c **** 
+  61:Core/Src/app_freertos.c **** /* USER CODE END FunctionPrototypes */
+  62:Core/Src/app_freertos.c **** 
+  63:Core/Src/app_freertos.c **** void StartDefaultTask(void *argument);
+  64:Core/Src/app_freertos.c **** 
+  65:Core/Src/app_freertos.c **** void MX_FREERTOS_Init(void); /* (MISRA C 2004 rule 8.1) */
+  66:Core/Src/app_freertos.c **** 
+  67:Core/Src/app_freertos.c **** /**
+  68:Core/Src/app_freertos.c ****   * @brief  FreeRTOS initialization
+  69:Core/Src/app_freertos.c ****   * @param  None
+  70:Core/Src/app_freertos.c ****   * @retval None
+  71:Core/Src/app_freertos.c ****   */
+  72:Core/Src/app_freertos.c **** void MX_FREERTOS_Init(void) {
+  73:Core/Src/app_freertos.c ****   /* USER CODE BEGIN Init */
+  74:Core/Src/app_freertos.c **** 
+  75:Core/Src/app_freertos.c ****   /* USER CODE END Init */
+  76:Core/Src/app_freertos.c **** 
+  77:Core/Src/app_freertos.c ****   /* USER CODE BEGIN RTOS_MUTEX */
+  78:Core/Src/app_freertos.c ****   /* add mutexes, ... */
+  79:Core/Src/app_freertos.c ****   /* USER CODE END RTOS_MUTEX */
+  80:Core/Src/app_freertos.c **** 
+  81:Core/Src/app_freertos.c ****   /* USER CODE BEGIN RTOS_SEMAPHORES */
+  82:Core/Src/app_freertos.c ****   /* add semaphores, ... */
+  83:Core/Src/app_freertos.c ****   /* USER CODE END RTOS_SEMAPHORES */
+  84:Core/Src/app_freertos.c **** 
+  85:Core/Src/app_freertos.c ****   /* USER CODE BEGIN RTOS_TIMERS */
+  86:Core/Src/app_freertos.c ****   /* start timers, add new ones, ... */
+  87:Core/Src/app_freertos.c ****   /* USER CODE END RTOS_TIMERS */
+ARM GAS  /tmp/ccx33iSY.s 			page 3
+
+
+  88:Core/Src/app_freertos.c **** 
+  89:Core/Src/app_freertos.c ****   /* USER CODE BEGIN RTOS_QUEUES */
+  90:Core/Src/app_freertos.c ****   /* add queues, ... */
+  91:Core/Src/app_freertos.c ****   /* USER CODE END RTOS_QUEUES */
+  92:Core/Src/app_freertos.c **** 
+  93:Core/Src/app_freertos.c ****   /* Create the thread(s) */
+  94:Core/Src/app_freertos.c ****   /* creation of defaultTask */
+  95:Core/Src/app_freertos.c ****   defaultTaskHandle = osThreadNew(StartDefaultTask, NULL, &defaultTask_attributes);
+  96:Core/Src/app_freertos.c **** 
+  97:Core/Src/app_freertos.c ****   /* USER CODE BEGIN RTOS_THREADS */
+  98:Core/Src/app_freertos.c ****   /* add threads, ... */
+  99:Core/Src/app_freertos.c ****   /* USER CODE END RTOS_THREADS */
+ 100:Core/Src/app_freertos.c **** 
+ 101:Core/Src/app_freertos.c ****   /* USER CODE BEGIN RTOS_EVENTS */
+ 102:Core/Src/app_freertos.c ****   /* add events, ... */
+ 103:Core/Src/app_freertos.c ****   /* USER CODE END RTOS_EVENTS */
+ 104:Core/Src/app_freertos.c **** 
+ 105:Core/Src/app_freertos.c **** }
+ 106:Core/Src/app_freertos.c **** 
+ 107:Core/Src/app_freertos.c **** /* USER CODE BEGIN Header_StartDefaultTask */
+ 108:Core/Src/app_freertos.c **** /**
+ 109:Core/Src/app_freertos.c ****   * @brief  Function implementing the defaultTask thread.
+ 110:Core/Src/app_freertos.c ****   * @param  argument: Not used
+ 111:Core/Src/app_freertos.c ****   * @retval None
+ 112:Core/Src/app_freertos.c ****   */
+ 113:Core/Src/app_freertos.c **** /* USER CODE END Header_StartDefaultTask */
+ 114:Core/Src/app_freertos.c **** void StartDefaultTask(void *argument)
+ 115:Core/Src/app_freertos.c **** {
+  29              		.loc 1 115 1 view -0
+  30              		.cfi_startproc
+  31              		@ Volatile: function does not return.
+  32              		@ args = 0, pretend = 0, frame = 0
+  33              		@ frame_needed = 0, uses_anonymous_args = 0
+  34              	.LVL0:
+  35              		.loc 1 115 1 is_stmt 0 view .LVU1
+  36 0000 08B5     		push	{r3, lr}
+  37              		.cfi_def_cfa_offset 8
+  38              		.cfi_offset 3, -8
+  39              		.cfi_offset 14, -4
+  40              	.LVL1:
+  41              	.L2:
+ 116:Core/Src/app_freertos.c ****   /* USER CODE BEGIN StartDefaultTask */
+ 117:Core/Src/app_freertos.c ****   /* Infinite loop */
+ 118:Core/Src/app_freertos.c ****   for(;;)
+  42              		.loc 1 118 3 is_stmt 1 view .LVU2
+ 119:Core/Src/app_freertos.c ****   {
+ 120:Core/Src/app_freertos.c ****     osDelay(1);
+  43              		.loc 1 120 5 discriminator 1 view .LVU3
+  44 0002 0120     		movs	r0, #1
+  45 0004 FFF7FEFF 		bl	osDelay
+  46              	.LVL2:
+ 118:Core/Src/app_freertos.c ****   {
+  47              		.loc 1 118 3 view .LVU4
+  48 0008 FBE7     		b	.L2
+  49              		.cfi_endproc
+  50              	.LFE334:
+  52              		.section	.text.MX_FREERTOS_Init,"ax",%progbits
+ARM GAS  /tmp/ccx33iSY.s 			page 4
+
+
+  53              		.align	1
+  54              		.global	MX_FREERTOS_Init
+  55              		.syntax unified
+  56              		.thumb
+  57              		.thumb_func
+  59              	MX_FREERTOS_Init:
+  60              	.LFB333:
+  72:Core/Src/app_freertos.c ****   /* USER CODE BEGIN Init */
+  61              		.loc 1 72 29 view -0
+  62              		.cfi_startproc
+  63              		@ args = 0, pretend = 0, frame = 0
+  64              		@ frame_needed = 0, uses_anonymous_args = 0
+  65 0000 08B5     		push	{r3, lr}
+  66              		.cfi_def_cfa_offset 8
+  67              		.cfi_offset 3, -8
+  68              		.cfi_offset 14, -4
+  95:Core/Src/app_freertos.c **** 
+  69              		.loc 1 95 3 view .LVU6
+  95:Core/Src/app_freertos.c **** 
+  70              		.loc 1 95 23 is_stmt 0 view .LVU7
+  71 0002 044A     		ldr	r2, .L6
+  72 0004 0021     		movs	r1, #0
+  73 0006 0448     		ldr	r0, .L6+4
+  74 0008 FFF7FEFF 		bl	osThreadNew
+  75              	.LVL3:
+  95:Core/Src/app_freertos.c **** 
+  76              		.loc 1 95 21 discriminator 1 view .LVU8
+  77 000c 034B     		ldr	r3, .L6+8
+  78 000e 1860     		str	r0, [r3]
+ 105:Core/Src/app_freertos.c **** 
+  79              		.loc 1 105 1 view .LVU9
+  80 0010 08BD     		pop	{r3, pc}
+  81              	.L7:
+  82 0012 00BF     		.align	2
+  83              	.L6:
+  84 0014 00000000 		.word	defaultTask_attributes
+  85 0018 00000000 		.word	StartDefaultTask
+  86 001c 00000000 		.word	defaultTaskHandle
+  87              		.cfi_endproc
+  88              	.LFE333:
+  90              		.global	defaultTask_attributes
+  91              		.section	.rodata.str1.4,"aMS",%progbits,1
+  92              		.align	2
+  93              	.LC0:
+  94 0000 64656661 		.ascii	"defaultTask\000"
+  94      756C7454 
+  94      61736B00 
+  95              		.section	.rodata.defaultTask_attributes,"a"
+  96              		.align	2
+  99              	defaultTask_attributes:
+ 100 0000 00000000 		.word	.LC0
+ 101 0004 00000000 		.space	16
+ 101      00000000 
+ 101      00000000 
+ 101      00000000 
+ 102 0014 00020000 		.word	512
+ 103 0018 18000000 		.word	24
+ARM GAS  /tmp/ccx33iSY.s 			page 5
+
+
+ 104 001c 00000000 		.space	8
+ 104      00000000 
+ 105              		.global	defaultTaskHandle
+ 106              		.section	.bss.defaultTaskHandle,"aw",%nobits
+ 107              		.align	2
+ 110              	defaultTaskHandle:
+ 111 0000 00000000 		.space	4
+ 112              		.text
+ 113              	.Letext0:
+ 114              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 115              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 116              		.file 4 "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h"
+ARM GAS  /tmp/ccx33iSY.s 			page 6
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 app_freertos.c
+     /tmp/ccx33iSY.s:21     .text.StartDefaultTask:00000000 $t
+     /tmp/ccx33iSY.s:27     .text.StartDefaultTask:00000000 StartDefaultTask
+     /tmp/ccx33iSY.s:53     .text.MX_FREERTOS_Init:00000000 $t
+     /tmp/ccx33iSY.s:59     .text.MX_FREERTOS_Init:00000000 MX_FREERTOS_Init
+     /tmp/ccx33iSY.s:84     .text.MX_FREERTOS_Init:00000014 $d
+     /tmp/ccx33iSY.s:99     .rodata.defaultTask_attributes:00000000 defaultTask_attributes
+     /tmp/ccx33iSY.s:110    .bss.defaultTaskHandle:00000000 defaultTaskHandle
+     /tmp/ccx33iSY.s:92     .rodata.str1.4:00000000 $d
+     /tmp/ccx33iSY.s:96     .rodata.defaultTask_attributes:00000000 $d
+     /tmp/ccx33iSY.s:107    .bss.defaultTaskHandle:00000000 $d
+
+UNDEFINED SYMBOLS
+osDelay
+osThreadNew
