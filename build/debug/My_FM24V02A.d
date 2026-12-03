@@ -35,7 +35,8 @@ build/debug/My_FM24V02A.o: My_Top/EEPROM/My_FM24V02A.cpp \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h \
  My_Top/System/bsp.hpp Core/Inc/usart.h Core/Inc/tim.h Core/Inc/gpio.h \
- Core/Inc/adc.h Lib/compute/ex_math.hpp Lib/compute/fast_sin.h
+ Core/Inc/adc.h Core/Inc/dac.h Lib/compute/ex_math.hpp \
+ Lib/compute/fast_sin.h
 My_Top/EEPROM/My_FM24V02A.hpp:
 Core/Inc/i2c.h:
 Core/Inc/main.h:
@@ -80,5 +81,6 @@ Core/Inc/usart.h:
 Core/Inc/tim.h:
 Core/Inc/gpio.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:

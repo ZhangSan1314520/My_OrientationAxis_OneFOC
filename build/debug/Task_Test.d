@@ -50,14 +50,15 @@ build/debug/Task_Test.o: My_Top/Task/Task_Test.cpp \
  Middlewares/Third_Party/FreeRTOS/Source/include/queue.h \
  Lib/serial/printf.h My_Top/Modules/CLI_Module.hpp \
  Lib/embedded-cli/embedded_cli.h My_Top/System/bsp.hpp Core/Inc/tim.h \
- Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Lib/compute/ex_math.hpp \
- Lib/compute/fast_sin.h My_Top/MC/My_Vofa.hpp Lib/uorb/uorb.hpp \
- My_Top/Motor_Control/FocMotor_ClosedLoop.hpp Lib/compute/pid/pid.hpp \
- Lib/compute/pid/pid_Increment.hpp Lib/compute/pid/pll.hpp \
- Lib/compute/pid/foc_math.hpp Lib/compute/pid/LQR.hpp \
- My_Top/System/current_read.hpp My_Top/System/encoder.hpp \
- Lib/compute/wave/wave_generator.hpp Lib/compute/fast_sin.h \
- My_Top/EEPROM/My_FM24V02A.hpp
+ Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Core/Inc/dac.h \
+ Lib/compute/ex_math.hpp Lib/compute/fast_sin.h My_Top/MC/My_Vofa.hpp \
+ Lib/uorb/uorb.hpp My_Top/Motor_Control/FocMotor_ClosedLoop.hpp \
+ Lib/compute/pid/pid.hpp Lib/compute/pid/pid_Increment.hpp \
+ Lib/compute/pid/pll.hpp Lib/compute/pid/foc_math.hpp \
+ Lib/compute/pid/LQR.hpp My_Top/System/current_read.hpp \
+ My_Top/System/encoder.hpp Lib/compute/wave/wave_generator.hpp \
+ Lib/compute/fast_sin.h My_Top/EEPROM/My_FM24V02A.hpp \
+ My_Top/System/SinDac.hpp My_Top/System/rs422.hpp
 Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h:
 Core/Inc/FreeRTOSConfig.h:
 Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h:
@@ -120,6 +121,7 @@ Core/Inc/tim.h:
 Core/Inc/gpio.h:
 Core/Inc/i2c.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:
 My_Top/MC/My_Vofa.hpp:
@@ -135,3 +137,5 @@ My_Top/System/encoder.hpp:
 Lib/compute/wave/wave_generator.hpp:
 Lib/compute/fast_sin.h:
 My_Top/EEPROM/My_FM24V02A.hpp:
+My_Top/System/SinDac.hpp:
+My_Top/System/rs422.hpp:

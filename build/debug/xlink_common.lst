@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccVAxNEs.s 			page 1
+ARM GAS  /tmp/cc3uiBDj.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccVAxNEs.s 			page 1
   56 002c 00000000 		.word	0
   57              		.global	_xl_rx_buffer
   58              		.section	.bss._xl_rx_buffer,"aw",%nobits
-ARM GAS  /tmp/ccVAxNEs.s 			page 2
+ARM GAS  /tmp/cc3uiBDj.s 			page 2
 
 
   59              		.align	2
@@ -74,16 +74,16 @@ ARM GAS  /tmp/ccVAxNEs.s 			page 1
   67              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
   68              		.file 4 "Lib/protocol/xlink/xlink_define.h"
   69              		.file 5 "Lib/protocol/xlink/xlink_common.h"
-ARM GAS  /tmp/ccVAxNEs.s 			page 3
+ARM GAS  /tmp/cc3uiBDj.s 			page 3
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 xlink_common.c
-     /tmp/ccVAxNEs.s:25     .bss._xl_chan_write_func:00000000 _xl_chan_write_func
-     /tmp/ccVAxNEs.s:22     .bss._xl_chan_write_func:00000000 $d
-     /tmp/ccVAxNEs.s:32     .data._xl_chan_status:00000000 _xl_chan_status
-     /tmp/ccVAxNEs.s:29     .data._xl_chan_status:00000000 $d
-     /tmp/ccVAxNEs.s:62     .bss._xl_rx_buffer:00000000 _xl_rx_buffer
-     /tmp/ccVAxNEs.s:59     .bss._xl_rx_buffer:00000000 $d
+     /tmp/cc3uiBDj.s:25     .bss._xl_chan_write_func:00000000 _xl_chan_write_func
+     /tmp/cc3uiBDj.s:22     .bss._xl_chan_write_func:00000000 $d
+     /tmp/cc3uiBDj.s:32     .data._xl_chan_status:00000000 _xl_chan_status
+     /tmp/cc3uiBDj.s:29     .data._xl_chan_status:00000000 $d
+     /tmp/cc3uiBDj.s:62     .bss._xl_rx_buffer:00000000 _xl_rx_buffer
+     /tmp/cc3uiBDj.s:59     .bss._xl_rx_buffer:00000000 $d
 
 NO UNDEFINED SYMBOLS

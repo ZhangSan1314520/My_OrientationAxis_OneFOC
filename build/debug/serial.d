@@ -49,7 +49,7 @@ build/debug/serial.o: Lib/serial/serial.cpp Lib/serial/serial.hpp \
  Middlewares/Third_Party/FreeRTOS/Source/include/queue.h \
  Lib/serial/printf.h My_Top/System/HAL_System.hpp Core/Inc/tim.h \
  My_Top/System/bsp.hpp Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h \
- Lib/compute/ex_math.hpp Lib/compute/fast_sin.h
+ Core/Inc/dac.h Lib/compute/ex_math.hpp Lib/compute/fast_sin.h
 Lib/serial/serial.hpp:
 Core/Inc/usart.h:
 Core/Inc/main.h:
@@ -109,5 +109,6 @@ My_Top/System/bsp.hpp:
 Core/Inc/gpio.h:
 Core/Inc/i2c.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:

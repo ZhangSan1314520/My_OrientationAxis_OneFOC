@@ -45,8 +45,8 @@ build/debug/My_Vofa.o: My_Top/MC/My_Vofa.cpp My_Top/MC/My_Vofa.hpp \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h Core/Inc/tim.h \
- Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Lib/compute/ex_math.hpp \
- Lib/compute/fast_sin.h
+ Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Core/Inc/dac.h \
+ Lib/compute/ex_math.hpp Lib/compute/fast_sin.h
 My_Top/MC/My_Vofa.hpp:
 Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h:
 Core/Inc/FreeRTOSConfig.h:
@@ -102,5 +102,6 @@ Core/Inc/tim.h:
 Core/Inc/gpio.h:
 Core/Inc/i2c.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:

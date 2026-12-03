@@ -45,7 +45,8 @@ build/debug/Task_SystemInit.o: My_Top/Task/Task_SystemInit.cpp \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h \
  My_Top/System/bsp.hpp Core/Inc/usart.h Core/Inc/gpio.h Core/Inc/i2c.h \
- Core/Inc/adc.h My_Top/MC/MC_Serial.hpp Lib/serial/serial.hpp \
+ Core/Inc/adc.h Core/Inc/dac.h My_Top/MC/MC_Serial.hpp \
+ Lib/serial/serial.hpp \
  Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h \
  Middlewares/Third_Party/FreeRTOS/Source/include/queue.h \
  Middlewares/Third_Party/FreeRTOS/Source/include/task.h \
@@ -59,6 +60,7 @@ build/debug/Task_SystemInit.o: My_Top/Task/Task_SystemInit.cpp \
  My_Top/System/current_read.hpp My_Top/System/encoder.hpp \
  Lib/compute/wave/wave_generator.hpp Lib/compute/fast_sin.h \
  My_Top/MC/My_Vofa.hpp Lib/uorb/uorb.hpp My_Top/Motor_Control/my_tim.hpp \
+ My_Top/System/SinDac.hpp My_Top/System/rs422.hpp \
  My_Top/EEPROM/Motor_Storage.hpp
 Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h:
 Core/Inc/FreeRTOSConfig.h:
@@ -115,6 +117,7 @@ Core/Inc/usart.h:
 Core/Inc/gpio.h:
 Core/Inc/i2c.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 My_Top/MC/MC_Serial.hpp:
 Lib/serial/serial.hpp:
 Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h:
@@ -138,4 +141,6 @@ Lib/compute/fast_sin.h:
 My_Top/MC/My_Vofa.hpp:
 Lib/uorb/uorb.hpp:
 My_Top/Motor_Control/my_tim.hpp:
+My_Top/System/SinDac.hpp:
+My_Top/System/rs422.hpp:
 My_Top/EEPROM/Motor_Storage.hpp:

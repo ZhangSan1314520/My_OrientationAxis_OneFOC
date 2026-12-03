@@ -6,6 +6,7 @@
 #include "gpio.h"
 #include "i2c.h"  
 #include "adc.h"  
+#include "dac.h"  
 #include "ex_math.hpp"  
 // #include "fdcan.h"
 
@@ -23,14 +24,20 @@
 #define FOC_Open_Loop_FREQ_HZ (FOC_MAIN_LOOP_FREQ_HZ / FOC_Open_Loop_FREQ_DIV)
 #define CALIBRATION_FREQ_HZ (FOC_MAIN_LOOP_FREQ_HZ / Calibration_DIV)
 
+#define DAC_OUT1FREQ_HZ 1000
+#define DAC_OUT2FREQ_HZ 100
+
 
 #define closed_loop_htim (&htim1)   //闭环控制定时器
 #define System_htim (&htim5)    //系统计时定时器
+#define DAC_OUT1_htim (&htim6)    //DAC定时器
+#define DAC_OUT2_htim (&htim7)    //DAC定时器
+
 #define Vofa_huart (&huart3)    //Vofa串口
 #define CLI_huart (&huart1)     //CLI打印输出
 
 #define Encoder1_huart (&huart4) //编码器ENC1串口
-#define Encoder2_huart (&huart4) //编码器ENC2串口
+#define Encoder2_huart (&huart3) //编码器ENC2串口
 
 #define RS422_1_huart (&huart2) //RS422_1串口
 #define RS422_2_huart (&huart5) //RS422_2串口
@@ -40,7 +47,7 @@
 
 #define ISEN1_adc (&hadc1)   //三相电流+VM电流adc句柄
 #define VSEN_adc (&hadc2)   //三相电压+VM电压adc句柄
-
+#define DAC1_hdac (&hdac1)   //DAC1句柄 
 // ============================================================
 // 电机 PWM 配置结构体
 // ============================================================

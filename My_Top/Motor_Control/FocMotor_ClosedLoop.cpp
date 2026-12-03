@@ -47,15 +47,19 @@ void FOC_Motor::My_FOC_Motor_Init()
     HAL_TIMEx_PWMN_Start(_motor_config->htim, _motor_config->ch_hin3);
     __HAL_TIM_ENABLE(_motor_config->htim); // 使能定时器外设
 
-    // _phase_current->Zero_IA_avg = 7.816f;
-    // _phase_current->Zero_IB_avg = 7.655f;
-    // _phase_current->Zero_IC_avg = 7.850f;
 
-    _phase_current->Zero_IA_avg = 7.97f;//8.25
-    _phase_current->Zero_IB_avg = 8.015f;//8.22
-    _phase_current->Zero_IC_avg = 7.98f;//8.36
-    // theta_zero = 5.34f; //电机零点角度 
-    theta_zero = 3.01f; //电机零点角度 
+
+    // _phase_current->Zero_IA_avg = 8.385f;//ZGJ
+    // _phase_current->Zero_IB_avg = 8.754f;
+    // _phase_current->Zero_IC_avg = 8.774f;
+
+    _phase_current->Zero_IA_avg = 8.165f;//TP
+    _phase_current->Zero_IB_avg = 8.67f;
+    _phase_current->Zero_IC_avg = 8.471f;
+
+    
+    // theta_zero = 5.30f; //电机零点角度 ZGJ
+    theta_zero = 5.25f; //电机零点角度 TP
 
     speed_lpf.init(0.6); //速度低通滤波
     speed_avg.init(5); //速度均值滤波
@@ -227,7 +231,7 @@ void FOC_Motor::Update_Speed_Angle_LPFAndPLL() //更新速度和角度
 
 
 
-void FOC_Motor::FOC_Open_Loop1()
+void FOC_Motor::FOC_Open_Loop1()//开环模拟角度模式
 {
 
     // fast_sin_cos(theta, &_sine, &_cosine);
@@ -239,7 +243,7 @@ void FOC_Motor::FOC_Open_Loop1()
 
     u_d = 0.0f;
     u_q = 0.3f;
-    Open_i += 0.05f;
+    Open_i += 0.06f;
     if (Open_i >= 6.283185)
         Open_i = 0.0f;
 
@@ -255,7 +259,7 @@ void FOC_Motor::FOC_Open_Loop1()
 
 
 
-void FOC_Motor::FOC_Open_Loop2()
+void FOC_Motor::FOC_Open_Loop2()//开环真实角度模式
 {
     u_d = 0.0f;
     u_q = 0.4f;

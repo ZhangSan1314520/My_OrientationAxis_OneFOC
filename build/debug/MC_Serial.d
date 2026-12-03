@@ -50,8 +50,8 @@ build/debug/MC_Serial.o: My_Top/MC/MC_Serial.cpp My_Top/MC/MC_Serial.hpp \
  Lib/serial/printf.h My_Top/Modules/CLI_Module.hpp \
  Middlewares/Third_Party/FreeRTOS/Source/include/task.h \
  Lib/embedded-cli/embedded_cli.h My_Top/System/bsp.hpp Core/Inc/tim.h \
- Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Lib/compute/ex_math.hpp \
- Lib/compute/fast_sin.h
+ Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Core/Inc/dac.h \
+ Lib/compute/ex_math.hpp Lib/compute/fast_sin.h
 My_Top/MC/MC_Serial.hpp:
 Lib/serial/serial.hpp:
 Core/Inc/usart.h:
@@ -114,5 +114,6 @@ Core/Inc/tim.h:
 Core/Inc/gpio.h:
 Core/Inc/i2c.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:

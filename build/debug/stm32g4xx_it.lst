@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cckATNae.s 			page 1
+ARM GAS  /tmp/ccbRRtN0.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cckATNae.s 			page 1
   28:Core/Src/stm32g4xx_it.c **** /* USER CODE BEGIN TD */
   29:Core/Src/stm32g4xx_it.c **** 
   30:Core/Src/stm32g4xx_it.c **** /* USER CODE END TD */
-ARM GAS  /tmp/cckATNae.s 			page 2
+ARM GAS  /tmp/ccbRRtN0.s 			page 2
 
 
   31:Core/Src/stm32g4xx_it.c **** 
@@ -88,59 +88,62 @@ ARM GAS  /tmp/cckATNae.s 			page 1
   55:Core/Src/stm32g4xx_it.c **** /* USER CODE END 0 */
   56:Core/Src/stm32g4xx_it.c **** 
   57:Core/Src/stm32g4xx_it.c **** /* External variables --------------------------------------------------------*/
-  58:Core/Src/stm32g4xx_it.c **** extern I2C_HandleTypeDef hi2c3;
-  59:Core/Src/stm32g4xx_it.c **** extern TIM_HandleTypeDef htim1;
-  60:Core/Src/stm32g4xx_it.c **** extern TIM_HandleTypeDef htim5;
-  61:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart4_rx;
-  62:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart4_tx;
-  63:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart5_rx;
-  64:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart5_tx;
-  65:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart1_rx;
-  66:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart1_tx;
-  67:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart2_rx;
-  68:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart2_tx;
-  69:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart3_rx;
-  70:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart3_tx;
-  71:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart4;
-  72:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart5;
-  73:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart1;
-  74:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart2;
-  75:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart3;
-  76:Core/Src/stm32g4xx_it.c **** extern TIM_HandleTypeDef htim20;
-  77:Core/Src/stm32g4xx_it.c **** 
-  78:Core/Src/stm32g4xx_it.c **** /* USER CODE BEGIN EV */
-  79:Core/Src/stm32g4xx_it.c **** 
-  80:Core/Src/stm32g4xx_it.c **** /* USER CODE END EV */
-  81:Core/Src/stm32g4xx_it.c **** 
-  82:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
-  83:Core/Src/stm32g4xx_it.c **** /*           Cortex-M4 Processor Interruption and Exception Handlers          */
-  84:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
-  85:Core/Src/stm32g4xx_it.c **** /**
-  86:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Non maskable interrupt.
-  87:Core/Src/stm32g4xx_it.c ****   */
-ARM GAS  /tmp/cckATNae.s 			page 3
+  58:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_dac1_ch1;
+  59:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_dac1_ch2;
+  60:Core/Src/stm32g4xx_it.c **** extern I2C_HandleTypeDef hi2c3;
+  61:Core/Src/stm32g4xx_it.c **** extern TIM_HandleTypeDef htim1;
+  62:Core/Src/stm32g4xx_it.c **** extern TIM_HandleTypeDef htim5;
+  63:Core/Src/stm32g4xx_it.c **** extern TIM_HandleTypeDef htim7;
+  64:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart4_rx;
+  65:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart4_tx;
+  66:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart5_rx;
+  67:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_uart5_tx;
+  68:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart1_rx;
+  69:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart1_tx;
+  70:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart2_rx;
+  71:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart2_tx;
+  72:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart3_rx;
+  73:Core/Src/stm32g4xx_it.c **** extern DMA_HandleTypeDef hdma_usart3_tx;
+  74:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart4;
+  75:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart5;
+  76:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart1;
+  77:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart2;
+  78:Core/Src/stm32g4xx_it.c **** extern UART_HandleTypeDef huart3;
+  79:Core/Src/stm32g4xx_it.c **** extern TIM_HandleTypeDef htim20;
+  80:Core/Src/stm32g4xx_it.c **** 
+  81:Core/Src/stm32g4xx_it.c **** /* USER CODE BEGIN EV */
+  82:Core/Src/stm32g4xx_it.c **** 
+  83:Core/Src/stm32g4xx_it.c **** /* USER CODE END EV */
+  84:Core/Src/stm32g4xx_it.c **** 
+  85:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
+  86:Core/Src/stm32g4xx_it.c **** /*           Cortex-M4 Processor Interruption and Exception Handlers          */
+  87:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
+ARM GAS  /tmp/ccbRRtN0.s 			page 3
 
 
-  88:Core/Src/stm32g4xx_it.c **** void NMI_Handler(void)
-  89:Core/Src/stm32g4xx_it.c **** {
-  29              		.loc 1 89 1 view -0
+  88:Core/Src/stm32g4xx_it.c **** /**
+  89:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Non maskable interrupt.
+  90:Core/Src/stm32g4xx_it.c ****   */
+  91:Core/Src/stm32g4xx_it.c **** void NMI_Handler(void)
+  92:Core/Src/stm32g4xx_it.c **** {
+  29              		.loc 1 92 1 view -0
   30              		.cfi_startproc
   31              		@ Volatile: function does not return.
   32              		@ args = 0, pretend = 0, frame = 0
   33              		@ frame_needed = 0, uses_anonymous_args = 0
   34              		@ link register save eliminated.
   35              	.L2:
-  90:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 0 */
-  91:Core/Src/stm32g4xx_it.c **** 
-  92:Core/Src/stm32g4xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 0 */
-  93:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 1 */
-  94:Core/Src/stm32g4xx_it.c ****    while (1)
-  36              		.loc 1 94 4 view .LVU1
-  95:Core/Src/stm32g4xx_it.c ****   {
-  96:Core/Src/stm32g4xx_it.c ****   }
-  37              		.loc 1 96 3 view .LVU2
-  94:Core/Src/stm32g4xx_it.c ****   {
-  38              		.loc 1 94 10 view .LVU3
+  93:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 0 */
+  94:Core/Src/stm32g4xx_it.c **** 
+  95:Core/Src/stm32g4xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 0 */
+  96:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 1 */
+  97:Core/Src/stm32g4xx_it.c ****    while (1)
+  36              		.loc 1 97 4 view .LVU1
+  98:Core/Src/stm32g4xx_it.c ****   {
+  99:Core/Src/stm32g4xx_it.c ****   }
+  37              		.loc 1 99 3 view .LVU2
+  97:Core/Src/stm32g4xx_it.c ****   {
+  38              		.loc 1 97 10 view .LVU3
   39 0000 FEE7     		b	.L2
   40              		.cfi_endproc
   41              	.LFE329:
@@ -152,36 +155,36 @@ ARM GAS  /tmp/cckATNae.s 			page 1
   48              		.thumb_func
   50              	HardFault_Handler:
   51              	.LFB330:
-  97:Core/Src/stm32g4xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 1 */
-  98:Core/Src/stm32g4xx_it.c **** }
-  99:Core/Src/stm32g4xx_it.c **** 
- 100:Core/Src/stm32g4xx_it.c **** /**
- 101:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Hard fault interrupt.
- 102:Core/Src/stm32g4xx_it.c ****   */
- 103:Core/Src/stm32g4xx_it.c **** void HardFault_Handler(void)
- 104:Core/Src/stm32g4xx_it.c **** {
-  52              		.loc 1 104 1 view -0
+ 100:Core/Src/stm32g4xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 1 */
+ 101:Core/Src/stm32g4xx_it.c **** }
+ 102:Core/Src/stm32g4xx_it.c **** 
+ 103:Core/Src/stm32g4xx_it.c **** /**
+ 104:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Hard fault interrupt.
+ 105:Core/Src/stm32g4xx_it.c ****   */
+ 106:Core/Src/stm32g4xx_it.c **** void HardFault_Handler(void)
+ 107:Core/Src/stm32g4xx_it.c **** {
+  52              		.loc 1 107 1 view -0
   53              		.cfi_startproc
   54              		@ Volatile: function does not return.
   55              		@ args = 0, pretend = 0, frame = 0
   56              		@ frame_needed = 0, uses_anonymous_args = 0
   57              		@ link register save eliminated.
   58              	.L4:
- 105:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN HardFault_IRQn 0 */
- 106:Core/Src/stm32g4xx_it.c **** 
- 107:Core/Src/stm32g4xx_it.c ****   /* USER CODE END HardFault_IRQn 0 */
- 108:Core/Src/stm32g4xx_it.c ****   while (1)
-  59              		.loc 1 108 3 view .LVU5
- 109:Core/Src/stm32g4xx_it.c ****   {
- 110:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_HardFault_IRQn 0 */
- 111:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_HardFault_IRQn 0 */
- 112:Core/Src/stm32g4xx_it.c ****   }
-  60              		.loc 1 112 3 view .LVU6
- 108:Core/Src/stm32g4xx_it.c ****   {
-ARM GAS  /tmp/cckATNae.s 			page 4
+ 108:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN HardFault_IRQn 0 */
+ 109:Core/Src/stm32g4xx_it.c **** 
+ 110:Core/Src/stm32g4xx_it.c ****   /* USER CODE END HardFault_IRQn 0 */
+ 111:Core/Src/stm32g4xx_it.c ****   while (1)
+  59              		.loc 1 111 3 view .LVU5
+ 112:Core/Src/stm32g4xx_it.c ****   {
+ 113:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_HardFault_IRQn 0 */
+ 114:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_HardFault_IRQn 0 */
+ARM GAS  /tmp/ccbRRtN0.s 			page 4
 
 
-  61              		.loc 1 108 9 view .LVU7
+ 115:Core/Src/stm32g4xx_it.c ****   }
+  60              		.loc 1 115 3 view .LVU6
+ 111:Core/Src/stm32g4xx_it.c ****   {
+  61              		.loc 1 111 9 view .LVU7
   62 0000 FEE7     		b	.L4
   63              		.cfi_endproc
   64              	.LFE330:
@@ -193,32 +196,32 @@ ARM GAS  /tmp/cckATNae.s 			page 1
   71              		.thumb_func
   73              	MemManage_Handler:
   74              	.LFB331:
- 113:Core/Src/stm32g4xx_it.c **** }
- 114:Core/Src/stm32g4xx_it.c **** 
- 115:Core/Src/stm32g4xx_it.c **** /**
- 116:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Memory management fault.
- 117:Core/Src/stm32g4xx_it.c ****   */
- 118:Core/Src/stm32g4xx_it.c **** void MemManage_Handler(void)
- 119:Core/Src/stm32g4xx_it.c **** {
-  75              		.loc 1 119 1 view -0
+ 116:Core/Src/stm32g4xx_it.c **** }
+ 117:Core/Src/stm32g4xx_it.c **** 
+ 118:Core/Src/stm32g4xx_it.c **** /**
+ 119:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Memory management fault.
+ 120:Core/Src/stm32g4xx_it.c ****   */
+ 121:Core/Src/stm32g4xx_it.c **** void MemManage_Handler(void)
+ 122:Core/Src/stm32g4xx_it.c **** {
+  75              		.loc 1 122 1 view -0
   76              		.cfi_startproc
   77              		@ Volatile: function does not return.
   78              		@ args = 0, pretend = 0, frame = 0
   79              		@ frame_needed = 0, uses_anonymous_args = 0
   80              		@ link register save eliminated.
   81              	.L6:
- 120:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN MemoryManagement_IRQn 0 */
- 121:Core/Src/stm32g4xx_it.c **** 
- 122:Core/Src/stm32g4xx_it.c ****   /* USER CODE END MemoryManagement_IRQn 0 */
- 123:Core/Src/stm32g4xx_it.c ****   while (1)
-  82              		.loc 1 123 3 view .LVU9
- 124:Core/Src/stm32g4xx_it.c ****   {
- 125:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_MemoryManagement_IRQn 0 */
- 126:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_MemoryManagement_IRQn 0 */
- 127:Core/Src/stm32g4xx_it.c ****   }
-  83              		.loc 1 127 3 view .LVU10
- 123:Core/Src/stm32g4xx_it.c ****   {
-  84              		.loc 1 123 9 view .LVU11
+ 123:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN MemoryManagement_IRQn 0 */
+ 124:Core/Src/stm32g4xx_it.c **** 
+ 125:Core/Src/stm32g4xx_it.c ****   /* USER CODE END MemoryManagement_IRQn 0 */
+ 126:Core/Src/stm32g4xx_it.c ****   while (1)
+  82              		.loc 1 126 3 view .LVU9
+ 127:Core/Src/stm32g4xx_it.c ****   {
+ 128:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_MemoryManagement_IRQn 0 */
+ 129:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_MemoryManagement_IRQn 0 */
+ 130:Core/Src/stm32g4xx_it.c ****   }
+  83              		.loc 1 130 3 view .LVU10
+ 126:Core/Src/stm32g4xx_it.c ****   {
+  84              		.loc 1 126 9 view .LVU11
   85 0000 FEE7     		b	.L6
   86              		.cfi_endproc
   87              	.LFE331:
@@ -230,35 +233,35 @@ ARM GAS  /tmp/cckATNae.s 			page 1
   94              		.thumb_func
   96              	BusFault_Handler:
   97              	.LFB332:
- 128:Core/Src/stm32g4xx_it.c **** }
- 129:Core/Src/stm32g4xx_it.c **** 
- 130:Core/Src/stm32g4xx_it.c **** /**
- 131:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Prefetch fault, memory access fault.
- 132:Core/Src/stm32g4xx_it.c ****   */
- 133:Core/Src/stm32g4xx_it.c **** void BusFault_Handler(void)
- 134:Core/Src/stm32g4xx_it.c **** {
-  98              		.loc 1 134 1 view -0
-ARM GAS  /tmp/cckATNae.s 			page 5
+ 131:Core/Src/stm32g4xx_it.c **** }
+ 132:Core/Src/stm32g4xx_it.c **** 
+ 133:Core/Src/stm32g4xx_it.c **** /**
+ 134:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Prefetch fault, memory access fault.
+ 135:Core/Src/stm32g4xx_it.c ****   */
+ARM GAS  /tmp/ccbRRtN0.s 			page 5
 
 
+ 136:Core/Src/stm32g4xx_it.c **** void BusFault_Handler(void)
+ 137:Core/Src/stm32g4xx_it.c **** {
+  98              		.loc 1 137 1 view -0
   99              		.cfi_startproc
  100              		@ Volatile: function does not return.
  101              		@ args = 0, pretend = 0, frame = 0
  102              		@ frame_needed = 0, uses_anonymous_args = 0
  103              		@ link register save eliminated.
  104              	.L8:
- 135:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN BusFault_IRQn 0 */
- 136:Core/Src/stm32g4xx_it.c **** 
- 137:Core/Src/stm32g4xx_it.c ****   /* USER CODE END BusFault_IRQn 0 */
- 138:Core/Src/stm32g4xx_it.c ****   while (1)
- 105              		.loc 1 138 3 view .LVU13
- 139:Core/Src/stm32g4xx_it.c ****   {
- 140:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_BusFault_IRQn 0 */
- 141:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_BusFault_IRQn 0 */
- 142:Core/Src/stm32g4xx_it.c ****   }
- 106              		.loc 1 142 3 view .LVU14
- 138:Core/Src/stm32g4xx_it.c ****   {
- 107              		.loc 1 138 9 view .LVU15
+ 138:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN BusFault_IRQn 0 */
+ 139:Core/Src/stm32g4xx_it.c **** 
+ 140:Core/Src/stm32g4xx_it.c ****   /* USER CODE END BusFault_IRQn 0 */
+ 141:Core/Src/stm32g4xx_it.c ****   while (1)
+ 105              		.loc 1 141 3 view .LVU13
+ 142:Core/Src/stm32g4xx_it.c ****   {
+ 143:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_BusFault_IRQn 0 */
+ 144:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_BusFault_IRQn 0 */
+ 145:Core/Src/stm32g4xx_it.c ****   }
+ 106              		.loc 1 145 3 view .LVU14
+ 141:Core/Src/stm32g4xx_it.c ****   {
+ 107              		.loc 1 141 9 view .LVU15
  108 0000 FEE7     		b	.L8
  109              		.cfi_endproc
  110              	.LFE332:
@@ -270,37 +273,37 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  117              		.thumb_func
  119              	UsageFault_Handler:
  120              	.LFB333:
- 143:Core/Src/stm32g4xx_it.c **** }
- 144:Core/Src/stm32g4xx_it.c **** 
- 145:Core/Src/stm32g4xx_it.c **** /**
- 146:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Undefined instruction or illegal state.
- 147:Core/Src/stm32g4xx_it.c ****   */
- 148:Core/Src/stm32g4xx_it.c **** void UsageFault_Handler(void)
- 149:Core/Src/stm32g4xx_it.c **** {
- 121              		.loc 1 149 1 view -0
+ 146:Core/Src/stm32g4xx_it.c **** }
+ 147:Core/Src/stm32g4xx_it.c **** 
+ 148:Core/Src/stm32g4xx_it.c **** /**
+ 149:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Undefined instruction or illegal state.
+ 150:Core/Src/stm32g4xx_it.c ****   */
+ 151:Core/Src/stm32g4xx_it.c **** void UsageFault_Handler(void)
+ 152:Core/Src/stm32g4xx_it.c **** {
+ 121              		.loc 1 152 1 view -0
  122              		.cfi_startproc
  123              		@ Volatile: function does not return.
  124              		@ args = 0, pretend = 0, frame = 0
  125              		@ frame_needed = 0, uses_anonymous_args = 0
  126              		@ link register save eliminated.
  127              	.L10:
- 150:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UsageFault_IRQn 0 */
- 151:Core/Src/stm32g4xx_it.c **** 
- 152:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UsageFault_IRQn 0 */
- 153:Core/Src/stm32g4xx_it.c ****   while (1)
- 128              		.loc 1 153 3 view .LVU17
- 154:Core/Src/stm32g4xx_it.c ****   {
- 155:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_UsageFault_IRQn 0 */
- 156:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_UsageFault_IRQn 0 */
- 157:Core/Src/stm32g4xx_it.c ****   }
- 129              		.loc 1 157 3 view .LVU18
- 153:Core/Src/stm32g4xx_it.c ****   {
- 130              		.loc 1 153 9 view .LVU19
+ 153:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UsageFault_IRQn 0 */
+ 154:Core/Src/stm32g4xx_it.c **** 
+ 155:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UsageFault_IRQn 0 */
+ 156:Core/Src/stm32g4xx_it.c ****   while (1)
+ 128              		.loc 1 156 3 view .LVU17
+ 157:Core/Src/stm32g4xx_it.c ****   {
+ 158:Core/Src/stm32g4xx_it.c ****     /* USER CODE BEGIN W1_UsageFault_IRQn 0 */
+ 159:Core/Src/stm32g4xx_it.c ****     /* USER CODE END W1_UsageFault_IRQn 0 */
+ 160:Core/Src/stm32g4xx_it.c ****   }
+ 129              		.loc 1 160 3 view .LVU18
+ 156:Core/Src/stm32g4xx_it.c ****   {
+ARM GAS  /tmp/ccbRRtN0.s 			page 6
+
+
+ 130              		.loc 1 156 9 view .LVU19
  131 0000 FEE7     		b	.L10
  132              		.cfi_endproc
-ARM GAS  /tmp/cckATNae.s 			page 6
-
-
  133              	.LFE333:
  135              		.section	.text.DebugMon_Handler,"ax",%progbits
  136              		.align	1
@@ -310,26 +313,26 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  140              		.thumb_func
  142              	DebugMon_Handler:
  143              	.LFB334:
- 158:Core/Src/stm32g4xx_it.c **** }
- 159:Core/Src/stm32g4xx_it.c **** 
- 160:Core/Src/stm32g4xx_it.c **** /**
- 161:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Debug monitor.
- 162:Core/Src/stm32g4xx_it.c ****   */
- 163:Core/Src/stm32g4xx_it.c **** void DebugMon_Handler(void)
- 164:Core/Src/stm32g4xx_it.c **** {
- 144              		.loc 1 164 1 view -0
+ 161:Core/Src/stm32g4xx_it.c **** }
+ 162:Core/Src/stm32g4xx_it.c **** 
+ 163:Core/Src/stm32g4xx_it.c **** /**
+ 164:Core/Src/stm32g4xx_it.c ****   * @brief This function handles Debug monitor.
+ 165:Core/Src/stm32g4xx_it.c ****   */
+ 166:Core/Src/stm32g4xx_it.c **** void DebugMon_Handler(void)
+ 167:Core/Src/stm32g4xx_it.c **** {
+ 144              		.loc 1 167 1 view -0
  145              		.cfi_startproc
  146              		@ args = 0, pretend = 0, frame = 0
  147              		@ frame_needed = 0, uses_anonymous_args = 0
  148              		@ link register save eliminated.
- 165:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DebugMonitor_IRQn 0 */
- 166:Core/Src/stm32g4xx_it.c **** 
- 167:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DebugMonitor_IRQn 0 */
- 168:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DebugMonitor_IRQn 1 */
+ 168:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DebugMonitor_IRQn 0 */
  169:Core/Src/stm32g4xx_it.c **** 
- 170:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DebugMonitor_IRQn 1 */
- 171:Core/Src/stm32g4xx_it.c **** }
- 149              		.loc 1 171 1 view .LVU21
+ 170:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DebugMonitor_IRQn 0 */
+ 171:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DebugMonitor_IRQn 1 */
+ 172:Core/Src/stm32g4xx_it.c **** 
+ 173:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DebugMonitor_IRQn 1 */
+ 174:Core/Src/stm32g4xx_it.c **** }
+ 149              		.loc 1 174 1 view .LVU21
  150 0000 7047     		bx	lr
  151              		.cfi_endproc
  152              	.LFE334:
@@ -341,43 +344,43 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  159              		.thumb_func
  161              	DMA1_Channel1_IRQHandler:
  162              	.LFB335:
- 172:Core/Src/stm32g4xx_it.c **** 
- 173:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
- 174:Core/Src/stm32g4xx_it.c **** /* STM32G4xx Peripheral Interrupt Handlers                                    */
- 175:Core/Src/stm32g4xx_it.c **** /* Add here the Interrupt Handlers for the used peripherals.                  */
- 176:Core/Src/stm32g4xx_it.c **** /* For the available peripheral interrupt handler names,                      */
- 177:Core/Src/stm32g4xx_it.c **** /* please refer to the startup file (startup_stm32g4xx.s).                    */
- 178:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
- 179:Core/Src/stm32g4xx_it.c **** 
- 180:Core/Src/stm32g4xx_it.c **** /**
- 181:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel1 global interrupt.
- 182:Core/Src/stm32g4xx_it.c ****   */
- 183:Core/Src/stm32g4xx_it.c **** void DMA1_Channel1_IRQHandler(void)
- 184:Core/Src/stm32g4xx_it.c **** {
- 163              		.loc 1 184 1 view -0
+ 175:Core/Src/stm32g4xx_it.c **** 
+ 176:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
+ 177:Core/Src/stm32g4xx_it.c **** /* STM32G4xx Peripheral Interrupt Handlers                                    */
+ 178:Core/Src/stm32g4xx_it.c **** /* Add here the Interrupt Handlers for the used peripherals.                  */
+ 179:Core/Src/stm32g4xx_it.c **** /* For the available peripheral interrupt handler names,                      */
+ 180:Core/Src/stm32g4xx_it.c **** /* please refer to the startup file (startup_stm32g4xx.s).                    */
+ 181:Core/Src/stm32g4xx_it.c **** /******************************************************************************/
+ 182:Core/Src/stm32g4xx_it.c **** 
+ 183:Core/Src/stm32g4xx_it.c **** /**
+ 184:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel1 global interrupt.
+ 185:Core/Src/stm32g4xx_it.c ****   */
+ 186:Core/Src/stm32g4xx_it.c **** void DMA1_Channel1_IRQHandler(void)
+ 187:Core/Src/stm32g4xx_it.c **** {
+ 163              		.loc 1 187 1 view -0
+ARM GAS  /tmp/ccbRRtN0.s 			page 7
+
+
  164              		.cfi_startproc
  165              		@ args = 0, pretend = 0, frame = 0
  166              		@ frame_needed = 0, uses_anonymous_args = 0
-ARM GAS  /tmp/cckATNae.s 			page 7
-
-
  167 0000 08B5     		push	{r3, lr}
  168              		.cfi_def_cfa_offset 8
  169              		.cfi_offset 3, -8
  170              		.cfi_offset 14, -4
- 185:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel1_IRQn 0 */
- 186:Core/Src/stm32g4xx_it.c **** 
- 187:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel1_IRQn 0 */
- 188:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart1_rx);
- 171              		.loc 1 188 3 view .LVU23
+ 188:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel1_IRQn 0 */
+ 189:Core/Src/stm32g4xx_it.c **** 
+ 190:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel1_IRQn 0 */
+ 191:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart1_rx);
+ 171              		.loc 1 191 3 view .LVU23
  172 0002 0248     		ldr	r0, .L14
  173 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  174              	.LVL0:
- 189:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel1_IRQn 1 */
- 190:Core/Src/stm32g4xx_it.c **** 
- 191:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel1_IRQn 1 */
- 192:Core/Src/stm32g4xx_it.c **** }
- 175              		.loc 1 192 1 is_stmt 0 view .LVU24
+ 192:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel1_IRQn 1 */
+ 193:Core/Src/stm32g4xx_it.c **** 
+ 194:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel1_IRQn 1 */
+ 195:Core/Src/stm32g4xx_it.c **** }
+ 175              		.loc 1 195 1 is_stmt 0 view .LVU24
  176 0008 08BD     		pop	{r3, pc}
  177              	.L15:
  178 000a 00BF     		.align	2
@@ -393,13 +396,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  189              		.thumb_func
  191              	DMA1_Channel2_IRQHandler:
  192              	.LFB336:
- 193:Core/Src/stm32g4xx_it.c **** 
- 194:Core/Src/stm32g4xx_it.c **** /**
- 195:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel2 global interrupt.
- 196:Core/Src/stm32g4xx_it.c ****   */
- 197:Core/Src/stm32g4xx_it.c **** void DMA1_Channel2_IRQHandler(void)
- 198:Core/Src/stm32g4xx_it.c **** {
- 193              		.loc 1 198 1 is_stmt 1 view -0
+ 196:Core/Src/stm32g4xx_it.c **** 
+ 197:Core/Src/stm32g4xx_it.c **** /**
+ 198:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel2 global interrupt.
+ 199:Core/Src/stm32g4xx_it.c ****   */
+ 200:Core/Src/stm32g4xx_it.c **** void DMA1_Channel2_IRQHandler(void)
+ 201:Core/Src/stm32g4xx_it.c **** {
+ 193              		.loc 1 201 1 is_stmt 1 view -0
  194              		.cfi_startproc
  195              		@ args = 0, pretend = 0, frame = 0
  196              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -407,22 +410,22 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  198              		.cfi_def_cfa_offset 8
  199              		.cfi_offset 3, -8
  200              		.cfi_offset 14, -4
- 199:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel2_IRQn 0 */
- 200:Core/Src/stm32g4xx_it.c **** 
- 201:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel2_IRQn 0 */
- 202:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart1_tx);
- 201              		.loc 1 202 3 view .LVU26
+ 202:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel2_IRQn 0 */
+ 203:Core/Src/stm32g4xx_it.c **** 
+ 204:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel2_IRQn 0 */
+ 205:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart1_tx);
+ 201              		.loc 1 205 3 view .LVU26
  202 0002 0248     		ldr	r0, .L18
  203 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  204              	.LVL1:
- 203:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel2_IRQn 1 */
- 204:Core/Src/stm32g4xx_it.c **** 
- 205:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel2_IRQn 1 */
-ARM GAS  /tmp/cckATNae.s 			page 8
+ARM GAS  /tmp/ccbRRtN0.s 			page 8
 
 
- 206:Core/Src/stm32g4xx_it.c **** }
- 205              		.loc 1 206 1 is_stmt 0 view .LVU27
+ 206:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel2_IRQn 1 */
+ 207:Core/Src/stm32g4xx_it.c **** 
+ 208:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel2_IRQn 1 */
+ 209:Core/Src/stm32g4xx_it.c **** }
+ 205              		.loc 1 209 1 is_stmt 0 view .LVU27
  206 0008 08BD     		pop	{r3, pc}
  207              	.L19:
  208 000a 00BF     		.align	2
@@ -438,13 +441,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  219              		.thumb_func
  221              	DMA1_Channel3_IRQHandler:
  222              	.LFB337:
- 207:Core/Src/stm32g4xx_it.c **** 
- 208:Core/Src/stm32g4xx_it.c **** /**
- 209:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel3 global interrupt.
- 210:Core/Src/stm32g4xx_it.c ****   */
- 211:Core/Src/stm32g4xx_it.c **** void DMA1_Channel3_IRQHandler(void)
- 212:Core/Src/stm32g4xx_it.c **** {
- 223              		.loc 1 212 1 is_stmt 1 view -0
+ 210:Core/Src/stm32g4xx_it.c **** 
+ 211:Core/Src/stm32g4xx_it.c **** /**
+ 212:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel3 global interrupt.
+ 213:Core/Src/stm32g4xx_it.c ****   */
+ 214:Core/Src/stm32g4xx_it.c **** void DMA1_Channel3_IRQHandler(void)
+ 215:Core/Src/stm32g4xx_it.c **** {
+ 223              		.loc 1 215 1 is_stmt 1 view -0
  224              		.cfi_startproc
  225              		@ args = 0, pretend = 0, frame = 0
  226              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -452,19 +455,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  228              		.cfi_def_cfa_offset 8
  229              		.cfi_offset 3, -8
  230              		.cfi_offset 14, -4
- 213:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel3_IRQn 0 */
- 214:Core/Src/stm32g4xx_it.c **** 
- 215:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel3_IRQn 0 */
- 216:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart2_rx);
- 231              		.loc 1 216 3 view .LVU29
+ 216:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel3_IRQn 0 */
+ 217:Core/Src/stm32g4xx_it.c **** 
+ 218:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel3_IRQn 0 */
+ 219:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart2_rx);
+ 231              		.loc 1 219 3 view .LVU29
  232 0002 0248     		ldr	r0, .L22
  233 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  234              	.LVL2:
- 217:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel3_IRQn 1 */
- 218:Core/Src/stm32g4xx_it.c **** 
- 219:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel3_IRQn 1 */
- 220:Core/Src/stm32g4xx_it.c **** }
- 235              		.loc 1 220 1 is_stmt 0 view .LVU30
+ 220:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel3_IRQn 1 */
+ 221:Core/Src/stm32g4xx_it.c **** 
+ 222:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel3_IRQn 1 */
+ 223:Core/Src/stm32g4xx_it.c **** }
+ 235              		.loc 1 223 1 is_stmt 0 view .LVU30
  236 0008 08BD     		pop	{r3, pc}
  237              	.L23:
  238 000a 00BF     		.align	2
@@ -475,21 +478,21 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  244              		.section	.text.DMA1_Channel4_IRQHandler,"ax",%progbits
  245              		.align	1
  246              		.global	DMA1_Channel4_IRQHandler
+ARM GAS  /tmp/ccbRRtN0.s 			page 9
+
+
  247              		.syntax unified
  248              		.thumb
  249              		.thumb_func
-ARM GAS  /tmp/cckATNae.s 			page 9
-
-
  251              	DMA1_Channel4_IRQHandler:
  252              	.LFB338:
- 221:Core/Src/stm32g4xx_it.c **** 
- 222:Core/Src/stm32g4xx_it.c **** /**
- 223:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel4 global interrupt.
- 224:Core/Src/stm32g4xx_it.c ****   */
- 225:Core/Src/stm32g4xx_it.c **** void DMA1_Channel4_IRQHandler(void)
- 226:Core/Src/stm32g4xx_it.c **** {
- 253              		.loc 1 226 1 is_stmt 1 view -0
+ 224:Core/Src/stm32g4xx_it.c **** 
+ 225:Core/Src/stm32g4xx_it.c **** /**
+ 226:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel4 global interrupt.
+ 227:Core/Src/stm32g4xx_it.c ****   */
+ 228:Core/Src/stm32g4xx_it.c **** void DMA1_Channel4_IRQHandler(void)
+ 229:Core/Src/stm32g4xx_it.c **** {
+ 253              		.loc 1 229 1 is_stmt 1 view -0
  254              		.cfi_startproc
  255              		@ args = 0, pretend = 0, frame = 0
  256              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -497,19 +500,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  258              		.cfi_def_cfa_offset 8
  259              		.cfi_offset 3, -8
  260              		.cfi_offset 14, -4
- 227:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel4_IRQn 0 */
- 228:Core/Src/stm32g4xx_it.c **** 
- 229:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel4_IRQn 0 */
- 230:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart2_tx);
- 261              		.loc 1 230 3 view .LVU32
+ 230:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel4_IRQn 0 */
+ 231:Core/Src/stm32g4xx_it.c **** 
+ 232:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel4_IRQn 0 */
+ 233:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart2_tx);
+ 261              		.loc 1 233 3 view .LVU32
  262 0002 0248     		ldr	r0, .L26
  263 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  264              	.LVL3:
- 231:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel4_IRQn 1 */
- 232:Core/Src/stm32g4xx_it.c **** 
- 233:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel4_IRQn 1 */
- 234:Core/Src/stm32g4xx_it.c **** }
- 265              		.loc 1 234 1 is_stmt 0 view .LVU33
+ 234:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel4_IRQn 1 */
+ 235:Core/Src/stm32g4xx_it.c **** 
+ 236:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel4_IRQn 1 */
+ 237:Core/Src/stm32g4xx_it.c **** }
+ 265              		.loc 1 237 1 is_stmt 0 view .LVU33
  266 0008 08BD     		pop	{r3, pc}
  267              	.L27:
  268 000a 00BF     		.align	2
@@ -525,36 +528,36 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  279              		.thumb_func
  281              	DMA1_Channel5_IRQHandler:
  282              	.LFB339:
- 235:Core/Src/stm32g4xx_it.c **** 
- 236:Core/Src/stm32g4xx_it.c **** /**
- 237:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel5 global interrupt.
- 238:Core/Src/stm32g4xx_it.c ****   */
- 239:Core/Src/stm32g4xx_it.c **** void DMA1_Channel5_IRQHandler(void)
- 240:Core/Src/stm32g4xx_it.c **** {
- 283              		.loc 1 240 1 is_stmt 1 view -0
+ 238:Core/Src/stm32g4xx_it.c **** 
+ 239:Core/Src/stm32g4xx_it.c **** /**
+ 240:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel5 global interrupt.
+ 241:Core/Src/stm32g4xx_it.c ****   */
+ 242:Core/Src/stm32g4xx_it.c **** void DMA1_Channel5_IRQHandler(void)
+ 243:Core/Src/stm32g4xx_it.c **** {
+ 283              		.loc 1 243 1 is_stmt 1 view -0
  284              		.cfi_startproc
  285              		@ args = 0, pretend = 0, frame = 0
  286              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /tmp/ccbRRtN0.s 			page 10
+
+
  287 0000 08B5     		push	{r3, lr}
  288              		.cfi_def_cfa_offset 8
  289              		.cfi_offset 3, -8
-ARM GAS  /tmp/cckATNae.s 			page 10
-
-
  290              		.cfi_offset 14, -4
- 241:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel5_IRQn 0 */
- 242:Core/Src/stm32g4xx_it.c **** 
- 243:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel5_IRQn 0 */
- 244:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart3_rx);
- 291              		.loc 1 244 3 view .LVU35
+ 244:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel5_IRQn 0 */
+ 245:Core/Src/stm32g4xx_it.c **** 
+ 246:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel5_IRQn 0 */
+ 247:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart3_rx);
+ 291              		.loc 1 247 3 view .LVU35
  292 0002 0248     		ldr	r0, .L30
  293 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  294              	.LVL4:
- 245:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel5_IRQn 1 */
- 246:Core/Src/stm32g4xx_it.c **** 
- 247:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel5_IRQn 1 */
- 248:Core/Src/stm32g4xx_it.c **** }
- 295              		.loc 1 248 1 is_stmt 0 view .LVU36
+ 248:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel5_IRQn 1 */
+ 249:Core/Src/stm32g4xx_it.c **** 
+ 250:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel5_IRQn 1 */
+ 251:Core/Src/stm32g4xx_it.c **** }
+ 295              		.loc 1 251 1 is_stmt 0 view .LVU36
  296 0008 08BD     		pop	{r3, pc}
  297              	.L31:
  298 000a 00BF     		.align	2
@@ -570,13 +573,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  309              		.thumb_func
  311              	DMA1_Channel6_IRQHandler:
  312              	.LFB340:
- 249:Core/Src/stm32g4xx_it.c **** 
- 250:Core/Src/stm32g4xx_it.c **** /**
- 251:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel6 global interrupt.
- 252:Core/Src/stm32g4xx_it.c ****   */
- 253:Core/Src/stm32g4xx_it.c **** void DMA1_Channel6_IRQHandler(void)
- 254:Core/Src/stm32g4xx_it.c **** {
- 313              		.loc 1 254 1 is_stmt 1 view -0
+ 252:Core/Src/stm32g4xx_it.c **** 
+ 253:Core/Src/stm32g4xx_it.c **** /**
+ 254:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel6 global interrupt.
+ 255:Core/Src/stm32g4xx_it.c ****   */
+ 256:Core/Src/stm32g4xx_it.c **** void DMA1_Channel6_IRQHandler(void)
+ 257:Core/Src/stm32g4xx_it.c **** {
+ 313              		.loc 1 257 1 is_stmt 1 view -0
  314              		.cfi_startproc
  315              		@ args = 0, pretend = 0, frame = 0
  316              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -584,23 +587,23 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  318              		.cfi_def_cfa_offset 8
  319              		.cfi_offset 3, -8
  320              		.cfi_offset 14, -4
- 255:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel6_IRQn 0 */
- 256:Core/Src/stm32g4xx_it.c **** 
- 257:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel6_IRQn 0 */
- 258:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart3_tx);
- 321              		.loc 1 258 3 view .LVU38
+ 258:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel6_IRQn 0 */
+ 259:Core/Src/stm32g4xx_it.c **** 
+ 260:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel6_IRQn 0 */
+ 261:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_usart3_tx);
+ 321              		.loc 1 261 3 view .LVU38
  322 0002 0248     		ldr	r0, .L34
  323 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  324              	.LVL5:
- 259:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel6_IRQn 1 */
- 260:Core/Src/stm32g4xx_it.c **** 
- 261:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel6_IRQn 1 */
- 262:Core/Src/stm32g4xx_it.c **** }
- 325              		.loc 1 262 1 is_stmt 0 view .LVU39
+ 262:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel6_IRQn 1 */
+ 263:Core/Src/stm32g4xx_it.c **** 
+ 264:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel6_IRQn 1 */
+ARM GAS  /tmp/ccbRRtN0.s 			page 11
+
+
+ 265:Core/Src/stm32g4xx_it.c **** }
+ 325              		.loc 1 265 1 is_stmt 0 view .LVU39
  326 0008 08BD     		pop	{r3, pc}
-ARM GAS  /tmp/cckATNae.s 			page 11
-
-
  327              	.L35:
  328 000a 00BF     		.align	2
  329              	.L34:
@@ -615,13 +618,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  339              		.thumb_func
  341              	DMA1_Channel7_IRQHandler:
  342              	.LFB341:
- 263:Core/Src/stm32g4xx_it.c **** 
- 264:Core/Src/stm32g4xx_it.c **** /**
- 265:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel7 global interrupt.
- 266:Core/Src/stm32g4xx_it.c ****   */
- 267:Core/Src/stm32g4xx_it.c **** void DMA1_Channel7_IRQHandler(void)
- 268:Core/Src/stm32g4xx_it.c **** {
- 343              		.loc 1 268 1 is_stmt 1 view -0
+ 266:Core/Src/stm32g4xx_it.c **** 
+ 267:Core/Src/stm32g4xx_it.c **** /**
+ 268:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel7 global interrupt.
+ 269:Core/Src/stm32g4xx_it.c ****   */
+ 270:Core/Src/stm32g4xx_it.c **** void DMA1_Channel7_IRQHandler(void)
+ 271:Core/Src/stm32g4xx_it.c **** {
+ 343              		.loc 1 271 1 is_stmt 1 view -0
  344              		.cfi_startproc
  345              		@ args = 0, pretend = 0, frame = 0
  346              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -629,19 +632,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  348              		.cfi_def_cfa_offset 8
  349              		.cfi_offset 3, -8
  350              		.cfi_offset 14, -4
- 269:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel7_IRQn 0 */
- 270:Core/Src/stm32g4xx_it.c **** 
- 271:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel7_IRQn 0 */
- 272:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart4_rx);
- 351              		.loc 1 272 3 view .LVU41
+ 272:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel7_IRQn 0 */
+ 273:Core/Src/stm32g4xx_it.c **** 
+ 274:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel7_IRQn 0 */
+ 275:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart4_rx);
+ 351              		.loc 1 275 3 view .LVU41
  352 0002 0248     		ldr	r0, .L38
  353 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  354              	.LVL6:
- 273:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel7_IRQn 1 */
- 274:Core/Src/stm32g4xx_it.c **** 
- 275:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel7_IRQn 1 */
- 276:Core/Src/stm32g4xx_it.c **** }
- 355              		.loc 1 276 1 is_stmt 0 view .LVU42
+ 276:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel7_IRQn 1 */
+ 277:Core/Src/stm32g4xx_it.c **** 
+ 278:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel7_IRQn 1 */
+ 279:Core/Src/stm32g4xx_it.c **** }
+ 355              		.loc 1 279 1 is_stmt 0 view .LVU42
  356 0008 08BD     		pop	{r3, pc}
  357              	.L39:
  358 000a 00BF     		.align	2
@@ -655,18 +658,18 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  367              		.syntax unified
  368              		.thumb
  369              		.thumb_func
+ARM GAS  /tmp/ccbRRtN0.s 			page 12
+
+
  371              	TIM1_BRK_TIM15_IRQHandler:
  372              	.LFB342:
- 277:Core/Src/stm32g4xx_it.c **** 
-ARM GAS  /tmp/cckATNae.s 			page 12
-
-
- 278:Core/Src/stm32g4xx_it.c **** /**
- 279:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 break interrupt and TIM15 global interrupt.
- 280:Core/Src/stm32g4xx_it.c ****   */
- 281:Core/Src/stm32g4xx_it.c **** void TIM1_BRK_TIM15_IRQHandler(void)
- 282:Core/Src/stm32g4xx_it.c **** {
- 373              		.loc 1 282 1 is_stmt 1 view -0
+ 280:Core/Src/stm32g4xx_it.c **** 
+ 281:Core/Src/stm32g4xx_it.c **** /**
+ 282:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 break interrupt and TIM15 global interrupt.
+ 283:Core/Src/stm32g4xx_it.c ****   */
+ 284:Core/Src/stm32g4xx_it.c **** void TIM1_BRK_TIM15_IRQHandler(void)
+ 285:Core/Src/stm32g4xx_it.c **** {
+ 373              		.loc 1 285 1 is_stmt 1 view -0
  374              		.cfi_startproc
  375              		@ args = 0, pretend = 0, frame = 0
  376              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -674,19 +677,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  378              		.cfi_def_cfa_offset 8
  379              		.cfi_offset 3, -8
  380              		.cfi_offset 14, -4
- 283:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_BRK_TIM15_IRQn 0 */
- 284:Core/Src/stm32g4xx_it.c **** 
- 285:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_BRK_TIM15_IRQn 0 */
- 286:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
- 381              		.loc 1 286 3 view .LVU44
+ 286:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_BRK_TIM15_IRQn 0 */
+ 287:Core/Src/stm32g4xx_it.c **** 
+ 288:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_BRK_TIM15_IRQn 0 */
+ 289:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
+ 381              		.loc 1 289 3 view .LVU44
  382 0002 0248     		ldr	r0, .L42
  383 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  384              	.LVL7:
- 287:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_BRK_TIM15_IRQn 1 */
- 288:Core/Src/stm32g4xx_it.c **** 
- 289:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_BRK_TIM15_IRQn 1 */
- 290:Core/Src/stm32g4xx_it.c **** }
- 385              		.loc 1 290 1 is_stmt 0 view .LVU45
+ 290:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_BRK_TIM15_IRQn 1 */
+ 291:Core/Src/stm32g4xx_it.c **** 
+ 292:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_BRK_TIM15_IRQn 1 */
+ 293:Core/Src/stm32g4xx_it.c **** }
+ 385              		.loc 1 293 1 is_stmt 0 view .LVU45
  386 0008 08BD     		pop	{r3, pc}
  387              	.L43:
  388 000a 00BF     		.align	2
@@ -702,36 +705,36 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  399              		.thumb_func
  401              	TIM1_UP_TIM16_IRQHandler:
  402              	.LFB343:
- 291:Core/Src/stm32g4xx_it.c **** 
- 292:Core/Src/stm32g4xx_it.c **** /**
- 293:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 update interrupt and TIM16 global interrupt.
- 294:Core/Src/stm32g4xx_it.c ****   */
- 295:Core/Src/stm32g4xx_it.c **** void TIM1_UP_TIM16_IRQHandler(void)
- 296:Core/Src/stm32g4xx_it.c **** {
- 403              		.loc 1 296 1 is_stmt 1 view -0
+ 294:Core/Src/stm32g4xx_it.c **** 
+ 295:Core/Src/stm32g4xx_it.c **** /**
+ 296:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 update interrupt and TIM16 global interrupt.
+ 297:Core/Src/stm32g4xx_it.c ****   */
+ 298:Core/Src/stm32g4xx_it.c **** void TIM1_UP_TIM16_IRQHandler(void)
+ 299:Core/Src/stm32g4xx_it.c **** {
+ 403              		.loc 1 299 1 is_stmt 1 view -0
  404              		.cfi_startproc
  405              		@ args = 0, pretend = 0, frame = 0
  406              		@ frame_needed = 0, uses_anonymous_args = 0
  407 0000 08B5     		push	{r3, lr}
  408              		.cfi_def_cfa_offset 8
  409              		.cfi_offset 3, -8
+ARM GAS  /tmp/ccbRRtN0.s 			page 13
+
+
  410              		.cfi_offset 14, -4
- 297:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_UP_TIM16_IRQn 0 */
- 298:Core/Src/stm32g4xx_it.c **** 
-ARM GAS  /tmp/cckATNae.s 			page 13
-
-
- 299:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_UP_TIM16_IRQn 0 */
- 300:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
- 411              		.loc 1 300 3 view .LVU47
+ 300:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_UP_TIM16_IRQn 0 */
+ 301:Core/Src/stm32g4xx_it.c **** 
+ 302:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_UP_TIM16_IRQn 0 */
+ 303:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
+ 411              		.loc 1 303 3 view .LVU47
  412 0002 0248     		ldr	r0, .L46
  413 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  414              	.LVL8:
- 301:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_UP_TIM16_IRQn 1 */
- 302:Core/Src/stm32g4xx_it.c **** 
- 303:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_UP_TIM16_IRQn 1 */
- 304:Core/Src/stm32g4xx_it.c **** }
- 415              		.loc 1 304 1 is_stmt 0 view .LVU48
+ 304:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_UP_TIM16_IRQn 1 */
+ 305:Core/Src/stm32g4xx_it.c **** 
+ 306:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_UP_TIM16_IRQn 1 */
+ 307:Core/Src/stm32g4xx_it.c **** }
+ 415              		.loc 1 307 1 is_stmt 0 view .LVU48
  416 0008 08BD     		pop	{r3, pc}
  417              	.L47:
  418 000a 00BF     		.align	2
@@ -747,13 +750,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  429              		.thumb_func
  431              	TIM1_TRG_COM_TIM17_IRQHandler:
  432              	.LFB344:
- 305:Core/Src/stm32g4xx_it.c **** 
- 306:Core/Src/stm32g4xx_it.c **** /**
- 307:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 trigger and commutation interrupts and TIM17 global interrupt
- 308:Core/Src/stm32g4xx_it.c ****   */
- 309:Core/Src/stm32g4xx_it.c **** void TIM1_TRG_COM_TIM17_IRQHandler(void)
- 310:Core/Src/stm32g4xx_it.c **** {
- 433              		.loc 1 310 1 is_stmt 1 view -0
+ 308:Core/Src/stm32g4xx_it.c **** 
+ 309:Core/Src/stm32g4xx_it.c **** /**
+ 310:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 trigger and commutation interrupts and TIM17 global interrupt
+ 311:Core/Src/stm32g4xx_it.c ****   */
+ 312:Core/Src/stm32g4xx_it.c **** void TIM1_TRG_COM_TIM17_IRQHandler(void)
+ 313:Core/Src/stm32g4xx_it.c **** {
+ 433              		.loc 1 313 1 is_stmt 1 view -0
  434              		.cfi_startproc
  435              		@ args = 0, pretend = 0, frame = 0
  436              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -761,26 +764,26 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  438              		.cfi_def_cfa_offset 8
  439              		.cfi_offset 3, -8
  440              		.cfi_offset 14, -4
- 311:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_TRG_COM_TIM17_IRQn 0 */
- 312:Core/Src/stm32g4xx_it.c **** 
- 313:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_TRG_COM_TIM17_IRQn 0 */
- 314:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
- 441              		.loc 1 314 3 view .LVU50
+ 314:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_TRG_COM_TIM17_IRQn 0 */
+ 315:Core/Src/stm32g4xx_it.c **** 
+ 316:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_TRG_COM_TIM17_IRQn 0 */
+ 317:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
+ 441              		.loc 1 317 3 view .LVU50
  442 0002 0248     		ldr	r0, .L50
  443 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  444              	.LVL9:
- 315:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_TRG_COM_TIM17_IRQn 1 */
- 316:Core/Src/stm32g4xx_it.c **** 
- 317:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_TRG_COM_TIM17_IRQn 1 */
- 318:Core/Src/stm32g4xx_it.c **** }
- 445              		.loc 1 318 1 is_stmt 0 view .LVU51
+ 318:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_TRG_COM_TIM17_IRQn 1 */
+ 319:Core/Src/stm32g4xx_it.c **** 
+ 320:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_TRG_COM_TIM17_IRQn 1 */
+ 321:Core/Src/stm32g4xx_it.c **** }
+ 445              		.loc 1 321 1 is_stmt 0 view .LVU51
  446 0008 08BD     		pop	{r3, pc}
+ARM GAS  /tmp/ccbRRtN0.s 			page 14
+
+
  447              	.L51:
  448 000a 00BF     		.align	2
  449              	.L50:
-ARM GAS  /tmp/cckATNae.s 			page 14
-
-
  450 000c 00000000 		.word	htim1
  451              		.cfi_endproc
  452              	.LFE344:
@@ -792,13 +795,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  459              		.thumb_func
  461              	TIM1_CC_IRQHandler:
  462              	.LFB345:
- 319:Core/Src/stm32g4xx_it.c **** 
- 320:Core/Src/stm32g4xx_it.c **** /**
- 321:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 capture compare interrupt.
- 322:Core/Src/stm32g4xx_it.c ****   */
- 323:Core/Src/stm32g4xx_it.c **** void TIM1_CC_IRQHandler(void)
- 324:Core/Src/stm32g4xx_it.c **** {
- 463              		.loc 1 324 1 is_stmt 1 view -0
+ 322:Core/Src/stm32g4xx_it.c **** 
+ 323:Core/Src/stm32g4xx_it.c **** /**
+ 324:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM1 capture compare interrupt.
+ 325:Core/Src/stm32g4xx_it.c ****   */
+ 326:Core/Src/stm32g4xx_it.c **** void TIM1_CC_IRQHandler(void)
+ 327:Core/Src/stm32g4xx_it.c **** {
+ 463              		.loc 1 327 1 is_stmt 1 view -0
  464              		.cfi_startproc
  465              		@ args = 0, pretend = 0, frame = 0
  466              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -806,19 +809,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  468              		.cfi_def_cfa_offset 8
  469              		.cfi_offset 3, -8
  470              		.cfi_offset 14, -4
- 325:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_CC_IRQn 0 */
- 326:Core/Src/stm32g4xx_it.c **** 
- 327:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_CC_IRQn 0 */
- 328:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
- 471              		.loc 1 328 3 view .LVU53
+ 328:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_CC_IRQn 0 */
+ 329:Core/Src/stm32g4xx_it.c **** 
+ 330:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_CC_IRQn 0 */
+ 331:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim1);
+ 471              		.loc 1 331 3 view .LVU53
  472 0002 0248     		ldr	r0, .L54
  473 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  474              	.LVL10:
- 329:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_CC_IRQn 1 */
- 330:Core/Src/stm32g4xx_it.c **** 
- 331:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_CC_IRQn 1 */
- 332:Core/Src/stm32g4xx_it.c **** }
- 475              		.loc 1 332 1 is_stmt 0 view .LVU54
+ 332:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM1_CC_IRQn 1 */
+ 333:Core/Src/stm32g4xx_it.c **** 
+ 334:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM1_CC_IRQn 1 */
+ 335:Core/Src/stm32g4xx_it.c **** }
+ 475              		.loc 1 335 1 is_stmt 0 view .LVU54
  476 0008 08BD     		pop	{r3, pc}
  477              	.L55:
  478 000a 00BF     		.align	2
@@ -834,16 +837,16 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  489              		.thumb_func
  491              	USART1_IRQHandler:
  492              	.LFB346:
- 333:Core/Src/stm32g4xx_it.c **** 
- 334:Core/Src/stm32g4xx_it.c **** /**
- 335:Core/Src/stm32g4xx_it.c ****   * @brief This function handles USART1 global interrupt / USART1 wake-up interrupt through EXTI li
- 336:Core/Src/stm32g4xx_it.c ****   */
-ARM GAS  /tmp/cckATNae.s 			page 15
+ 336:Core/Src/stm32g4xx_it.c **** 
+ARM GAS  /tmp/ccbRRtN0.s 			page 15
 
 
- 337:Core/Src/stm32g4xx_it.c **** void USART1_IRQHandler(void)
- 338:Core/Src/stm32g4xx_it.c **** {
- 493              		.loc 1 338 1 is_stmt 1 view -0
+ 337:Core/Src/stm32g4xx_it.c **** /**
+ 338:Core/Src/stm32g4xx_it.c ****   * @brief This function handles USART1 global interrupt / USART1 wake-up interrupt through EXTI li
+ 339:Core/Src/stm32g4xx_it.c ****   */
+ 340:Core/Src/stm32g4xx_it.c **** void USART1_IRQHandler(void)
+ 341:Core/Src/stm32g4xx_it.c **** {
+ 493              		.loc 1 341 1 is_stmt 1 view -0
  494              		.cfi_startproc
  495              		@ args = 0, pretend = 0, frame = 0
  496              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -851,19 +854,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  498              		.cfi_def_cfa_offset 8
  499              		.cfi_offset 3, -8
  500              		.cfi_offset 14, -4
- 339:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART1_IRQn 0 */
- 340:Core/Src/stm32g4xx_it.c **** 
- 341:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART1_IRQn 0 */
- 342:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart1);
- 501              		.loc 1 342 3 view .LVU56
+ 342:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART1_IRQn 0 */
+ 343:Core/Src/stm32g4xx_it.c **** 
+ 344:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART1_IRQn 0 */
+ 345:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart1);
+ 501              		.loc 1 345 3 view .LVU56
  502 0002 0248     		ldr	r0, .L58
  503 0004 FFF7FEFF 		bl	HAL_UART_IRQHandler
  504              	.LVL11:
- 343:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART1_IRQn 1 */
- 344:Core/Src/stm32g4xx_it.c **** 
- 345:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART1_IRQn 1 */
- 346:Core/Src/stm32g4xx_it.c **** }
- 505              		.loc 1 346 1 is_stmt 0 view .LVU57
+ 346:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART1_IRQn 1 */
+ 347:Core/Src/stm32g4xx_it.c **** 
+ 348:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART1_IRQn 1 */
+ 349:Core/Src/stm32g4xx_it.c **** }
+ 505              		.loc 1 349 1 is_stmt 0 view .LVU57
  506 0008 08BD     		pop	{r3, pc}
  507              	.L59:
  508 000a 00BF     		.align	2
@@ -879,13 +882,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  519              		.thumb_func
  521              	USART2_IRQHandler:
  522              	.LFB347:
- 347:Core/Src/stm32g4xx_it.c **** 
- 348:Core/Src/stm32g4xx_it.c **** /**
- 349:Core/Src/stm32g4xx_it.c ****   * @brief This function handles USART2 global interrupt / USART2 wake-up interrupt through EXTI li
- 350:Core/Src/stm32g4xx_it.c ****   */
- 351:Core/Src/stm32g4xx_it.c **** void USART2_IRQHandler(void)
- 352:Core/Src/stm32g4xx_it.c **** {
- 523              		.loc 1 352 1 is_stmt 1 view -0
+ 350:Core/Src/stm32g4xx_it.c **** 
+ 351:Core/Src/stm32g4xx_it.c **** /**
+ 352:Core/Src/stm32g4xx_it.c ****   * @brief This function handles USART2 global interrupt / USART2 wake-up interrupt through EXTI li
+ 353:Core/Src/stm32g4xx_it.c ****   */
+ 354:Core/Src/stm32g4xx_it.c **** void USART2_IRQHandler(void)
+ 355:Core/Src/stm32g4xx_it.c **** {
+ 523              		.loc 1 355 1 is_stmt 1 view -0
  524              		.cfi_startproc
  525              		@ args = 0, pretend = 0, frame = 0
  526              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -893,22 +896,22 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  528              		.cfi_def_cfa_offset 8
  529              		.cfi_offset 3, -8
  530              		.cfi_offset 14, -4
- 353:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART2_IRQn 0 */
- 354:Core/Src/stm32g4xx_it.c **** 
- 355:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART2_IRQn 0 */
- 356:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart2);
- 531              		.loc 1 356 3 view .LVU59
-ARM GAS  /tmp/cckATNae.s 			page 16
+ 356:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART2_IRQn 0 */
+ 357:Core/Src/stm32g4xx_it.c **** 
+ARM GAS  /tmp/ccbRRtN0.s 			page 16
 
 
+ 358:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART2_IRQn 0 */
+ 359:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart2);
+ 531              		.loc 1 359 3 view .LVU59
  532 0002 0248     		ldr	r0, .L62
  533 0004 FFF7FEFF 		bl	HAL_UART_IRQHandler
  534              	.LVL12:
- 357:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART2_IRQn 1 */
- 358:Core/Src/stm32g4xx_it.c **** 
- 359:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART2_IRQn 1 */
- 360:Core/Src/stm32g4xx_it.c **** }
- 535              		.loc 1 360 1 is_stmt 0 view .LVU60
+ 360:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART2_IRQn 1 */
+ 361:Core/Src/stm32g4xx_it.c **** 
+ 362:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART2_IRQn 1 */
+ 363:Core/Src/stm32g4xx_it.c **** }
+ 535              		.loc 1 363 1 is_stmt 0 view .LVU60
  536 0008 08BD     		pop	{r3, pc}
  537              	.L63:
  538 000a 00BF     		.align	2
@@ -924,13 +927,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  549              		.thumb_func
  551              	USART3_IRQHandler:
  552              	.LFB348:
- 361:Core/Src/stm32g4xx_it.c **** 
- 362:Core/Src/stm32g4xx_it.c **** /**
- 363:Core/Src/stm32g4xx_it.c ****   * @brief This function handles USART3 global interrupt / USART3 wake-up interrupt through EXTI li
- 364:Core/Src/stm32g4xx_it.c ****   */
- 365:Core/Src/stm32g4xx_it.c **** void USART3_IRQHandler(void)
- 366:Core/Src/stm32g4xx_it.c **** {
- 553              		.loc 1 366 1 is_stmt 1 view -0
+ 364:Core/Src/stm32g4xx_it.c **** 
+ 365:Core/Src/stm32g4xx_it.c **** /**
+ 366:Core/Src/stm32g4xx_it.c ****   * @brief This function handles USART3 global interrupt / USART3 wake-up interrupt through EXTI li
+ 367:Core/Src/stm32g4xx_it.c ****   */
+ 368:Core/Src/stm32g4xx_it.c **** void USART3_IRQHandler(void)
+ 369:Core/Src/stm32g4xx_it.c **** {
+ 553              		.loc 1 369 1 is_stmt 1 view -0
  554              		.cfi_startproc
  555              		@ args = 0, pretend = 0, frame = 0
  556              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -938,29 +941,29 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  558              		.cfi_def_cfa_offset 8
  559              		.cfi_offset 3, -8
  560              		.cfi_offset 14, -4
- 367:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART3_IRQn 0 */
- 368:Core/Src/stm32g4xx_it.c **** 
- 369:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART3_IRQn 0 */
- 370:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart3);
- 561              		.loc 1 370 3 view .LVU62
+ 370:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART3_IRQn 0 */
+ 371:Core/Src/stm32g4xx_it.c **** 
+ 372:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART3_IRQn 0 */
+ 373:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart3);
+ 561              		.loc 1 373 3 view .LVU62
  562 0002 0248     		ldr	r0, .L66
  563 0004 FFF7FEFF 		bl	HAL_UART_IRQHandler
  564              	.LVL13:
- 371:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART3_IRQn 1 */
- 372:Core/Src/stm32g4xx_it.c **** 
- 373:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART3_IRQn 1 */
- 374:Core/Src/stm32g4xx_it.c **** }
- 565              		.loc 1 374 1 is_stmt 0 view .LVU63
+ 374:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN USART3_IRQn 1 */
+ 375:Core/Src/stm32g4xx_it.c **** 
+ 376:Core/Src/stm32g4xx_it.c ****   /* USER CODE END USART3_IRQn 1 */
+ 377:Core/Src/stm32g4xx_it.c **** }
+ 565              		.loc 1 377 1 is_stmt 0 view .LVU63
  566 0008 08BD     		pop	{r3, pc}
  567              	.L67:
  568 000a 00BF     		.align	2
  569              	.L66:
+ARM GAS  /tmp/ccbRRtN0.s 			page 17
+
+
  570 000c 00000000 		.word	huart3
  571              		.cfi_endproc
  572              	.LFE348:
-ARM GAS  /tmp/cckATNae.s 			page 17
-
-
  574              		.section	.text.EXTI15_10_IRQHandler,"ax",%progbits
  575              		.align	1
  576              		.global	EXTI15_10_IRQHandler
@@ -969,13 +972,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  579              		.thumb_func
  581              	EXTI15_10_IRQHandler:
  582              	.LFB349:
- 375:Core/Src/stm32g4xx_it.c **** 
- 376:Core/Src/stm32g4xx_it.c **** /**
- 377:Core/Src/stm32g4xx_it.c ****   * @brief This function handles EXTI line[15:10] interrupts.
- 378:Core/Src/stm32g4xx_it.c ****   */
- 379:Core/Src/stm32g4xx_it.c **** void EXTI15_10_IRQHandler(void)
- 380:Core/Src/stm32g4xx_it.c **** {
- 583              		.loc 1 380 1 is_stmt 1 view -0
+ 378:Core/Src/stm32g4xx_it.c **** 
+ 379:Core/Src/stm32g4xx_it.c **** /**
+ 380:Core/Src/stm32g4xx_it.c ****   * @brief This function handles EXTI line[15:10] interrupts.
+ 381:Core/Src/stm32g4xx_it.c ****   */
+ 382:Core/Src/stm32g4xx_it.c **** void EXTI15_10_IRQHandler(void)
+ 383:Core/Src/stm32g4xx_it.c **** {
+ 583              		.loc 1 383 1 is_stmt 1 view -0
  584              		.cfi_startproc
  585              		@ args = 0, pretend = 0, frame = 0
  586              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -983,19 +986,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  588              		.cfi_def_cfa_offset 8
  589              		.cfi_offset 3, -8
  590              		.cfi_offset 14, -4
- 381:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN EXTI15_10_IRQn 0 */
- 382:Core/Src/stm32g4xx_it.c **** 
- 383:Core/Src/stm32g4xx_it.c ****   /* USER CODE END EXTI15_10_IRQn 0 */
- 384:Core/Src/stm32g4xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(M1_NFAULT_Pin);
- 591              		.loc 1 384 3 view .LVU65
+ 384:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN EXTI15_10_IRQn 0 */
+ 385:Core/Src/stm32g4xx_it.c **** 
+ 386:Core/Src/stm32g4xx_it.c ****   /* USER CODE END EXTI15_10_IRQn 0 */
+ 387:Core/Src/stm32g4xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(M1_NFAULT_Pin);
+ 591              		.loc 1 387 3 view .LVU65
  592 0002 4FF40040 		mov	r0, #32768
  593 0006 FFF7FEFF 		bl	HAL_GPIO_EXTI_IRQHandler
  594              	.LVL14:
- 385:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN EXTI15_10_IRQn 1 */
- 386:Core/Src/stm32g4xx_it.c **** 
- 387:Core/Src/stm32g4xx_it.c ****   /* USER CODE END EXTI15_10_IRQn 1 */
- 388:Core/Src/stm32g4xx_it.c **** }
- 595              		.loc 1 388 1 is_stmt 0 view .LVU66
+ 388:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN EXTI15_10_IRQn 1 */
+ 389:Core/Src/stm32g4xx_it.c **** 
+ 390:Core/Src/stm32g4xx_it.c ****   /* USER CODE END EXTI15_10_IRQn 1 */
+ 391:Core/Src/stm32g4xx_it.c **** }
+ 595              		.loc 1 391 1 is_stmt 0 view .LVU66
  596 000a 08BD     		pop	{r3, pc}
  597              		.cfi_endproc
  598              	.LFE349:
@@ -1007,36 +1010,36 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  605              		.thumb_func
  607              	TIM5_IRQHandler:
  608              	.LFB350:
- 389:Core/Src/stm32g4xx_it.c **** 
- 390:Core/Src/stm32g4xx_it.c **** /**
- 391:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM5 global interrupt.
- 392:Core/Src/stm32g4xx_it.c ****   */
- 393:Core/Src/stm32g4xx_it.c **** void TIM5_IRQHandler(void)
- 394:Core/Src/stm32g4xx_it.c **** {
- 609              		.loc 1 394 1 is_stmt 1 view -0
+ 392:Core/Src/stm32g4xx_it.c **** 
+ 393:Core/Src/stm32g4xx_it.c **** /**
+ 394:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM5 global interrupt.
+ 395:Core/Src/stm32g4xx_it.c ****   */
+ 396:Core/Src/stm32g4xx_it.c **** void TIM5_IRQHandler(void)
+ 397:Core/Src/stm32g4xx_it.c **** {
+ 609              		.loc 1 397 1 is_stmt 1 view -0
  610              		.cfi_startproc
+ARM GAS  /tmp/ccbRRtN0.s 			page 18
+
+
  611              		@ args = 0, pretend = 0, frame = 0
  612              		@ frame_needed = 0, uses_anonymous_args = 0
  613 0000 08B5     		push	{r3, lr}
-ARM GAS  /tmp/cckATNae.s 			page 18
-
-
  614              		.cfi_def_cfa_offset 8
  615              		.cfi_offset 3, -8
  616              		.cfi_offset 14, -4
- 395:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM5_IRQn 0 */
- 396:Core/Src/stm32g4xx_it.c **** 
- 397:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM5_IRQn 0 */
- 398:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim5);
- 617              		.loc 1 398 3 view .LVU68
+ 398:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM5_IRQn 0 */
+ 399:Core/Src/stm32g4xx_it.c **** 
+ 400:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM5_IRQn 0 */
+ 401:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim5);
+ 617              		.loc 1 401 3 view .LVU68
  618 0002 0248     		ldr	r0, .L72
  619 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  620              	.LVL15:
- 399:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM5_IRQn 1 */
- 400:Core/Src/stm32g4xx_it.c **** 
- 401:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM5_IRQn 1 */
- 402:Core/Src/stm32g4xx_it.c **** }
- 621              		.loc 1 402 1 is_stmt 0 view .LVU69
+ 402:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM5_IRQn 1 */
+ 403:Core/Src/stm32g4xx_it.c **** 
+ 404:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM5_IRQn 1 */
+ 405:Core/Src/stm32g4xx_it.c **** }
+ 621              		.loc 1 405 1 is_stmt 0 view .LVU69
  622 0008 08BD     		pop	{r3, pc}
  623              	.L73:
  624 000a 00BF     		.align	2
@@ -1052,13 +1055,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  635              		.thumb_func
  637              	UART4_IRQHandler:
  638              	.LFB351:
- 403:Core/Src/stm32g4xx_it.c **** 
- 404:Core/Src/stm32g4xx_it.c **** /**
- 405:Core/Src/stm32g4xx_it.c ****   * @brief This function handles UART4 global interrupt / UART4 wake-up interrupt through EXTI line
- 406:Core/Src/stm32g4xx_it.c ****   */
- 407:Core/Src/stm32g4xx_it.c **** void UART4_IRQHandler(void)
- 408:Core/Src/stm32g4xx_it.c **** {
- 639              		.loc 1 408 1 is_stmt 1 view -0
+ 406:Core/Src/stm32g4xx_it.c **** 
+ 407:Core/Src/stm32g4xx_it.c **** /**
+ 408:Core/Src/stm32g4xx_it.c ****   * @brief This function handles UART4 global interrupt / UART4 wake-up interrupt through EXTI line
+ 409:Core/Src/stm32g4xx_it.c ****   */
+ 410:Core/Src/stm32g4xx_it.c **** void UART4_IRQHandler(void)
+ 411:Core/Src/stm32g4xx_it.c **** {
+ 639              		.loc 1 411 1 is_stmt 1 view -0
  640              		.cfi_startproc
  641              		@ args = 0, pretend = 0, frame = 0
  642              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1066,22 +1069,22 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  644              		.cfi_def_cfa_offset 8
  645              		.cfi_offset 3, -8
  646              		.cfi_offset 14, -4
- 409:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART4_IRQn 0 */
- 410:Core/Src/stm32g4xx_it.c **** 
- 411:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART4_IRQn 0 */
- 412:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart4);
- 647              		.loc 1 412 3 view .LVU71
+ 412:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART4_IRQn 0 */
+ 413:Core/Src/stm32g4xx_it.c **** 
+ 414:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART4_IRQn 0 */
+ 415:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart4);
+ 647              		.loc 1 415 3 view .LVU71
  648 0002 0248     		ldr	r0, .L76
  649 0004 FFF7FEFF 		bl	HAL_UART_IRQHandler
  650              	.LVL16:
- 413:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART4_IRQn 1 */
- 414:Core/Src/stm32g4xx_it.c **** 
- 415:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART4_IRQn 1 */
- 416:Core/Src/stm32g4xx_it.c **** }
-ARM GAS  /tmp/cckATNae.s 			page 19
+ 416:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART4_IRQn 1 */
+ARM GAS  /tmp/ccbRRtN0.s 			page 19
 
 
- 651              		.loc 1 416 1 is_stmt 0 view .LVU72
+ 417:Core/Src/stm32g4xx_it.c **** 
+ 418:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART4_IRQn 1 */
+ 419:Core/Src/stm32g4xx_it.c **** }
+ 651              		.loc 1 419 1 is_stmt 0 view .LVU72
  652 0008 08BD     		pop	{r3, pc}
  653              	.L77:
  654 000a 00BF     		.align	2
@@ -1097,13 +1100,13 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  665              		.thumb_func
  667              	UART5_IRQHandler:
  668              	.LFB352:
- 417:Core/Src/stm32g4xx_it.c **** 
- 418:Core/Src/stm32g4xx_it.c **** /**
- 419:Core/Src/stm32g4xx_it.c ****   * @brief This function handles UART5 global interrupt / UART5 wake-up interrupt through EXTI line
- 420:Core/Src/stm32g4xx_it.c ****   */
- 421:Core/Src/stm32g4xx_it.c **** void UART5_IRQHandler(void)
- 422:Core/Src/stm32g4xx_it.c **** {
- 669              		.loc 1 422 1 is_stmt 1 view -0
+ 420:Core/Src/stm32g4xx_it.c **** 
+ 421:Core/Src/stm32g4xx_it.c **** /**
+ 422:Core/Src/stm32g4xx_it.c ****   * @brief This function handles UART5 global interrupt / UART5 wake-up interrupt through EXTI line
+ 423:Core/Src/stm32g4xx_it.c ****   */
+ 424:Core/Src/stm32g4xx_it.c **** void UART5_IRQHandler(void)
+ 425:Core/Src/stm32g4xx_it.c **** {
+ 669              		.loc 1 425 1 is_stmt 1 view -0
  670              		.cfi_startproc
  671              		@ args = 0, pretend = 0, frame = 0
  672              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1111,19 +1114,19 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  674              		.cfi_def_cfa_offset 8
  675              		.cfi_offset 3, -8
  676              		.cfi_offset 14, -4
- 423:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART5_IRQn 0 */
- 424:Core/Src/stm32g4xx_it.c **** 
- 425:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART5_IRQn 0 */
- 426:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart5);
- 677              		.loc 1 426 3 view .LVU74
+ 426:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART5_IRQn 0 */
+ 427:Core/Src/stm32g4xx_it.c **** 
+ 428:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART5_IRQn 0 */
+ 429:Core/Src/stm32g4xx_it.c ****   HAL_UART_IRQHandler(&huart5);
+ 677              		.loc 1 429 3 view .LVU74
  678 0002 0248     		ldr	r0, .L80
  679 0004 FFF7FEFF 		bl	HAL_UART_IRQHandler
  680              	.LVL17:
- 427:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART5_IRQn 1 */
- 428:Core/Src/stm32g4xx_it.c **** 
- 429:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART5_IRQn 1 */
- 430:Core/Src/stm32g4xx_it.c **** }
- 681              		.loc 1 430 1 is_stmt 0 view .LVU75
+ 430:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN UART5_IRQn 1 */
+ 431:Core/Src/stm32g4xx_it.c **** 
+ 432:Core/Src/stm32g4xx_it.c ****   /* USER CODE END UART5_IRQn 1 */
+ 433:Core/Src/stm32g4xx_it.c **** }
+ 681              		.loc 1 433 1 is_stmt 0 view .LVU75
  682 0008 08BD     		pop	{r3, pc}
  683              	.L81:
  684 000a 00BF     		.align	2
@@ -1131,24 +1134,24 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  686 000c 00000000 		.word	huart5
  687              		.cfi_endproc
  688              	.LFE352:
- 690              		.section	.text.DMA2_Channel1_IRQHandler,"ax",%progbits
+ 690              		.section	.text.TIM7_DAC_IRQHandler,"ax",%progbits
  691              		.align	1
- 692              		.global	DMA2_Channel1_IRQHandler
+ 692              		.global	TIM7_DAC_IRQHandler
  693              		.syntax unified
+ARM GAS  /tmp/ccbRRtN0.s 			page 20
+
+
  694              		.thumb
  695              		.thumb_func
- 697              	DMA2_Channel1_IRQHandler:
-ARM GAS  /tmp/cckATNae.s 			page 20
-
-
+ 697              	TIM7_DAC_IRQHandler:
  698              	.LFB353:
- 431:Core/Src/stm32g4xx_it.c **** 
- 432:Core/Src/stm32g4xx_it.c **** /**
- 433:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA2 channel1 global interrupt.
- 434:Core/Src/stm32g4xx_it.c ****   */
- 435:Core/Src/stm32g4xx_it.c **** void DMA2_Channel1_IRQHandler(void)
- 436:Core/Src/stm32g4xx_it.c **** {
- 699              		.loc 1 436 1 is_stmt 1 view -0
+ 434:Core/Src/stm32g4xx_it.c **** 
+ 435:Core/Src/stm32g4xx_it.c **** /**
+ 436:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM7 global interrupt, DAC2 and DAC4 channel underrun error interr
+ 437:Core/Src/stm32g4xx_it.c ****   */
+ 438:Core/Src/stm32g4xx_it.c **** void TIM7_DAC_IRQHandler(void)
+ 439:Core/Src/stm32g4xx_it.c **** {
+ 699              		.loc 1 439 1 is_stmt 1 view -0
  700              		.cfi_startproc
  701              		@ args = 0, pretend = 0, frame = 0
  702              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1156,86 +1159,86 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  704              		.cfi_def_cfa_offset 8
  705              		.cfi_offset 3, -8
  706              		.cfi_offset 14, -4
- 437:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel1_IRQn 0 */
- 438:Core/Src/stm32g4xx_it.c **** 
- 439:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel1_IRQn 0 */
- 440:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart5_rx);
- 707              		.loc 1 440 3 view .LVU77
+ 440:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM7_DAC_IRQn 0 */
+ 441:Core/Src/stm32g4xx_it.c **** 
+ 442:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM7_DAC_IRQn 0 */
+ 443:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim7);
+ 707              		.loc 1 443 3 view .LVU77
  708 0002 0248     		ldr	r0, .L84
- 709 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
+ 709 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  710              	.LVL18:
- 441:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel1_IRQn 1 */
- 442:Core/Src/stm32g4xx_it.c **** 
- 443:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel1_IRQn 1 */
- 444:Core/Src/stm32g4xx_it.c **** }
- 711              		.loc 1 444 1 is_stmt 0 view .LVU78
+ 444:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM7_DAC_IRQn 1 */
+ 445:Core/Src/stm32g4xx_it.c **** 
+ 446:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM7_DAC_IRQn 1 */
+ 447:Core/Src/stm32g4xx_it.c **** }
+ 711              		.loc 1 447 1 is_stmt 0 view .LVU78
  712 0008 08BD     		pop	{r3, pc}
  713              	.L85:
  714 000a 00BF     		.align	2
  715              	.L84:
- 716 000c 00000000 		.word	hdma_uart5_rx
+ 716 000c 00000000 		.word	htim7
  717              		.cfi_endproc
  718              	.LFE353:
- 720              		.section	.text.DMA2_Channel2_IRQHandler,"ax",%progbits
+ 720              		.section	.text.DMA2_Channel1_IRQHandler,"ax",%progbits
  721              		.align	1
- 722              		.global	DMA2_Channel2_IRQHandler
+ 722              		.global	DMA2_Channel1_IRQHandler
  723              		.syntax unified
  724              		.thumb
  725              		.thumb_func
- 727              	DMA2_Channel2_IRQHandler:
+ 727              	DMA2_Channel1_IRQHandler:
  728              	.LFB354:
- 445:Core/Src/stm32g4xx_it.c **** 
- 446:Core/Src/stm32g4xx_it.c **** /**
- 447:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA2 channel2 global interrupt.
- 448:Core/Src/stm32g4xx_it.c ****   */
- 449:Core/Src/stm32g4xx_it.c **** void DMA2_Channel2_IRQHandler(void)
- 450:Core/Src/stm32g4xx_it.c **** {
- 729              		.loc 1 450 1 is_stmt 1 view -0
+ 448:Core/Src/stm32g4xx_it.c **** 
+ 449:Core/Src/stm32g4xx_it.c **** /**
+ 450:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA2 channel1 global interrupt.
+ 451:Core/Src/stm32g4xx_it.c ****   */
+ 452:Core/Src/stm32g4xx_it.c **** void DMA2_Channel1_IRQHandler(void)
+ 453:Core/Src/stm32g4xx_it.c **** {
+ 729              		.loc 1 453 1 is_stmt 1 view -0
  730              		.cfi_startproc
  731              		@ args = 0, pretend = 0, frame = 0
  732              		@ frame_needed = 0, uses_anonymous_args = 0
  733 0000 08B5     		push	{r3, lr}
+ARM GAS  /tmp/ccbRRtN0.s 			page 21
+
+
  734              		.cfi_def_cfa_offset 8
  735              		.cfi_offset 3, -8
  736              		.cfi_offset 14, -4
-ARM GAS  /tmp/cckATNae.s 			page 21
-
-
- 451:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel2_IRQn 0 */
- 452:Core/Src/stm32g4xx_it.c **** 
- 453:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel2_IRQn 0 */
- 454:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart5_tx);
- 737              		.loc 1 454 3 view .LVU80
+ 454:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel1_IRQn 0 */
+ 455:Core/Src/stm32g4xx_it.c **** 
+ 456:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel1_IRQn 0 */
+ 457:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart5_rx);
+ 737              		.loc 1 457 3 view .LVU80
  738 0002 0248     		ldr	r0, .L88
  739 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  740              	.LVL19:
- 455:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel2_IRQn 1 */
- 456:Core/Src/stm32g4xx_it.c **** 
- 457:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel2_IRQn 1 */
- 458:Core/Src/stm32g4xx_it.c **** }
- 741              		.loc 1 458 1 is_stmt 0 view .LVU81
+ 458:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel1_IRQn 1 */
+ 459:Core/Src/stm32g4xx_it.c **** 
+ 460:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel1_IRQn 1 */
+ 461:Core/Src/stm32g4xx_it.c **** }
+ 741              		.loc 1 461 1 is_stmt 0 view .LVU81
  742 0008 08BD     		pop	{r3, pc}
  743              	.L89:
  744 000a 00BF     		.align	2
  745              	.L88:
- 746 000c 00000000 		.word	hdma_uart5_tx
+ 746 000c 00000000 		.word	hdma_uart5_rx
  747              		.cfi_endproc
  748              	.LFE354:
- 750              		.section	.text.TIM20_UP_IRQHandler,"ax",%progbits
+ 750              		.section	.text.DMA2_Channel2_IRQHandler,"ax",%progbits
  751              		.align	1
- 752              		.global	TIM20_UP_IRQHandler
+ 752              		.global	DMA2_Channel2_IRQHandler
  753              		.syntax unified
  754              		.thumb
  755              		.thumb_func
- 757              	TIM20_UP_IRQHandler:
+ 757              	DMA2_Channel2_IRQHandler:
  758              	.LFB355:
- 459:Core/Src/stm32g4xx_it.c **** 
- 460:Core/Src/stm32g4xx_it.c **** /**
- 461:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM20 update interrupt.
- 462:Core/Src/stm32g4xx_it.c ****   */
- 463:Core/Src/stm32g4xx_it.c **** void TIM20_UP_IRQHandler(void)
- 464:Core/Src/stm32g4xx_it.c **** {
- 759              		.loc 1 464 1 is_stmt 1 view -0
+ 462:Core/Src/stm32g4xx_it.c **** 
+ 463:Core/Src/stm32g4xx_it.c **** /**
+ 464:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA2 channel2 global interrupt.
+ 465:Core/Src/stm32g4xx_it.c ****   */
+ 466:Core/Src/stm32g4xx_it.c **** void DMA2_Channel2_IRQHandler(void)
+ 467:Core/Src/stm32g4xx_it.c **** {
+ 759              		.loc 1 467 1 is_stmt 1 view -0
  760              		.cfi_startproc
  761              		@ args = 0, pretend = 0, frame = 0
  762              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1243,44 +1246,44 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  764              		.cfi_def_cfa_offset 8
  765              		.cfi_offset 3, -8
  766              		.cfi_offset 14, -4
- 465:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM20_UP_IRQn 0 */
- 466:Core/Src/stm32g4xx_it.c **** 
- 467:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM20_UP_IRQn 0 */
- 468:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim20);
- 767              		.loc 1 468 3 view .LVU83
+ 468:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel2_IRQn 0 */
+ 469:Core/Src/stm32g4xx_it.c **** 
+ 470:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel2_IRQn 0 */
+ 471:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart5_tx);
+ 767              		.loc 1 471 3 view .LVU83
  768 0002 0248     		ldr	r0, .L92
- 769 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
+ 769 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  770              	.LVL20:
- 469:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM20_UP_IRQn 1 */
- 470:Core/Src/stm32g4xx_it.c **** 
- 471:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM20_UP_IRQn 1 */
- 472:Core/Src/stm32g4xx_it.c **** }
- 771              		.loc 1 472 1 is_stmt 0 view .LVU84
+ 472:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel2_IRQn 1 */
+ 473:Core/Src/stm32g4xx_it.c **** 
+ 474:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel2_IRQn 1 */
+ 475:Core/Src/stm32g4xx_it.c **** }
+ARM GAS  /tmp/ccbRRtN0.s 			page 22
+
+
+ 771              		.loc 1 475 1 is_stmt 0 view .LVU84
  772 0008 08BD     		pop	{r3, pc}
  773              	.L93:
-ARM GAS  /tmp/cckATNae.s 			page 22
-
-
  774 000a 00BF     		.align	2
  775              	.L92:
- 776 000c 00000000 		.word	htim20
+ 776 000c 00000000 		.word	hdma_uart5_tx
  777              		.cfi_endproc
  778              	.LFE355:
- 780              		.section	.text.I2C3_EV_IRQHandler,"ax",%progbits
+ 780              		.section	.text.DMA2_Channel3_IRQHandler,"ax",%progbits
  781              		.align	1
- 782              		.global	I2C3_EV_IRQHandler
+ 782              		.global	DMA2_Channel3_IRQHandler
  783              		.syntax unified
  784              		.thumb
  785              		.thumb_func
- 787              	I2C3_EV_IRQHandler:
+ 787              	DMA2_Channel3_IRQHandler:
  788              	.LFB356:
- 473:Core/Src/stm32g4xx_it.c **** 
- 474:Core/Src/stm32g4xx_it.c **** /**
- 475:Core/Src/stm32g4xx_it.c ****   * @brief This function handles I2C3 event interrupt / I2C3 wake-up interrupt through EXTI line 27
- 476:Core/Src/stm32g4xx_it.c ****   */
- 477:Core/Src/stm32g4xx_it.c **** void I2C3_EV_IRQHandler(void)
- 478:Core/Src/stm32g4xx_it.c **** {
- 789              		.loc 1 478 1 is_stmt 1 view -0
+ 476:Core/Src/stm32g4xx_it.c **** 
+ 477:Core/Src/stm32g4xx_it.c **** /**
+ 478:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA2 channel3 global interrupt.
+ 479:Core/Src/stm32g4xx_it.c ****   */
+ 480:Core/Src/stm32g4xx_it.c **** void DMA2_Channel3_IRQHandler(void)
+ 481:Core/Src/stm32g4xx_it.c **** {
+ 789              		.loc 1 481 1 is_stmt 1 view -0
  790              		.cfi_startproc
  791              		@ args = 0, pretend = 0, frame = 0
  792              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1288,44 +1291,44 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  794              		.cfi_def_cfa_offset 8
  795              		.cfi_offset 3, -8
  796              		.cfi_offset 14, -4
- 479:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_EV_IRQn 0 */
- 480:Core/Src/stm32g4xx_it.c **** 
- 481:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_EV_IRQn 0 */
- 482:Core/Src/stm32g4xx_it.c ****   HAL_I2C_EV_IRQHandler(&hi2c3);
- 797              		.loc 1 482 3 view .LVU86
+ 482:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel3_IRQn 0 */
+ 483:Core/Src/stm32g4xx_it.c **** 
+ 484:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel3_IRQn 0 */
+ 485:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_dac1_ch1);
+ 797              		.loc 1 485 3 view .LVU86
  798 0002 0248     		ldr	r0, .L96
- 799 0004 FFF7FEFF 		bl	HAL_I2C_EV_IRQHandler
+ 799 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  800              	.LVL21:
- 483:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_EV_IRQn 1 */
- 484:Core/Src/stm32g4xx_it.c **** 
- 485:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_EV_IRQn 1 */
- 486:Core/Src/stm32g4xx_it.c **** }
- 801              		.loc 1 486 1 is_stmt 0 view .LVU87
+ 486:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel3_IRQn 1 */
+ 487:Core/Src/stm32g4xx_it.c **** 
+ 488:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel3_IRQn 1 */
+ 489:Core/Src/stm32g4xx_it.c **** }
+ 801              		.loc 1 489 1 is_stmt 0 view .LVU87
  802 0008 08BD     		pop	{r3, pc}
  803              	.L97:
  804 000a 00BF     		.align	2
  805              	.L96:
- 806 000c 00000000 		.word	hi2c3
+ 806 000c 00000000 		.word	hdma_dac1_ch1
  807              		.cfi_endproc
  808              	.LFE356:
- 810              		.section	.text.I2C3_ER_IRQHandler,"ax",%progbits
+ 810              		.section	.text.DMA2_Channel4_IRQHandler,"ax",%progbits
  811              		.align	1
- 812              		.global	I2C3_ER_IRQHandler
+ 812              		.global	DMA2_Channel4_IRQHandler
  813              		.syntax unified
  814              		.thumb
  815              		.thumb_func
- 817              	I2C3_ER_IRQHandler:
+ 817              	DMA2_Channel4_IRQHandler:
+ARM GAS  /tmp/ccbRRtN0.s 			page 23
+
+
  818              	.LFB357:
- 487:Core/Src/stm32g4xx_it.c **** 
- 488:Core/Src/stm32g4xx_it.c **** /**
-ARM GAS  /tmp/cckATNae.s 			page 23
-
-
- 489:Core/Src/stm32g4xx_it.c ****   * @brief This function handles I2C3 error interrupt.
- 490:Core/Src/stm32g4xx_it.c ****   */
- 491:Core/Src/stm32g4xx_it.c **** void I2C3_ER_IRQHandler(void)
- 492:Core/Src/stm32g4xx_it.c **** {
- 819              		.loc 1 492 1 is_stmt 1 view -0
+ 490:Core/Src/stm32g4xx_it.c **** 
+ 491:Core/Src/stm32g4xx_it.c **** /**
+ 492:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA2 channel4 global interrupt.
+ 493:Core/Src/stm32g4xx_it.c ****   */
+ 494:Core/Src/stm32g4xx_it.c **** void DMA2_Channel4_IRQHandler(void)
+ 495:Core/Src/stm32g4xx_it.c **** {
+ 819              		.loc 1 495 1 is_stmt 1 view -0
  820              		.cfi_startproc
  821              		@ args = 0, pretend = 0, frame = 0
  822              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1333,41 +1336,41 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  824              		.cfi_def_cfa_offset 8
  825              		.cfi_offset 3, -8
  826              		.cfi_offset 14, -4
- 493:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_ER_IRQn 0 */
- 494:Core/Src/stm32g4xx_it.c **** 
- 495:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_ER_IRQn 0 */
- 496:Core/Src/stm32g4xx_it.c ****   HAL_I2C_ER_IRQHandler(&hi2c3);
- 827              		.loc 1 496 3 view .LVU89
+ 496:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel4_IRQn 0 */
+ 497:Core/Src/stm32g4xx_it.c **** 
+ 498:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel4_IRQn 0 */
+ 499:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_dac1_ch2);
+ 827              		.loc 1 499 3 view .LVU89
  828 0002 0248     		ldr	r0, .L100
- 829 0004 FFF7FEFF 		bl	HAL_I2C_ER_IRQHandler
+ 829 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
  830              	.LVL22:
- 497:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_ER_IRQn 1 */
- 498:Core/Src/stm32g4xx_it.c **** 
- 499:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_ER_IRQn 1 */
- 500:Core/Src/stm32g4xx_it.c **** }
- 831              		.loc 1 500 1 is_stmt 0 view .LVU90
+ 500:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA2_Channel4_IRQn 1 */
+ 501:Core/Src/stm32g4xx_it.c **** 
+ 502:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA2_Channel4_IRQn 1 */
+ 503:Core/Src/stm32g4xx_it.c **** }
+ 831              		.loc 1 503 1 is_stmt 0 view .LVU90
  832 0008 08BD     		pop	{r3, pc}
  833              	.L101:
  834 000a 00BF     		.align	2
  835              	.L100:
- 836 000c 00000000 		.word	hi2c3
+ 836 000c 00000000 		.word	hdma_dac1_ch2
  837              		.cfi_endproc
  838              	.LFE357:
- 840              		.section	.text.DMA1_Channel8_IRQHandler,"ax",%progbits
+ 840              		.section	.text.TIM20_UP_IRQHandler,"ax",%progbits
  841              		.align	1
- 842              		.global	DMA1_Channel8_IRQHandler
+ 842              		.global	TIM20_UP_IRQHandler
  843              		.syntax unified
  844              		.thumb
  845              		.thumb_func
- 847              	DMA1_Channel8_IRQHandler:
+ 847              	TIM20_UP_IRQHandler:
  848              	.LFB358:
- 501:Core/Src/stm32g4xx_it.c **** 
- 502:Core/Src/stm32g4xx_it.c **** /**
- 503:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel8 global interrupt.
- 504:Core/Src/stm32g4xx_it.c ****   */
- 505:Core/Src/stm32g4xx_it.c **** void DMA1_Channel8_IRQHandler(void)
- 506:Core/Src/stm32g4xx_it.c **** {
- 849              		.loc 1 506 1 is_stmt 1 view -0
+ 504:Core/Src/stm32g4xx_it.c **** 
+ 505:Core/Src/stm32g4xx_it.c **** /**
+ 506:Core/Src/stm32g4xx_it.c ****   * @brief This function handles TIM20 update interrupt.
+ 507:Core/Src/stm32g4xx_it.c ****   */
+ 508:Core/Src/stm32g4xx_it.c **** void TIM20_UP_IRQHandler(void)
+ 509:Core/Src/stm32g4xx_it.c **** {
+ 849              		.loc 1 509 1 is_stmt 1 view -0
  850              		.cfi_startproc
  851              		@ args = 0, pretend = 0, frame = 0
  852              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1375,131 +1378,272 @@ ARM GAS  /tmp/cckATNae.s 			page 1
  854              		.cfi_def_cfa_offset 8
  855              		.cfi_offset 3, -8
  856              		.cfi_offset 14, -4
- 507:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel8_IRQn 0 */
- 508:Core/Src/stm32g4xx_it.c **** 
- 509:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel8_IRQn 0 */
-ARM GAS  /tmp/cckATNae.s 			page 24
+ARM GAS  /tmp/ccbRRtN0.s 			page 24
 
 
- 510:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart4_tx);
- 857              		.loc 1 510 3 view .LVU92
+ 510:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM20_UP_IRQn 0 */
+ 511:Core/Src/stm32g4xx_it.c **** 
+ 512:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM20_UP_IRQn 0 */
+ 513:Core/Src/stm32g4xx_it.c ****   HAL_TIM_IRQHandler(&htim20);
+ 857              		.loc 1 513 3 view .LVU92
  858 0002 0248     		ldr	r0, .L104
- 859 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
+ 859 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  860              	.LVL23:
- 511:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel8_IRQn 1 */
- 512:Core/Src/stm32g4xx_it.c **** 
- 513:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel8_IRQn 1 */
- 514:Core/Src/stm32g4xx_it.c **** }
- 861              		.loc 1 514 1 is_stmt 0 view .LVU93
+ 514:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN TIM20_UP_IRQn 1 */
+ 515:Core/Src/stm32g4xx_it.c **** 
+ 516:Core/Src/stm32g4xx_it.c ****   /* USER CODE END TIM20_UP_IRQn 1 */
+ 517:Core/Src/stm32g4xx_it.c **** }
+ 861              		.loc 1 517 1 is_stmt 0 view .LVU93
  862 0008 08BD     		pop	{r3, pc}
  863              	.L105:
  864 000a 00BF     		.align	2
  865              	.L104:
- 866 000c 00000000 		.word	hdma_uart4_tx
+ 866 000c 00000000 		.word	htim20
  867              		.cfi_endproc
  868              	.LFE358:
- 870              		.text
- 871              	.Letext0:
- 872              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
- 873              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
- 874              		.file 4 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
- 875              		.file 5 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
- 876              		.file 6 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
- 877              		.file 7 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_i2c.h"
- 878              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
- 879              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
- 880              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
-ARM GAS  /tmp/cckATNae.s 			page 25
+ 870              		.section	.text.I2C3_EV_IRQHandler,"ax",%progbits
+ 871              		.align	1
+ 872              		.global	I2C3_EV_IRQHandler
+ 873              		.syntax unified
+ 874              		.thumb
+ 875              		.thumb_func
+ 877              	I2C3_EV_IRQHandler:
+ 878              	.LFB359:
+ 518:Core/Src/stm32g4xx_it.c **** 
+ 519:Core/Src/stm32g4xx_it.c **** /**
+ 520:Core/Src/stm32g4xx_it.c ****   * @brief This function handles I2C3 event interrupt / I2C3 wake-up interrupt through EXTI line 27
+ 521:Core/Src/stm32g4xx_it.c ****   */
+ 522:Core/Src/stm32g4xx_it.c **** void I2C3_EV_IRQHandler(void)
+ 523:Core/Src/stm32g4xx_it.c **** {
+ 879              		.loc 1 523 1 is_stmt 1 view -0
+ 880              		.cfi_startproc
+ 881              		@ args = 0, pretend = 0, frame = 0
+ 882              		@ frame_needed = 0, uses_anonymous_args = 0
+ 883 0000 08B5     		push	{r3, lr}
+ 884              		.cfi_def_cfa_offset 8
+ 885              		.cfi_offset 3, -8
+ 886              		.cfi_offset 14, -4
+ 524:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_EV_IRQn 0 */
+ 525:Core/Src/stm32g4xx_it.c **** 
+ 526:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_EV_IRQn 0 */
+ 527:Core/Src/stm32g4xx_it.c ****   HAL_I2C_EV_IRQHandler(&hi2c3);
+ 887              		.loc 1 527 3 view .LVU95
+ 888 0002 0248     		ldr	r0, .L108
+ 889 0004 FFF7FEFF 		bl	HAL_I2C_EV_IRQHandler
+ 890              	.LVL24:
+ 528:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_EV_IRQn 1 */
+ 529:Core/Src/stm32g4xx_it.c **** 
+ 530:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_EV_IRQn 1 */
+ 531:Core/Src/stm32g4xx_it.c **** }
+ 891              		.loc 1 531 1 is_stmt 0 view .LVU96
+ 892 0008 08BD     		pop	{r3, pc}
+ 893              	.L109:
+ARM GAS  /tmp/ccbRRtN0.s 			page 25
+
+
+ 894 000a 00BF     		.align	2
+ 895              	.L108:
+ 896 000c 00000000 		.word	hi2c3
+ 897              		.cfi_endproc
+ 898              	.LFE359:
+ 900              		.section	.text.I2C3_ER_IRQHandler,"ax",%progbits
+ 901              		.align	1
+ 902              		.global	I2C3_ER_IRQHandler
+ 903              		.syntax unified
+ 904              		.thumb
+ 905              		.thumb_func
+ 907              	I2C3_ER_IRQHandler:
+ 908              	.LFB360:
+ 532:Core/Src/stm32g4xx_it.c **** 
+ 533:Core/Src/stm32g4xx_it.c **** /**
+ 534:Core/Src/stm32g4xx_it.c ****   * @brief This function handles I2C3 error interrupt.
+ 535:Core/Src/stm32g4xx_it.c ****   */
+ 536:Core/Src/stm32g4xx_it.c **** void I2C3_ER_IRQHandler(void)
+ 537:Core/Src/stm32g4xx_it.c **** {
+ 909              		.loc 1 537 1 is_stmt 1 view -0
+ 910              		.cfi_startproc
+ 911              		@ args = 0, pretend = 0, frame = 0
+ 912              		@ frame_needed = 0, uses_anonymous_args = 0
+ 913 0000 08B5     		push	{r3, lr}
+ 914              		.cfi_def_cfa_offset 8
+ 915              		.cfi_offset 3, -8
+ 916              		.cfi_offset 14, -4
+ 538:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_ER_IRQn 0 */
+ 539:Core/Src/stm32g4xx_it.c **** 
+ 540:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_ER_IRQn 0 */
+ 541:Core/Src/stm32g4xx_it.c ****   HAL_I2C_ER_IRQHandler(&hi2c3);
+ 917              		.loc 1 541 3 view .LVU98
+ 918 0002 0248     		ldr	r0, .L112
+ 919 0004 FFF7FEFF 		bl	HAL_I2C_ER_IRQHandler
+ 920              	.LVL25:
+ 542:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN I2C3_ER_IRQn 1 */
+ 543:Core/Src/stm32g4xx_it.c **** 
+ 544:Core/Src/stm32g4xx_it.c ****   /* USER CODE END I2C3_ER_IRQn 1 */
+ 545:Core/Src/stm32g4xx_it.c **** }
+ 921              		.loc 1 545 1 is_stmt 0 view .LVU99
+ 922 0008 08BD     		pop	{r3, pc}
+ 923              	.L113:
+ 924 000a 00BF     		.align	2
+ 925              	.L112:
+ 926 000c 00000000 		.word	hi2c3
+ 927              		.cfi_endproc
+ 928              	.LFE360:
+ 930              		.section	.text.DMA1_Channel8_IRQHandler,"ax",%progbits
+ 931              		.align	1
+ 932              		.global	DMA1_Channel8_IRQHandler
+ 933              		.syntax unified
+ 934              		.thumb
+ 935              		.thumb_func
+ 937              	DMA1_Channel8_IRQHandler:
+ 938              	.LFB361:
+ 546:Core/Src/stm32g4xx_it.c **** 
+ 547:Core/Src/stm32g4xx_it.c **** /**
+ARM GAS  /tmp/ccbRRtN0.s 			page 26
+
+
+ 548:Core/Src/stm32g4xx_it.c ****   * @brief This function handles DMA1 channel8 global interrupt.
+ 549:Core/Src/stm32g4xx_it.c ****   */
+ 550:Core/Src/stm32g4xx_it.c **** void DMA1_Channel8_IRQHandler(void)
+ 551:Core/Src/stm32g4xx_it.c **** {
+ 939              		.loc 1 551 1 is_stmt 1 view -0
+ 940              		.cfi_startproc
+ 941              		@ args = 0, pretend = 0, frame = 0
+ 942              		@ frame_needed = 0, uses_anonymous_args = 0
+ 943 0000 08B5     		push	{r3, lr}
+ 944              		.cfi_def_cfa_offset 8
+ 945              		.cfi_offset 3, -8
+ 946              		.cfi_offset 14, -4
+ 552:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel8_IRQn 0 */
+ 553:Core/Src/stm32g4xx_it.c **** 
+ 554:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel8_IRQn 0 */
+ 555:Core/Src/stm32g4xx_it.c ****   HAL_DMA_IRQHandler(&hdma_uart4_tx);
+ 947              		.loc 1 555 3 view .LVU101
+ 948 0002 0248     		ldr	r0, .L116
+ 949 0004 FFF7FEFF 		bl	HAL_DMA_IRQHandler
+ 950              	.LVL26:
+ 556:Core/Src/stm32g4xx_it.c ****   /* USER CODE BEGIN DMA1_Channel8_IRQn 1 */
+ 557:Core/Src/stm32g4xx_it.c **** 
+ 558:Core/Src/stm32g4xx_it.c ****   /* USER CODE END DMA1_Channel8_IRQn 1 */
+ 559:Core/Src/stm32g4xx_it.c **** }
+ 951              		.loc 1 559 1 is_stmt 0 view .LVU102
+ 952 0008 08BD     		pop	{r3, pc}
+ 953              	.L117:
+ 954 000a 00BF     		.align	2
+ 955              	.L116:
+ 956 000c 00000000 		.word	hdma_uart4_tx
+ 957              		.cfi_endproc
+ 958              	.LFE361:
+ 960              		.text
+ 961              	.Letext0:
+ 962              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 963              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 964              		.file 4 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 965              		.file 5 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ 966              		.file 6 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 967              		.file 7 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_i2c.h"
+ 968              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
+ 969              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
+ 970              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
+ARM GAS  /tmp/ccbRRtN0.s 			page 27
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32g4xx_it.c
-     /tmp/cckATNae.s:21     .text.NMI_Handler:00000000 $t
-     /tmp/cckATNae.s:27     .text.NMI_Handler:00000000 NMI_Handler
-     /tmp/cckATNae.s:44     .text.HardFault_Handler:00000000 $t
-     /tmp/cckATNae.s:50     .text.HardFault_Handler:00000000 HardFault_Handler
-     /tmp/cckATNae.s:67     .text.MemManage_Handler:00000000 $t
-     /tmp/cckATNae.s:73     .text.MemManage_Handler:00000000 MemManage_Handler
-     /tmp/cckATNae.s:90     .text.BusFault_Handler:00000000 $t
-     /tmp/cckATNae.s:96     .text.BusFault_Handler:00000000 BusFault_Handler
-     /tmp/cckATNae.s:113    .text.UsageFault_Handler:00000000 $t
-     /tmp/cckATNae.s:119    .text.UsageFault_Handler:00000000 UsageFault_Handler
-     /tmp/cckATNae.s:136    .text.DebugMon_Handler:00000000 $t
-     /tmp/cckATNae.s:142    .text.DebugMon_Handler:00000000 DebugMon_Handler
-     /tmp/cckATNae.s:155    .text.DMA1_Channel1_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:161    .text.DMA1_Channel1_IRQHandler:00000000 DMA1_Channel1_IRQHandler
-     /tmp/cckATNae.s:180    .text.DMA1_Channel1_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:185    .text.DMA1_Channel2_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:191    .text.DMA1_Channel2_IRQHandler:00000000 DMA1_Channel2_IRQHandler
-     /tmp/cckATNae.s:210    .text.DMA1_Channel2_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:215    .text.DMA1_Channel3_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:221    .text.DMA1_Channel3_IRQHandler:00000000 DMA1_Channel3_IRQHandler
-     /tmp/cckATNae.s:240    .text.DMA1_Channel3_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:245    .text.DMA1_Channel4_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:251    .text.DMA1_Channel4_IRQHandler:00000000 DMA1_Channel4_IRQHandler
-     /tmp/cckATNae.s:270    .text.DMA1_Channel4_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:275    .text.DMA1_Channel5_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:281    .text.DMA1_Channel5_IRQHandler:00000000 DMA1_Channel5_IRQHandler
-     /tmp/cckATNae.s:300    .text.DMA1_Channel5_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:305    .text.DMA1_Channel6_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:311    .text.DMA1_Channel6_IRQHandler:00000000 DMA1_Channel6_IRQHandler
-     /tmp/cckATNae.s:330    .text.DMA1_Channel6_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:335    .text.DMA1_Channel7_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:341    .text.DMA1_Channel7_IRQHandler:00000000 DMA1_Channel7_IRQHandler
-     /tmp/cckATNae.s:360    .text.DMA1_Channel7_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:365    .text.TIM1_BRK_TIM15_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:371    .text.TIM1_BRK_TIM15_IRQHandler:00000000 TIM1_BRK_TIM15_IRQHandler
-     /tmp/cckATNae.s:390    .text.TIM1_BRK_TIM15_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:395    .text.TIM1_UP_TIM16_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:401    .text.TIM1_UP_TIM16_IRQHandler:00000000 TIM1_UP_TIM16_IRQHandler
-     /tmp/cckATNae.s:420    .text.TIM1_UP_TIM16_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:425    .text.TIM1_TRG_COM_TIM17_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:431    .text.TIM1_TRG_COM_TIM17_IRQHandler:00000000 TIM1_TRG_COM_TIM17_IRQHandler
-     /tmp/cckATNae.s:450    .text.TIM1_TRG_COM_TIM17_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:455    .text.TIM1_CC_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:461    .text.TIM1_CC_IRQHandler:00000000 TIM1_CC_IRQHandler
-     /tmp/cckATNae.s:480    .text.TIM1_CC_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:485    .text.USART1_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:491    .text.USART1_IRQHandler:00000000 USART1_IRQHandler
-     /tmp/cckATNae.s:510    .text.USART1_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:515    .text.USART2_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:521    .text.USART2_IRQHandler:00000000 USART2_IRQHandler
-     /tmp/cckATNae.s:540    .text.USART2_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:545    .text.USART3_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:551    .text.USART3_IRQHandler:00000000 USART3_IRQHandler
-     /tmp/cckATNae.s:570    .text.USART3_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:575    .text.EXTI15_10_IRQHandler:00000000 $t
-ARM GAS  /tmp/cckATNae.s 			page 26
+     /tmp/ccbRRtN0.s:21     .text.NMI_Handler:00000000 $t
+     /tmp/ccbRRtN0.s:27     .text.NMI_Handler:00000000 NMI_Handler
+     /tmp/ccbRRtN0.s:44     .text.HardFault_Handler:00000000 $t
+     /tmp/ccbRRtN0.s:50     .text.HardFault_Handler:00000000 HardFault_Handler
+     /tmp/ccbRRtN0.s:67     .text.MemManage_Handler:00000000 $t
+     /tmp/ccbRRtN0.s:73     .text.MemManage_Handler:00000000 MemManage_Handler
+     /tmp/ccbRRtN0.s:90     .text.BusFault_Handler:00000000 $t
+     /tmp/ccbRRtN0.s:96     .text.BusFault_Handler:00000000 BusFault_Handler
+     /tmp/ccbRRtN0.s:113    .text.UsageFault_Handler:00000000 $t
+     /tmp/ccbRRtN0.s:119    .text.UsageFault_Handler:00000000 UsageFault_Handler
+     /tmp/ccbRRtN0.s:136    .text.DebugMon_Handler:00000000 $t
+     /tmp/ccbRRtN0.s:142    .text.DebugMon_Handler:00000000 DebugMon_Handler
+     /tmp/ccbRRtN0.s:155    .text.DMA1_Channel1_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:161    .text.DMA1_Channel1_IRQHandler:00000000 DMA1_Channel1_IRQHandler
+     /tmp/ccbRRtN0.s:180    .text.DMA1_Channel1_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:185    .text.DMA1_Channel2_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:191    .text.DMA1_Channel2_IRQHandler:00000000 DMA1_Channel2_IRQHandler
+     /tmp/ccbRRtN0.s:210    .text.DMA1_Channel2_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:215    .text.DMA1_Channel3_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:221    .text.DMA1_Channel3_IRQHandler:00000000 DMA1_Channel3_IRQHandler
+     /tmp/ccbRRtN0.s:240    .text.DMA1_Channel3_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:245    .text.DMA1_Channel4_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:251    .text.DMA1_Channel4_IRQHandler:00000000 DMA1_Channel4_IRQHandler
+     /tmp/ccbRRtN0.s:270    .text.DMA1_Channel4_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:275    .text.DMA1_Channel5_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:281    .text.DMA1_Channel5_IRQHandler:00000000 DMA1_Channel5_IRQHandler
+     /tmp/ccbRRtN0.s:300    .text.DMA1_Channel5_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:305    .text.DMA1_Channel6_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:311    .text.DMA1_Channel6_IRQHandler:00000000 DMA1_Channel6_IRQHandler
+     /tmp/ccbRRtN0.s:330    .text.DMA1_Channel6_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:335    .text.DMA1_Channel7_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:341    .text.DMA1_Channel7_IRQHandler:00000000 DMA1_Channel7_IRQHandler
+     /tmp/ccbRRtN0.s:360    .text.DMA1_Channel7_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:365    .text.TIM1_BRK_TIM15_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:371    .text.TIM1_BRK_TIM15_IRQHandler:00000000 TIM1_BRK_TIM15_IRQHandler
+     /tmp/ccbRRtN0.s:390    .text.TIM1_BRK_TIM15_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:395    .text.TIM1_UP_TIM16_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:401    .text.TIM1_UP_TIM16_IRQHandler:00000000 TIM1_UP_TIM16_IRQHandler
+     /tmp/ccbRRtN0.s:420    .text.TIM1_UP_TIM16_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:425    .text.TIM1_TRG_COM_TIM17_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:431    .text.TIM1_TRG_COM_TIM17_IRQHandler:00000000 TIM1_TRG_COM_TIM17_IRQHandler
+     /tmp/ccbRRtN0.s:450    .text.TIM1_TRG_COM_TIM17_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:455    .text.TIM1_CC_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:461    .text.TIM1_CC_IRQHandler:00000000 TIM1_CC_IRQHandler
+     /tmp/ccbRRtN0.s:480    .text.TIM1_CC_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:485    .text.USART1_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:491    .text.USART1_IRQHandler:00000000 USART1_IRQHandler
+     /tmp/ccbRRtN0.s:510    .text.USART1_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:515    .text.USART2_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:521    .text.USART2_IRQHandler:00000000 USART2_IRQHandler
+     /tmp/ccbRRtN0.s:540    .text.USART2_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:545    .text.USART3_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:551    .text.USART3_IRQHandler:00000000 USART3_IRQHandler
+     /tmp/ccbRRtN0.s:570    .text.USART3_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:575    .text.EXTI15_10_IRQHandler:00000000 $t
+ARM GAS  /tmp/ccbRRtN0.s 			page 28
 
 
-     /tmp/cckATNae.s:581    .text.EXTI15_10_IRQHandler:00000000 EXTI15_10_IRQHandler
-     /tmp/cckATNae.s:601    .text.TIM5_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:607    .text.TIM5_IRQHandler:00000000 TIM5_IRQHandler
-     /tmp/cckATNae.s:626    .text.TIM5_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:631    .text.UART4_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:637    .text.UART4_IRQHandler:00000000 UART4_IRQHandler
-     /tmp/cckATNae.s:656    .text.UART4_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:661    .text.UART5_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:667    .text.UART5_IRQHandler:00000000 UART5_IRQHandler
-     /tmp/cckATNae.s:686    .text.UART5_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:691    .text.DMA2_Channel1_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:697    .text.DMA2_Channel1_IRQHandler:00000000 DMA2_Channel1_IRQHandler
-     /tmp/cckATNae.s:716    .text.DMA2_Channel1_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:721    .text.DMA2_Channel2_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:727    .text.DMA2_Channel2_IRQHandler:00000000 DMA2_Channel2_IRQHandler
-     /tmp/cckATNae.s:746    .text.DMA2_Channel2_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:751    .text.TIM20_UP_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:757    .text.TIM20_UP_IRQHandler:00000000 TIM20_UP_IRQHandler
-     /tmp/cckATNae.s:776    .text.TIM20_UP_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:781    .text.I2C3_EV_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:787    .text.I2C3_EV_IRQHandler:00000000 I2C3_EV_IRQHandler
-     /tmp/cckATNae.s:806    .text.I2C3_EV_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:811    .text.I2C3_ER_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:817    .text.I2C3_ER_IRQHandler:00000000 I2C3_ER_IRQHandler
-     /tmp/cckATNae.s:836    .text.I2C3_ER_IRQHandler:0000000c $d
-     /tmp/cckATNae.s:841    .text.DMA1_Channel8_IRQHandler:00000000 $t
-     /tmp/cckATNae.s:847    .text.DMA1_Channel8_IRQHandler:00000000 DMA1_Channel8_IRQHandler
-     /tmp/cckATNae.s:866    .text.DMA1_Channel8_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:581    .text.EXTI15_10_IRQHandler:00000000 EXTI15_10_IRQHandler
+     /tmp/ccbRRtN0.s:601    .text.TIM5_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:607    .text.TIM5_IRQHandler:00000000 TIM5_IRQHandler
+     /tmp/ccbRRtN0.s:626    .text.TIM5_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:631    .text.UART4_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:637    .text.UART4_IRQHandler:00000000 UART4_IRQHandler
+     /tmp/ccbRRtN0.s:656    .text.UART4_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:661    .text.UART5_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:667    .text.UART5_IRQHandler:00000000 UART5_IRQHandler
+     /tmp/ccbRRtN0.s:686    .text.UART5_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:691    .text.TIM7_DAC_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:697    .text.TIM7_DAC_IRQHandler:00000000 TIM7_DAC_IRQHandler
+     /tmp/ccbRRtN0.s:716    .text.TIM7_DAC_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:721    .text.DMA2_Channel1_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:727    .text.DMA2_Channel1_IRQHandler:00000000 DMA2_Channel1_IRQHandler
+     /tmp/ccbRRtN0.s:746    .text.DMA2_Channel1_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:751    .text.DMA2_Channel2_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:757    .text.DMA2_Channel2_IRQHandler:00000000 DMA2_Channel2_IRQHandler
+     /tmp/ccbRRtN0.s:776    .text.DMA2_Channel2_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:781    .text.DMA2_Channel3_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:787    .text.DMA2_Channel3_IRQHandler:00000000 DMA2_Channel3_IRQHandler
+     /tmp/ccbRRtN0.s:806    .text.DMA2_Channel3_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:811    .text.DMA2_Channel4_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:817    .text.DMA2_Channel4_IRQHandler:00000000 DMA2_Channel4_IRQHandler
+     /tmp/ccbRRtN0.s:836    .text.DMA2_Channel4_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:841    .text.TIM20_UP_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:847    .text.TIM20_UP_IRQHandler:00000000 TIM20_UP_IRQHandler
+     /tmp/ccbRRtN0.s:866    .text.TIM20_UP_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:871    .text.I2C3_EV_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:877    .text.I2C3_EV_IRQHandler:00000000 I2C3_EV_IRQHandler
+     /tmp/ccbRRtN0.s:896    .text.I2C3_EV_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:901    .text.I2C3_ER_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:907    .text.I2C3_ER_IRQHandler:00000000 I2C3_ER_IRQHandler
+     /tmp/ccbRRtN0.s:926    .text.I2C3_ER_IRQHandler:0000000c $d
+     /tmp/ccbRRtN0.s:931    .text.DMA1_Channel8_IRQHandler:00000000 $t
+     /tmp/ccbRRtN0.s:937    .text.DMA1_Channel8_IRQHandler:00000000 DMA1_Channel8_IRQHandler
+     /tmp/ccbRRtN0.s:956    .text.DMA1_Channel8_IRQHandler:0000000c $d
 
 UNDEFINED SYMBOLS
 HAL_DMA_IRQHandler
@@ -1520,8 +1664,14 @@ HAL_GPIO_EXTI_IRQHandler
 htim5
 huart4
 huart5
+ARM GAS  /tmp/ccbRRtN0.s 			page 29
+
+
+htim7
 hdma_uart5_rx
 hdma_uart5_tx
+hdma_dac1_ch1
+hdma_dac1_ch2
 htim20
 HAL_I2C_EV_IRQHandler
 hi2c3

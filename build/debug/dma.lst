@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccp5qi6G.s 			page 1
+ARM GAS  /tmp/ccbbdZbA.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccp5qi6G.s 			page 1
   28:Core/Src/dma.c **** /*----------------------------------------------------------------------------*/
   29:Core/Src/dma.c **** /* Configure DMA                                                              */
   30:Core/Src/dma.c **** /*----------------------------------------------------------------------------*/
-ARM GAS  /tmp/ccp5qi6G.s 			page 2
+ARM GAS  /tmp/ccbbdZbA.s 			page 2
 
 
   31:Core/Src/dma.c **** 
@@ -87,7 +87,7 @@ ARM GAS  /tmp/ccp5qi6G.s 			page 1
   39              	.LBB2:
   40              		.loc 1 43 3 view .LVU2
   41              		.loc 1 43 3 view .LVU3
-  42 0004 374B     		ldr	r3, .L3
+  42 0004 3F4B     		ldr	r3, .L3
   43 0006 9A6C     		ldr	r2, [r3, #72]
   44 0008 42F00402 		orr	r2, r2, #4
   45 000c 9A64     		str	r2, [r3, #72]
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccp5qi6G.s 			page 1
   45:Core/Src/dma.c ****   __HAL_RCC_DMA2_CLK_ENABLE();
   69              		.loc 1 45 3 view .LVU13
   70              	.LBB4:
-ARM GAS  /tmp/ccp5qi6G.s 			page 3
+ARM GAS  /tmp/ccbbdZbA.s 			page 3
 
 
   71              		.loc 1 45 3 view .LVU14
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccp5qi6G.s 			page 1
   57:Core/Src/dma.c ****   /* DMA1_Channel4_IRQn interrupt configuration */
   58:Core/Src/dma.c ****   HAL_NVIC_SetPriority(DMA1_Channel4_IRQn, 5, 0);
  114              		.loc 1 58 3 view .LVU25
-ARM GAS  /tmp/ccp5qi6G.s 			page 4
+ARM GAS  /tmp/ccbbdZbA.s 			page 4
 
 
  115 006c 0022     		movs	r2, #0
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccp5qi6G.s 			page 1
  157 00b0 3820     		movs	r0, #56
  158 00b2 FFF7FEFF 		bl	HAL_NVIC_SetPriority
  159              	.LVL14:
-ARM GAS  /tmp/ccp5qi6G.s 			page 5
+ARM GAS  /tmp/ccbbdZbA.s 			page 5
 
 
   71:Core/Src/dma.c ****   HAL_NVIC_EnableIRQ(DMA2_Channel1_IRQn);
@@ -259,46 +259,75 @@ ARM GAS  /tmp/ccp5qi6G.s 			page 1
  171 00c6 3920     		movs	r0, #57
  172 00c8 FFF7FEFF 		bl	HAL_NVIC_EnableIRQ
  173              	.LVL17:
-  75:Core/Src/dma.c ****   /* DMA1_Channel8_IRQn interrupt configuration */
-  76:Core/Src/dma.c ****   HAL_NVIC_SetPriority(DMA1_Channel8_IRQn, 5, 0);
+  75:Core/Src/dma.c ****   /* DMA2_Channel3_IRQn interrupt configuration */
+  76:Core/Src/dma.c ****   HAL_NVIC_SetPriority(DMA2_Channel3_IRQn, 5, 0);
  174              		.loc 1 76 3 view .LVU37
  175 00cc 0022     		movs	r2, #0
  176 00ce 0521     		movs	r1, #5
- 177 00d0 6020     		movs	r0, #96
+ 177 00d0 3A20     		movs	r0, #58
  178 00d2 FFF7FEFF 		bl	HAL_NVIC_SetPriority
  179              	.LVL18:
-  77:Core/Src/dma.c ****   HAL_NVIC_EnableIRQ(DMA1_Channel8_IRQn);
+  77:Core/Src/dma.c ****   HAL_NVIC_EnableIRQ(DMA2_Channel3_IRQn);
  180              		.loc 1 77 3 view .LVU38
- 181 00d6 6020     		movs	r0, #96
+ 181 00d6 3A20     		movs	r0, #58
  182 00d8 FFF7FEFF 		bl	HAL_NVIC_EnableIRQ
  183              	.LVL19:
-  78:Core/Src/dma.c **** 
-  79:Core/Src/dma.c **** }
- 184              		.loc 1 79 1 is_stmt 0 view .LVU39
- 185 00dc 05B0     		add	sp, sp, #20
- 186              		.cfi_def_cfa_offset 4
- 187              		@ sp needed
- 188 00de 5DF804FB 		ldr	pc, [sp], #4
- 189              	.L4:
- 190 00e2 00BF     		.align	2
- 191              	.L3:
- 192 00e4 00100240 		.word	1073876992
- 193              		.cfi_endproc
- 194              	.LFE329:
- 196              		.text
- 197              	.Letext0:
- 198              		.file 2 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
- 199              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
- 200              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
- 201              		.file 5 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h"
-ARM GAS  /tmp/ccp5qi6G.s 			page 6
+  78:Core/Src/dma.c ****   /* DMA2_Channel4_IRQn interrupt configuration */
+  79:Core/Src/dma.c ****   HAL_NVIC_SetPriority(DMA2_Channel4_IRQn, 5, 0);
+ 184              		.loc 1 79 3 view .LVU39
+ 185 00dc 0022     		movs	r2, #0
+ 186 00de 0521     		movs	r1, #5
+ 187 00e0 3B20     		movs	r0, #59
+ 188 00e2 FFF7FEFF 		bl	HAL_NVIC_SetPriority
+ 189              	.LVL20:
+  80:Core/Src/dma.c ****   HAL_NVIC_EnableIRQ(DMA2_Channel4_IRQn);
+ 190              		.loc 1 80 3 view .LVU40
+ 191 00e6 3B20     		movs	r0, #59
+ 192 00e8 FFF7FEFF 		bl	HAL_NVIC_EnableIRQ
+ 193              	.LVL21:
+  81:Core/Src/dma.c ****   /* DMA1_Channel8_IRQn interrupt configuration */
+  82:Core/Src/dma.c ****   HAL_NVIC_SetPriority(DMA1_Channel8_IRQn, 5, 0);
+ 194              		.loc 1 82 3 view .LVU41
+ 195 00ec 0022     		movs	r2, #0
+ 196 00ee 0521     		movs	r1, #5
+ 197 00f0 6020     		movs	r0, #96
+ 198 00f2 FFF7FEFF 		bl	HAL_NVIC_SetPriority
+ 199              	.LVL22:
+  83:Core/Src/dma.c ****   HAL_NVIC_EnableIRQ(DMA1_Channel8_IRQn);
+ 200              		.loc 1 83 3 view .LVU42
+ 201 00f6 6020     		movs	r0, #96
+ 202 00f8 FFF7FEFF 		bl	HAL_NVIC_EnableIRQ
+ 203              	.LVL23:
+ARM GAS  /tmp/ccbbdZbA.s 			page 6
+
+
+  84:Core/Src/dma.c **** 
+  85:Core/Src/dma.c **** }
+ 204              		.loc 1 85 1 is_stmt 0 view .LVU43
+ 205 00fc 05B0     		add	sp, sp, #20
+ 206              		.cfi_def_cfa_offset 4
+ 207              		@ sp needed
+ 208 00fe 5DF804FB 		ldr	pc, [sp], #4
+ 209              	.L4:
+ 210 0102 00BF     		.align	2
+ 211              	.L3:
+ 212 0104 00100240 		.word	1073876992
+ 213              		.cfi_endproc
+ 214              	.LFE329:
+ 216              		.text
+ 217              	.Letext0:
+ 218              		.file 2 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 219              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 220              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 221              		.file 5 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h"
+ARM GAS  /tmp/ccbbdZbA.s 			page 7
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 dma.c
-     /tmp/ccp5qi6G.s:21     .text.MX_DMA_Init:00000000 $t
-     /tmp/ccp5qi6G.s:27     .text.MX_DMA_Init:00000000 MX_DMA_Init
-     /tmp/ccp5qi6G.s:192    .text.MX_DMA_Init:000000e4 $d
+     /tmp/ccbbdZbA.s:21     .text.MX_DMA_Init:00000000 $t
+     /tmp/ccbbdZbA.s:27     .text.MX_DMA_Init:00000000 MX_DMA_Init
+     /tmp/ccbbdZbA.s:212    .text.MX_DMA_Init:00000104 $d
 
 UNDEFINED SYMBOLS
 HAL_NVIC_SetPriority

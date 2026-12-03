@@ -81,7 +81,6 @@ Core/Src/dac.c \
 Core/Src/dma.c \
 Core/Src/gpio.c \
 Core/Src/i2c.c \
-Core/Src/main.c \
 Core/Src/stm32g4xx_hal_msp.c \
 Core/Src/stm32g4xx_hal_timebase_tim.c \
 Core/Src/stm32g4xx_it.c \
@@ -152,15 +151,18 @@ My_Top/Motor_Control/FocMotor_ClosedLoop.cpp \
 My_Top/Motor_Control/my_tim.cpp \
 My_Top/System/HAL_System.cpp \
 My_Top/System/My_CLI.cpp \
+My_Top/System/SinDac.cpp \
 My_Top/System/bsp.cpp \
 My_Top/System/current_read.cpp \
 My_Top/System/encoder.cpp \
+My_Top/System/rs422.cpp \
 My_Top/Task/Task_CLI.cpp \
 My_Top/Task/Task_Launch.cpp \
 My_Top/Task/Task_MotorPublish.cpp \
 My_Top/Task/Task_SystemInit.cpp \
 My_Top/Task/Task_Test.cpp \
-My_Top/Task/Task_Vofa.cpp
+My_Top/Task/Task_Vofa.cpp \
+build/main.cpp
 
 
 # ASM sources
@@ -381,7 +383,7 @@ $(RELEASE_DIRECTORY)/%.o: %.sx STM32Make.make | $(RELEASE_DIRECTORY)
 
 $(RELEASE_DIRECTORY)/$(TARGET).elf: $(OBJECTS) STM32Make.make | $(RELEASE_DIRECTORY)
 	@echo $(OBJECTS) > $@.in
-	$(CC) @$@.in $(LDFLAGS) -o $@
+	$(CXX) @$@.in $(LDFLAGS) -o $@
 	$(SZ) $@
 
 $(RELEASE_DIRECTORY)/%.hex: $(RELEASE_DIRECTORY)/%.elf | $(RELEASE_DIRECTORY)

@@ -34,8 +34,8 @@ build/debug/bsp.o: My_Top/System/bsp.cpp My_Top/System/bsp.hpp \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h Core/Inc/tim.h \
- Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Lib/compute/ex_math.hpp \
- Lib/compute/fast_sin.h
+ Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Core/Inc/dac.h \
+ Lib/compute/ex_math.hpp Lib/compute/fast_sin.h
 My_Top/System/bsp.hpp:
 Core/Inc/usart.h:
 Core/Inc/main.h:
@@ -79,5 +79,6 @@ Core/Inc/tim.h:
 Core/Inc/gpio.h:
 Core/Inc/i2c.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:

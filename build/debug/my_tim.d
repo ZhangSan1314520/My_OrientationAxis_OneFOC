@@ -38,7 +38,7 @@ build/debug/my_tim.o: My_Top/Motor_Control/my_tim.cpp \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h Core/Inc/tim.h \
- Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h \
+ Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Core/Inc/dac.h \
  Lib/compute/pid/foc_math.hpp Lib/compute/pid/LQR.hpp \
  My_Top/System/current_read.hpp My_Top/System/encoder.hpp \
  Lib/compute/wave/wave_generator.hpp Lib/compute/fast_sin.h
@@ -92,6 +92,7 @@ Core/Inc/tim.h:
 Core/Inc/gpio.h:
 Core/Inc/i2c.h:
 Core/Inc/adc.h:
+Core/Inc/dac.h:
 Lib/compute/pid/foc_math.hpp:
 Lib/compute/pid/LQR.hpp:
 My_Top/System/current_read.hpp:

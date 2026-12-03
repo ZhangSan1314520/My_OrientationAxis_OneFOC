@@ -8,6 +8,8 @@
 #include "My_Vofa.hpp"
 #include "uorb.hpp"
 #include "my_tim.hpp"
+#include "SinDac.hpp"
+#include "rs422.hpp"
 #include "Motor_Storage.hpp"
 
 void Task_SystemInit(void *argument)
@@ -17,6 +19,9 @@ void Task_SystemInit(void *argument)
     HAL_System::init(); //初始化计时器 
     MC_Serial::init(); //初始化串口
     Vofa_Init(Vofa_huart); //初始化Vofa 
+    SinDac_Init(DAC_OUT1FREQ_HZ, DAC_OUT2FREQ_HZ); //初始化SinDac
+    rs422_1.rs422_init(); //初始化RS422_1
+    rs422_2.rs422_init(); //初始化RS422_2
     M1_TIM.init(); //初始化定时器绑定中断
     M1.My_FOC_Motor_Init(); //初始化电机1
     // // Motor_Storage::load(1);//读eeprom的数据传回给电机
