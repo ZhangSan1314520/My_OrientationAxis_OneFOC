@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc5eum4T.s 			page 1
+ARM GAS  /tmp/ccYoYeE1.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
   49 000e B6EE080A 		vmov.f32	s0, #7.5e-1
   50 0012 04F14000 		add	r0, r4, #64
   51 0016 FFF7FEFF 		bl	_ZN13LowpassFilter4initEf
-ARM GAS  /tmp/cc5eum4T.s 			page 2
+ARM GAS  /tmp/ccYoYeE1.s 			page 2
 
 
   52              	.LVL3:
@@ -118,7 +118,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
   95              		.loc 1 16 1 view .LVU22
   96 0054 FBE7     		b	.L1
   97              		.cfi_endproc
-ARM GAS  /tmp/cc5eum4T.s 			page 3
+ARM GAS  /tmp/ccYoYeE1.s 			page 3
 
 
   98              	.LFE1310:
@@ -178,7 +178,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
  145 0077 27       		.byte	(.L6-.L8)/2
  146 0078 0F       		.byte	(.L11-.L8)/2
  147 0079 27       		.byte	(.L6-.L8)/2
-ARM GAS  /tmp/cc5eum4T.s 			page 4
+ARM GAS  /tmp/ccYoYeE1.s 			page 4
 
 
  148 007a 27       		.byte	(.L6-.L8)/2
@@ -238,7 +238,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
   26:My_Top/System/current_read.cpp ****     __HAL_TIM_SET_COMPARE(motor_config->htim, motor_config->ch_hin2, (uint32_t)500);
  202              		.loc 1 26 5 is_stmt 1 view .LVU35
  203 00cc 626B     		ldr	r2, [r4, #52]
-ARM GAS  /tmp/cc5eum4T.s 			page 5
+ARM GAS  /tmp/ccYoYeE1.s 			page 5
 
 
  204 00ce D368     		ldr	r3, [r2, #12]
@@ -298,7 +298,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
  258 011c 1B68     		ldr	r3, [r3]
  259 011e 4FF4FA72 		mov	r2, #500
  260 0122 9A64     		str	r2, [r3, #72]
-ARM GAS  /tmp/cc5eum4T.s 			page 6
+ARM GAS  /tmp/ccYoYeE1.s 			page 6
 
 
  261 0124 04E0     		b	.L21
@@ -358,7 +358,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
  314 0170 10E0     		b	.L29
  315              	.L25:
  316              		.loc 1 27 5 discriminator 7 view .LVU46
-ARM GAS  /tmp/cc5eum4T.s 			page 7
+ARM GAS  /tmp/ccYoYeE1.s 			page 7
 
 
  317 0172 1368     		ldr	r3, [r2]
@@ -418,7 +418,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
  363 01b2 FFF7FEFF 		bl	__aeabi_d2f
  364              	.LVL18:
  365 01b6 08EE100A 		vmov	s16, r0
-ARM GAS  /tmp/cc5eum4T.s 			page 8
+ARM GAS  /tmp/ccYoYeE1.s 			page 8
 
 
  366              		.loc 1 35 13 view .LVU61
@@ -478,7 +478,7 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
  414 0204 94ED090A 		vldr.32	s0, [r4, #36]
  415 0208 04F18800 		add	r0, r4, #136
  416 020c FFF7FEFF 		bl	_ZN9AvgFilter6filterEf
-ARM GAS  /tmp/cc5eum4T.s 			page 9
+ARM GAS  /tmp/ccYoYeE1.s 			page 9
 
 
  417              	.LVL27:
@@ -518,263 +518,278 @@ ARM GAS  /tmp/cc5eum4T.s 			page 1
  448              		.cfi_startproc
  449              		@ args = 0, pretend = 0, frame = 16
  450              		@ frame_needed = 0, uses_anonymous_args = 0
- 451              		@ link register save eliminated.
- 452              		.loc 1 46 1 is_stmt 0 view .LVU82
- 453 0220 10B4     		push	{r4}
- 454              		.cfi_def_cfa_offset 4
- 455              		.cfi_offset 4, -4
- 456 0222 85B0     		sub	sp, sp, #20
+ 451              		.loc 1 46 1 is_stmt 0 view .LVU82
+ 452 0220 10B5     		push	{r4, lr}
+ 453              		.cfi_def_cfa_offset 8
+ 454              		.cfi_offset 4, -8
+ 455              		.cfi_offset 14, -4
+ 456 0222 84B0     		sub	sp, sp, #16
  457              		.cfi_def_cfa_offset 24
+ 458 0224 0446     		mov	r4, r0
   47:My_Top/System/current_read.cpp ****     uint32_t adc_val[3] = {0};
- 458              		.loc 1 47 5 is_stmt 1 view .LVU83
- 459              		.loc 1 47 14 is_stmt 0 view .LVU84
- 460 0224 0023     		movs	r3, #0
- 461 0226 0193     		str	r3, [sp, #4]
- 462 0228 0293     		str	r3, [sp, #8]
- 463 022a 0393     		str	r3, [sp, #12]
+ 459              		.loc 1 47 5 is_stmt 1 view .LVU83
+ 460              		.loc 1 47 14 is_stmt 0 view .LVU84
+ 461 0226 0023     		movs	r3, #0
+ 462 0228 0193     		str	r3, [sp, #4]
+ 463 022a 0293     		str	r3, [sp, #8]
+ 464 022c 0393     		str	r3, [sp, #12]
   48:My_Top/System/current_read.cpp ****     uint32_t vm = 0;
- 464              		.loc 1 48 5 is_stmt 1 view .LVU85
- 465              	.LVL30:
+ 465              		.loc 1 48 5 is_stmt 1 view .LVU85
+ 466              	.LVL30:
   49:My_Top/System/current_read.cpp ****     float _I_noise = 0;
- 466              		.loc 1 49 5 view .LVU86
+ 467              		.loc 1 49 5 view .LVU86
+ARM GAS  /tmp/ccYoYeE1.s 			page 10
+
+
   50:My_Top/System/current_read.cpp ****     adc_val[0] = motor_config->hadc->Instance->JDR1; // 读注入组的ADC的3个通道
-ARM GAS  /tmp/cc5eum4T.s 			page 10
-
-
- 467              		.loc 1 50 5 view .LVU87
- 468              		.loc 1 50 18 is_stmt 0 view .LVU88
- 469 022c 436B     		ldr	r3, [r0, #52]
- 470              		.loc 1 50 32 view .LVU89
- 471 022e 9B69     		ldr	r3, [r3, #24]
- 472              		.loc 1 50 38 view .LVU90
- 473 0230 1C68     		ldr	r4, [r3]
- 474              		.loc 1 50 48 view .LVU91
- 475 0232 D4F88010 		ldr	r1, [r4, #128]
- 476              		.loc 1 50 16 view .LVU92
- 477 0236 0191     		str	r1, [sp, #4]
+ 468              		.loc 1 50 5 view .LVU87
+ 469              		.loc 1 50 18 is_stmt 0 view .LVU88
+ 470 022e 436B     		ldr	r3, [r0, #52]
+ 471              		.loc 1 50 32 view .LVU89
+ 472 0230 9B69     		ldr	r3, [r3, #24]
+ 473              		.loc 1 50 38 view .LVU90
+ 474 0232 1868     		ldr	r0, [r3]
+ 475              	.LVL31:
+ 476              		.loc 1 50 48 view .LVU91
+ 477 0234 D0F88030 		ldr	r3, [r0, #128]
+ 478              		.loc 1 50 16 view .LVU92
+ 479 0238 0193     		str	r3, [sp, #4]
   51:My_Top/System/current_read.cpp ****     adc_val[1] = motor_config->hadc->Instance->JDR2;
- 478              		.loc 1 51 5 is_stmt 1 view .LVU93
- 479              		.loc 1 51 48 is_stmt 0 view .LVU94
- 480 0238 D4F88420 		ldr	r2, [r4, #132]
- 481              		.loc 1 51 16 view .LVU95
- 482 023c 0292     		str	r2, [sp, #8]
+ 480              		.loc 1 51 5 is_stmt 1 view .LVU93
+ 481              		.loc 1 51 48 is_stmt 0 view .LVU94
+ 482 023a D0F88410 		ldr	r1, [r0, #132]
+ 483              		.loc 1 51 16 view .LVU95
+ 484 023e 0291     		str	r1, [sp, #8]
   52:My_Top/System/current_read.cpp ****     adc_val[2] = motor_config->hadc->Instance->JDR3;
- 483              		.loc 1 52 5 is_stmt 1 view .LVU96
- 484              		.loc 1 52 48 is_stmt 0 view .LVU97
- 485 023e D4F88830 		ldr	r3, [r4, #136]
- 486              		.loc 1 52 16 view .LVU98
- 487 0242 0393     		str	r3, [sp, #12]
+ 485              		.loc 1 52 5 is_stmt 1 view .LVU96
+ 486              		.loc 1 52 48 is_stmt 0 view .LVU97
+ 487 0240 D0F88820 		ldr	r2, [r0, #136]
+ 488              		.loc 1 52 16 view .LVU98
+ 489 0244 0392     		str	r2, [sp, #12]
   53:My_Top/System/current_read.cpp ****     vm = motor_config->hadc->Instance->JDR4;//未配置通道4
- 488              		.loc 1 53 5 is_stmt 1 view .LVU99
- 489              		.loc 1 53 8 is_stmt 0 view .LVU100
- 490 0244 D4ED237A 		vldr.32	s15, [r4, #140]	@ int
- 491              	.LVL31:
+ 490              		.loc 1 53 5 is_stmt 1 view .LVU99
+ 491              		.loc 1 53 8 is_stmt 0 view .LVU100
+ 492 0246 D0ED237A 		vldr.32	s15, [r0, #140]	@ int
+ 493              	.LVL32:
   54:My_Top/System/current_read.cpp **** 
   55:My_Top/System/current_read.cpp ****     Primitive_UA = adc_val[0]; // 原始电压A相 0-4096
- 492              		.loc 1 55 5 is_stmt 1 view .LVU101
- 493              		.loc 1 55 18 is_stmt 0 view .LVU102
- 494 0248 C0F8A410 		str	r1, [r0, #164]
+ 494              		.loc 1 55 5 is_stmt 1 view .LVU101
+ 495              		.loc 1 55 18 is_stmt 0 view .LVU102
+ 496 024a C4F8A430 		str	r3, [r4, #164]
   56:My_Top/System/current_read.cpp ****     Primitive_UB = adc_val[1]; // 原始电压B相
- 495              		.loc 1 56 5 is_stmt 1 view .LVU103
- 496              		.loc 1 56 18 is_stmt 0 view .LVU104
- 497 024c C0F8A820 		str	r2, [r0, #168]
+ 497              		.loc 1 56 5 is_stmt 1 view .LVU103
+ 498              		.loc 1 56 18 is_stmt 0 view .LVU104
+ 499 024e C4F8A810 		str	r1, [r4, #168]
   57:My_Top/System/current_read.cpp ****     Primitive_UC = adc_val[2]; // 原始电压C相
- 498              		.loc 1 57 5 is_stmt 1 view .LVU105
- 499              		.loc 1 57 18 is_stmt 0 view .LVU106
- 500 0250 C0F8AC30 		str	r3, [r0, #172]
+ 500              		.loc 1 57 5 is_stmt 1 view .LVU105
+ 501              		.loc 1 57 18 is_stmt 0 view .LVU106
+ 502 0252 C4F8AC20 		str	r2, [r4, #172]
   58:My_Top/System/current_read.cpp ****     VM = (float)vm*MOTOR_VM_GAIN ; //
- 501              		.loc 1 58 5 is_stmt 1 view .LVU107
- 502              		.loc 1 58 10 is_stmt 0 view .LVU108
- 503 0254 F8EE677A 		vcvt.f32.u32	s15, s15
- 504              	.LVL32:
- 505              		.loc 1 58 19 view .LVU109
- 506 0258 9FED2A7A 		vldr.32	s14, .L35
- 507 025c 67EE877A 		vmul.f32	s15, s15, s14
- 508              		.loc 1 58 8 view .LVU110
- 509 0260 C0ED037A 		vstr.32	s15, [r0, #12]
+ 503              		.loc 1 58 5 is_stmt 1 view .LVU107
+ 504              		.loc 1 58 10 is_stmt 0 view .LVU108
+ 505 0256 F8EE677A 		vcvt.f32.u32	s15, s15
+ 506              	.LVL33:
+ 507              		.loc 1 58 19 view .LVU109
+ 508 025a 9FED327A 		vldr.32	s14, .L35
+ 509 025e 67EE877A 		vmul.f32	s15, s15, s14
+ 510              		.loc 1 58 8 view .LVU110
+ 511 0262 C4ED037A 		vstr.32	s15, [r4, #12]
   59:My_Top/System/current_read.cpp **** 
   60:My_Top/System/current_read.cpp ****     Primitive_IA = (float)Primitive_UA * MOTOR_ADC_RAW_TO_CURR_GAIN; // 原始电流大小 7.955
- 510              		.loc 1 60 5 is_stmt 1 view .LVU111
- 511              		.loc 1 60 20 is_stmt 0 view .LVU112
- 512 0264 07EE901A 		vmov	s15, r1	@ int
- 513 0268 F8EE676A 		vcvt.f32.u32	s13, s15
-ARM GAS  /tmp/cc5eum4T.s 			page 11
+ 512              		.loc 1 60 5 is_stmt 1 view .LVU111
+ 513              		.loc 1 60 20 is_stmt 0 view .LVU112
+ARM GAS  /tmp/ccYoYeE1.s 			page 11
 
 
- 514              		.loc 1 60 40 view .LVU113
- 515 026c 9FED266A 		vldr.32	s12, .L35+4
- 516 0270 66EE866A 		vmul.f32	s13, s13, s12
- 517              		.loc 1 60 18 view .LVU114
- 518 0274 C0ED2C6A 		vstr.32	s13, [r0, #176]
+ 514 0266 07EE903A 		vmov	s15, r3	@ int
+ 515 026a B8EE670A 		vcvt.f32.u32	s0, s15
+ 516              		.loc 1 60 40 view .LVU113
+ 517 026e DFED2E6A 		vldr.32	s13, .L35+4
+ 518 0272 20EE260A 		vmul.f32	s0, s0, s13
+ 519              		.loc 1 60 18 view .LVU114
+ 520 0276 84ED2C0A 		vstr.32	s0, [r4, #176]
   61:My_Top/System/current_read.cpp ****     Primitive_IB = (float)Primitive_UB * MOTOR_ADC_RAW_TO_CURR_GAIN;
- 519              		.loc 1 61 5 is_stmt 1 view .LVU115
- 520              		.loc 1 61 20 is_stmt 0 view .LVU116
- 521 0278 07EE902A 		vmov	s15, r2	@ int
- 522 027c B8EE677A 		vcvt.f32.u32	s14, s15
- 523              		.loc 1 61 40 view .LVU117
- 524 0280 27EE067A 		vmul.f32	s14, s14, s12
- 525              		.loc 1 61 18 view .LVU118
- 526 0284 80ED2D7A 		vstr.32	s14, [r0, #180]
+ 521              		.loc 1 61 5 is_stmt 1 view .LVU115
+ 522              		.loc 1 61 20 is_stmt 0 view .LVU116
+ 523 027a 07EE901A 		vmov	s15, r1	@ int
+ 524 027e B8EE677A 		vcvt.f32.u32	s14, s15
+ 525              		.loc 1 61 40 view .LVU117
+ 526 0282 27EE267A 		vmul.f32	s14, s14, s13
+ 527              		.loc 1 61 18 view .LVU118
+ 528 0286 84ED2D7A 		vstr.32	s14, [r4, #180]
   62:My_Top/System/current_read.cpp ****     Primitive_IC = (float)Primitive_UC * MOTOR_ADC_RAW_TO_CURR_GAIN;
- 527              		.loc 1 62 5 is_stmt 1 view .LVU119
- 528              		.loc 1 62 20 is_stmt 0 view .LVU120
- 529 0288 07EE903A 		vmov	s15, r3	@ int
- 530 028c F8EE677A 		vcvt.f32.u32	s15, s15
- 531              		.loc 1 62 40 view .LVU121
- 532 0290 67EE867A 		vmul.f32	s15, s15, s12
- 533              		.loc 1 62 18 view .LVU122
- 534 0294 C0ED2E7A 		vstr.32	s15, [r0, #184]
+ 529              		.loc 1 62 5 is_stmt 1 view .LVU119
+ 530              		.loc 1 62 20 is_stmt 0 view .LVU120
+ 531 028a 07EE902A 		vmov	s15, r2	@ int
+ 532 028e F8EE677A 		vcvt.f32.u32	s15, s15
+ 533              		.loc 1 62 40 view .LVU121
+ 534 0292 67EEA67A 		vmul.f32	s15, s15, s13
+ 535              		.loc 1 62 18 view .LVU122
+ 536 0296 C4ED2E7A 		vstr.32	s15, [r4, #184]
   63:My_Top/System/current_read.cpp **** 
   64:My_Top/System/current_read.cpp ****     Zero_Offset_IA = Primitive_IA - Zero_IA_avg; // 零点偏移电流大小
- 535              		.loc 1 64 5 is_stmt 1 view .LVU123
- 536              		.loc 1 64 37 is_stmt 0 view .LVU124
- 537 0298 90ED0A6A 		vldr.32	s12, [r0, #40]
- 538              		.loc 1 64 35 view .LVU125
- 539 029c 76EEC66A 		vsub.f32	s13, s13, s12
- 540              		.loc 1 64 20 view .LVU126
- 541 02a0 C0ED2F6A 		vstr.32	s13, [r0, #188]
+ 537              		.loc 1 64 5 is_stmt 1 view .LVU123
+ 538              		.loc 1 64 37 is_stmt 0 view .LVU124
+ 539 029a D4ED0A6A 		vldr.32	s13, [r4, #40]
+ 540              		.loc 1 64 35 view .LVU125
+ 541 029e 30EE660A 		vsub.f32	s0, s0, s13
+ 542              		.loc 1 64 20 view .LVU126
+ 543 02a2 84ED2F0A 		vstr.32	s0, [r4, #188]
   65:My_Top/System/current_read.cpp ****     Zero_Offset_IB = Primitive_IB - Zero_IB_avg;
- 542              		.loc 1 65 5 is_stmt 1 view .LVU127
- 543              		.loc 1 65 37 is_stmt 0 view .LVU128
- 544 02a4 90ED0B6A 		vldr.32	s12, [r0, #44]
- 545              		.loc 1 65 35 view .LVU129
- 546 02a8 37EE467A 		vsub.f32	s14, s14, s12
- 547              		.loc 1 65 20 view .LVU130
- 548 02ac 80ED307A 		vstr.32	s14, [r0, #192]
+ 544              		.loc 1 65 5 is_stmt 1 view .LVU127
+ 545              		.loc 1 65 37 is_stmt 0 view .LVU128
+ 546 02a6 D4ED0B6A 		vldr.32	s13, [r4, #44]
+ 547              		.loc 1 65 35 view .LVU129
+ 548 02aa 37EE667A 		vsub.f32	s14, s14, s13
+ 549              		.loc 1 65 20 view .LVU130
+ 550 02ae 84ED307A 		vstr.32	s14, [r4, #192]
   66:My_Top/System/current_read.cpp ****     Zero_Offset_IC = Primitive_IC - Zero_IC_avg;
- 549              		.loc 1 66 5 is_stmt 1 view .LVU131
- 550              		.loc 1 66 37 is_stmt 0 view .LVU132
- 551 02b0 90ED0C6A 		vldr.32	s12, [r0, #48]
- 552              		.loc 1 66 35 view .LVU133
- 553 02b4 77EEC67A 		vsub.f32	s15, s15, s12
- 554              		.loc 1 66 20 view .LVU134
- 555 02b8 C0ED317A 		vstr.32	s15, [r0, #196]
+ 551              		.loc 1 66 5 is_stmt 1 view .LVU131
+ 552              		.loc 1 66 37 is_stmt 0 view .LVU132
+ 553 02b2 D4ED0C6A 		vldr.32	s13, [r4, #48]
+ 554              		.loc 1 66 35 view .LVU133
+ 555 02b6 77EEE67A 		vsub.f32	s15, s15, s13
+ 556              		.loc 1 66 20 view .LVU134
+ 557 02ba C4ED317A 		vstr.32	s15, [r4, #196]
   67:My_Top/System/current_read.cpp **** 
   68:My_Top/System/current_read.cpp ****     // Zero_Offset_IA = Zero_IA_avg - Primitive_IA; // 零点偏移电流大小
   69:My_Top/System/current_read.cpp ****     // Zero_Offset_IB = Zero_IB_avg - Primitive_IB;
   70:My_Top/System/current_read.cpp ****     // Zero_Offset_IC = Zero_IC_avg - Primitive_IC;
   71:My_Top/System/current_read.cpp **** 
   72:My_Top/System/current_read.cpp ****     _I_noise = (Zero_Offset_IA + Zero_Offset_IB + Zero_Offset_IC) / 3.0f; // 求出三相电流之�
- 556              		.loc 1 72 5 is_stmt 1 view .LVU135
- 557              		.loc 1 72 32 is_stmt 0 view .LVU136
- 558 02bc 76EE875A 		vadd.f32	s11, s13, s14
-ARM GAS  /tmp/cc5eum4T.s 			page 12
+ 558              		.loc 1 72 5 is_stmt 1 view .LVU135
+ARM GAS  /tmp/ccYoYeE1.s 			page 12
 
 
- 559              		.loc 1 72 49 view .LVU137
- 560 02c0 77EEA55A 		vadd.f32	s11, s15, s11
- 561              		.loc 1 72 14 view .LVU138
- 562 02c4 B0EE085A 		vmov.f32	s10, #3.0e+0
- 563 02c8 85EE856A 		vdiv.f32	s12, s11, s10
- 564              	.LVL33:
+ 559              		.loc 1 72 32 is_stmt 0 view .LVU136
+ 560 02be 30EE076A 		vadd.f32	s12, s0, s14
+ 561              		.loc 1 72 49 view .LVU137
+ 562 02c2 37EE866A 		vadd.f32	s12, s15, s12
+ 563              		.loc 1 72 14 view .LVU138
+ 564 02c6 F0EE085A 		vmov.f32	s11, #3.0e+0
+ 565 02ca C6EE256A 		vdiv.f32	s13, s12, s11
+ 566              	.LVL34:
   73:My_Top/System/current_read.cpp ****     Zero_Offset_IA -= _I_noise;                                                                    
- 565              		.loc 1 73 5 is_stmt 1 view .LVU139
- 566              		.loc 1 73 20 is_stmt 0 view .LVU140
- 567 02cc 76EEC66A 		vsub.f32	s13, s13, s12
- 568 02d0 C0ED2F6A 		vstr.32	s13, [r0, #188]
+ 567              		.loc 1 73 5 is_stmt 1 view .LVU139
+ 568              		.loc 1 73 20 is_stmt 0 view .LVU140
+ 569 02ce 30EE660A 		vsub.f32	s0, s0, s13
+ 570 02d2 84ED2F0A 		vstr.32	s0, [r4, #188]
   74:My_Top/System/current_read.cpp ****     Zero_Offset_IB -= _I_noise;
- 569              		.loc 1 74 5 is_stmt 1 view .LVU141
- 570              		.loc 1 74 20 is_stmt 0 view .LVU142
- 571 02d4 37EE467A 		vsub.f32	s14, s14, s12
- 572 02d8 80ED307A 		vstr.32	s14, [r0, #192]
+ 571              		.loc 1 74 5 is_stmt 1 view .LVU141
+ 572              		.loc 1 74 20 is_stmt 0 view .LVU142
+ 573 02d6 37EE667A 		vsub.f32	s14, s14, s13
+ 574 02da 84ED307A 		vstr.32	s14, [r4, #192]
   75:My_Top/System/current_read.cpp ****     Zero_Offset_IC -= _I_noise;
- 573              		.loc 1 75 5 is_stmt 1 view .LVU143
- 574              		.loc 1 75 20 is_stmt 0 view .LVU144
- 575 02dc 77EEC67A 		vsub.f32	s15, s15, s12
- 576 02e0 C0ED317A 		vstr.32	s15, [r0, #196]
+ 575              		.loc 1 75 5 is_stmt 1 view .LVU143
+ 576              		.loc 1 75 20 is_stmt 0 view .LVU144
+ 577 02de 77EEE67A 		vsub.f32	s15, s15, s13
+ 578 02e2 C4ED317A 		vstr.32	s15, [r4, #196]
   76:My_Top/System/current_read.cpp **** 
   77:My_Top/System/current_read.cpp ****     IA = Zero_Offset_IA;
- 577              		.loc 1 77 5 is_stmt 1 view .LVU145
- 578              		.loc 1 77 8 is_stmt 0 view .LVU146
- 579 02e4 C0ED006A 		vstr.32	s13, [r0]
+ 579              		.loc 1 77 5 is_stmt 1 view .LVU145
+ 580              		.loc 1 77 8 is_stmt 0 view .LVU146
+ 581 02e6 84ED000A 		vstr.32	s0, [r4]
   78:My_Top/System/current_read.cpp ****     IB = Zero_Offset_IB;
- 580              		.loc 1 78 5 is_stmt 1 view .LVU147
- 581              		.loc 1 78 8 is_stmt 0 view .LVU148
- 582 02e8 80ED017A 		vstr.32	s14, [r0, #4]
+ 582              		.loc 1 78 5 is_stmt 1 view .LVU147
+ 583              		.loc 1 78 8 is_stmt 0 view .LVU148
+ 584 02ea 84ED017A 		vstr.32	s14, [r4, #4]
   79:My_Top/System/current_read.cpp ****     IC = Zero_Offset_IC;
- 583              		.loc 1 79 5 is_stmt 1 view .LVU149
- 584              		.loc 1 79 8 is_stmt 0 view .LVU150
- 585 02ec C0ED027A 		vstr.32	s15, [r0, #8]
+ 585              		.loc 1 79 5 is_stmt 1 view .LVU149
+ 586              		.loc 1 79 8 is_stmt 0 view .LVU150
+ 587 02ee C4ED027A 		vstr.32	s15, [r4, #8]
   80:My_Top/System/current_read.cpp **** 
-  81:My_Top/System/current_read.cpp ****     // IA_filtered = filter_ia.filter(IA); // 对零点偏移电流进行低通滤波
-  82:My_Top/System/current_read.cpp ****     // IB_filtered = filter_ib.filter(IB); // 对零点偏移电流进行低通滤波
-  83:My_Top/System/current_read.cpp ****     // IC_filtered = filter_ic.filter(IC); // 对零点偏移电流进行低通滤波
-  84:My_Top/System/current_read.cpp ****     IA_filtered = Zero_Offset_IA;
- 586              		.loc 1 84 5 is_stmt 1 view .LVU151
- 587              		.loc 1 84 17 is_stmt 0 view .LVU152
- 588 02f0 C0ED046A 		vstr.32	s13, [r0, #16]
-  85:My_Top/System/current_read.cpp ****     IB_filtered = Zero_Offset_IB;
- 589              		.loc 1 85 5 is_stmt 1 view .LVU153
- 590              		.loc 1 85 17 is_stmt 0 view .LVU154
- 591 02f4 80ED057A 		vstr.32	s14, [r0, #20]
-  86:My_Top/System/current_read.cpp ****     IC_filtered = Zero_Offset_IC;
- 592              		.loc 1 86 5 is_stmt 1 view .LVU155
- 593              		.loc 1 86 17 is_stmt 0 view .LVU156
- 594 02f8 C0ED067A 		vstr.32	s15, [r0, #24]
+  81:My_Top/System/current_read.cpp ****     IA_filtered = filter_ia.filter(IA); // 对零点偏移电流进行低通滤波
+ 588              		.loc 1 81 5 is_stmt 1 view .LVU151
+ 589              		.loc 1 81 35 is_stmt 0 view .LVU152
+ 590 02f2 04F13800 		add	r0, r4, #56
+ 591 02f6 FFF7FEFF 		bl	_ZN13LowpassFilter6filterEf
+ 592              	.LVL35:
+ 593              		.loc 1 81 17 discriminator 1 view .LVU153
+ 594 02fa 84ED040A 		vstr.32	s0, [r4, #16]
+  82:My_Top/System/current_read.cpp ****     IB_filtered = filter_ib.filter(IB); // 对零点偏移电流进行低通滤波
+ 595              		.loc 1 82 5 is_stmt 1 view .LVU154
+ 596              		.loc 1 82 35 is_stmt 0 view .LVU155
+ 597 02fe 94ED010A 		vldr.32	s0, [r4, #4]
+ 598 0302 04F14000 		add	r0, r4, #64
+ 599 0306 FFF7FEFF 		bl	_ZN13LowpassFilter6filterEf
+ 600              	.LVL36:
+ 601              		.loc 1 82 17 discriminator 1 view .LVU156
+ 602 030a 84ED050A 		vstr.32	s0, [r4, #20]
+  83:My_Top/System/current_read.cpp ****     IC_filtered = filter_ic.filter(IC); // 对零点偏移电流进行低通滤波
+ 603              		.loc 1 83 5 is_stmt 1 view .LVU157
+ 604              		.loc 1 83 35 is_stmt 0 view .LVU158
+ARM GAS  /tmp/ccYoYeE1.s 			page 13
+
+
+ 605 030e 94ED020A 		vldr.32	s0, [r4, #8]
+ 606 0312 04F14800 		add	r0, r4, #72
+ 607 0316 FFF7FEFF 		bl	_ZN13LowpassFilter6filterEf
+ 608              	.LVL37:
+ 609              		.loc 1 83 17 discriminator 1 view .LVU159
+ 610 031a 84ED060A 		vstr.32	s0, [r4, #24]
+  84:My_Top/System/current_read.cpp ****     // IA_filtered = Zero_Offset_IA;
+  85:My_Top/System/current_read.cpp ****     // IB_filtered = Zero_Offset_IB;
+  86:My_Top/System/current_read.cpp ****     // IC_filtered = Zero_Offset_IC;
   87:My_Top/System/current_read.cpp **** 
   88:My_Top/System/current_read.cpp **** }
- 595              		.loc 1 88 1 view .LVU157
- 596 02fc 05B0     		add	sp, sp, #20
- 597              		.cfi_def_cfa_offset 4
- 598              		@ sp needed
- 599 02fe 5DF8044B 		ldr	r4, [sp], #4
-ARM GAS  /tmp/cc5eum4T.s 			page 13
-
-
- 600              		.cfi_restore 4
- 601              		.cfi_def_cfa_offset 0
- 602 0302 7047     		bx	lr
- 603              	.L36:
- 604              		.align	2
- 605              	.L35:
- 606 0304 F88E1D3C 		.word	1008570104
- 607 0308 0000843B 		.word	998506496
- 608              		.cfi_endproc
- 609              	.LFE1312:
- 611              	.Letext0:
- 612              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
- 613              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
- 614              		.file 4 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
- 615              		.file 5 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
- 616              		.file 6 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
- 617              		.file 7 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
- 618              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
- 619              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
- 620              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
- 621              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
- 622              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
- 623              		.file 13 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
- 624              		.file 14 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
- 625              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
- 626              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
- 627              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
- 628              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
- 629              		.file 19 "Lib/compute/ex_math.hpp"
- 630              		.file 20 "My_Top/System/bsp.hpp"
- 631              		.file 21 "My_Top/System/current_read.hpp"
- 632              		.file 22 "Core/Inc/main.h"
- 633              		.file 23 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc_ex.h"
-ARM GAS  /tmp/cc5eum4T.s 			page 14
+ 611              		.loc 1 88 1 view .LVU160
+ 612 031e 04B0     		add	sp, sp, #16
+ 613              		.cfi_def_cfa_offset 8
+ 614              		@ sp needed
+ 615 0320 10BD     		pop	{r4, pc}
+ 616              	.LVL38:
+ 617              	.L36:
+ 618              		.loc 1 88 1 view .LVU161
+ 619 0322 00BF     		.align	2
+ 620              	.L35:
+ 621 0324 F88E1D3C 		.word	1008570104
+ 622 0328 0000843B 		.word	998506496
+ 623              		.cfi_endproc
+ 624              	.LFE1312:
+ 626              	.Letext0:
+ 627              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 628              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 629              		.file 4 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 630              		.file 5 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
+ 631              		.file 6 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ 632              		.file 7 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 633              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
+ 634              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
+ 635              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
+ 636              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+ 637              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
+ 638              		.file 13 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
+ 639              		.file 14 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
+ 640              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
+ 641              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
+ 642              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
+ 643              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
+ 644              		.file 19 "Lib/compute/ex_math.hpp"
+ 645              		.file 20 "My_Top/System/bsp.hpp"
+ 646              		.file 21 "My_Top/System/current_read.hpp"
+ 647              		.file 22 "Core/Inc/main.h"
+ 648              		.file 23 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc_ex.h"
+ARM GAS  /tmp/ccYoYeE1.s 			page 14
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 current_read.cpp
-     /tmp/cc5eum4T.s:20     .text:00000000 $t
-     /tmp/cc5eum4T.s:26     .text:00000000 _ZN12PhaseCurrent17ADC_Injected_InitEv
-     /tmp/cc5eum4T.s:106    .text:00000056 _ZN12PhaseCurrent19Current_CalibrationEv
-     /tmp/cc5eum4T.s:142    .text:00000074 $d
-     /tmp/cc5eum4T.s:209    .text:000000d8 $d
-     /tmp/cc5eum4T.s:276    .text:0000013c $d
-     /tmp/cc5eum4T.s:434    .text:0000021c $d
-     /tmp/cc5eum4T.s:438    .text:00000220 $t
-     /tmp/cc5eum4T.s:444    .text:00000220 _ZN12PhaseCurrent14Update_CurrentEv
-     /tmp/cc5eum4T.s:606    .text:00000304 $d
-     /tmp/cc5eum4T.s:159    .text:00000085 $d
-     /tmp/cc5eum4T.s:159    .text:00000086 $t
-     /tmp/cc5eum4T.s:226    .text:000000e9 $d
-     /tmp/cc5eum4T.s:226    .text:000000ea $t
-     /tmp/cc5eum4T.s:293    .text:0000014d $d
-     /tmp/cc5eum4T.s:293    .text:0000014e $t
+     /tmp/ccYoYeE1.s:20     .text:00000000 $t
+     /tmp/ccYoYeE1.s:26     .text:00000000 _ZN12PhaseCurrent17ADC_Injected_InitEv
+     /tmp/ccYoYeE1.s:106    .text:00000056 _ZN12PhaseCurrent19Current_CalibrationEv
+     /tmp/ccYoYeE1.s:142    .text:00000074 $d
+     /tmp/ccYoYeE1.s:209    .text:000000d8 $d
+     /tmp/ccYoYeE1.s:276    .text:0000013c $d
+     /tmp/ccYoYeE1.s:434    .text:0000021c $d
+     /tmp/ccYoYeE1.s:438    .text:00000220 $t
+     /tmp/ccYoYeE1.s:444    .text:00000220 _ZN12PhaseCurrent14Update_CurrentEv
+     /tmp/ccYoYeE1.s:621    .text:00000324 $d
+     /tmp/ccYoYeE1.s:159    .text:00000085 $d
+     /tmp/ccYoYeE1.s:159    .text:00000086 $t
+     /tmp/ccYoYeE1.s:226    .text:000000e9 $d
+     /tmp/ccYoYeE1.s:226    .text:000000ea $t
+     /tmp/ccYoYeE1.s:293    .text:0000014d $d
+     /tmp/ccYoYeE1.s:293    .text:0000014e $t
 
 UNDEFINED SYMBOLS
 _ZN13LowpassFilter4initEf
@@ -785,3 +800,4 @@ __aeabi_ui2d
 __aeabi_dmul
 __aeabi_d2f
 _ZN9AvgFilter6filterEf
+_ZN13LowpassFilter6filterEf

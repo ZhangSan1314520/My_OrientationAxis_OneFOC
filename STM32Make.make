@@ -151,6 +151,7 @@ My_Top/Motor_Control/FocMotor_ClosedLoop.cpp \
 My_Top/Motor_Control/my_tim.cpp \
 My_Top/System/HAL_System.cpp \
 My_Top/System/My_CLI.cpp \
+My_Top/System/SetdPid.cpp \
 My_Top/System/SinDac.cpp \
 My_Top/System/bsp.cpp \
 My_Top/System/current_read.cpp \

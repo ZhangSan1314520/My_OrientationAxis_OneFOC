@@ -55,6 +55,7 @@ build/debug/Task_SystemInit.o: My_Top/Task/Task_SystemInit.cpp \
  Lib/serial/printf.h My_Top/Modules/CLI_Module.hpp \
  Lib/embedded-cli/embedded_cli.h \
  My_Top/Motor_Control/FocMotor_ClosedLoop.hpp Lib/compute/pid/pid.hpp \
+ My_Top/System/SetdPid.hpp Lib/compute/pid/dynamic_pid.hpp \
  Lib/compute/pid/pid_Increment.hpp Lib/compute/pid/pll.hpp \
  Lib/compute/pid/foc_math.hpp Lib/compute/pid/LQR.hpp \
  My_Top/System/current_read.hpp My_Top/System/encoder.hpp \
@@ -130,6 +131,8 @@ My_Top/Modules/CLI_Module.hpp:
 Lib/embedded-cli/embedded_cli.h:
 My_Top/Motor_Control/FocMotor_ClosedLoop.hpp:
 Lib/compute/pid/pid.hpp:
+My_Top/System/SetdPid.hpp:
+Lib/compute/pid/dynamic_pid.hpp:
 Lib/compute/pid/pid_Increment.hpp:
 Lib/compute/pid/pll.hpp:
 Lib/compute/pid/foc_math.hpp:

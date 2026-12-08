@@ -1,6 +1,6 @@
 #include "wave_generator.hpp"
 
-void WaveGenerator::_update_status(uint16_t delta_tick)
+void WaveGenerator::_update_status(uint32_t delta_tick)
 {
     // 周期开始时更新最新配置，避免运行过程中参数突变
     if (_current_tick == 0)
@@ -84,7 +84,7 @@ float WaveGenerator::_generate_const_wave(void) // 恒定值计算
     return _gain;  // 恒定输出幅值
 }
 
-float WaveGenerator::next(uint16_t delta_tick)
+float WaveGenerator::next(uint32_t delta_tick)
 {
     float ret_val = 0.0f;
 

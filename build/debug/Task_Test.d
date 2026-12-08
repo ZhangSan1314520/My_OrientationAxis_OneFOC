@@ -53,7 +53,8 @@ build/debug/Task_Test.o: My_Top/Task/Task_Test.cpp \
  Core/Inc/gpio.h Core/Inc/i2c.h Core/Inc/adc.h Core/Inc/dac.h \
  Lib/compute/ex_math.hpp Lib/compute/fast_sin.h My_Top/MC/My_Vofa.hpp \
  Lib/uorb/uorb.hpp My_Top/Motor_Control/FocMotor_ClosedLoop.hpp \
- Lib/compute/pid/pid.hpp Lib/compute/pid/pid_Increment.hpp \
+ Lib/compute/pid/pid.hpp My_Top/System/SetdPid.hpp \
+ Lib/compute/pid/dynamic_pid.hpp Lib/compute/pid/pid_Increment.hpp \
  Lib/compute/pid/pll.hpp Lib/compute/pid/foc_math.hpp \
  Lib/compute/pid/LQR.hpp My_Top/System/current_read.hpp \
  My_Top/System/encoder.hpp Lib/compute/wave/wave_generator.hpp \
@@ -128,6 +129,8 @@ My_Top/MC/My_Vofa.hpp:
 Lib/uorb/uorb.hpp:
 My_Top/Motor_Control/FocMotor_ClosedLoop.hpp:
 Lib/compute/pid/pid.hpp:
+My_Top/System/SetdPid.hpp:
+Lib/compute/pid/dynamic_pid.hpp:
 Lib/compute/pid/pid_Increment.hpp:
 Lib/compute/pid/pll.hpp:
 Lib/compute/pid/foc_math.hpp:

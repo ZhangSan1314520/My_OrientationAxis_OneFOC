@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc32IpPP.s 			page 1
+ARM GAS  /tmp/cc1PSUJd.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
   28:Lib/compute/pid/pll.cpp **** Angular_velocity:输出角速度 对应数学公式中的 ωout
   29:Lib/compute/pid/pll.cpp **** conf：PI参数配置结构体
   30:Lib/compute/pid/pll.cpp **** 
-ARM GAS  /tmp/cc32IpPP.s 			page 2
+ARM GAS  /tmp/cc1PSUJd.s 			page 2
 
 
   31:Lib/compute/pid/pll.cpp **** */
@@ -92,59 +92,61 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
   37:Lib/compute/pid/pll.cpp **** volatile float debug_pll_kp = FOC_PLL_KP; 
   51              		.loc 1 37 1 is_stmt 1 view .LVU2
   52              		.loc 1 37 16 is_stmt 0 view .LVU3
-  53 0010 6F4B     		ldr	r3, .L15+8
+  53 0010 6D4B     		ldr	r3, .L15+8
   54 0012 0D93     		str	r3, [sp, #52]	@ float
   38:Lib/compute/pid/pll.cpp **** volatile float debug_pll_ki = FOC_PLL_KI; 
   55              		.loc 1 38 1 is_stmt 1 view .LVU4
   56              		.loc 1 38 16 is_stmt 0 view .LVU5
-  57 0014 6F4B     		ldr	r3, .L15+12
+  57 0014 6D4B     		ldr	r3, .L15+12
   58 0016 0C93     		str	r3, [sp, #48]	@ float
   39:Lib/compute/pid/pll.cpp **** volatile float debug_pll_wn = PLL_Wn;
   59              		.loc 1 39 1 is_stmt 1 view .LVU6
   60              		.loc 1 39 16 is_stmt 0 view .LVU7
-  61 0018 6F4B     		ldr	r3, .L15+16
+  61 0018 6D4B     		ldr	r3, .L15+16
   62 001a 0B93     		str	r3, [sp, #44]	@ float
   40:Lib/compute/pid/pll.cpp **** volatile float debug_PLL_ts = PLL_ts;
   63              		.loc 1 40 1 is_stmt 1 view .LVU8
   64              		.loc 1 40 16 is_stmt 0 view .LVU9
-  65 001c 6F4B     		ldr	r3, .L15+20
-  66 001e 0A93     		str	r3, [sp, #40]	@ float
+  65 001c 6D4A     		ldr	r2, .L15+20
+  66              	.LVL1:
+  67              		.loc 1 40 16 view .LVU10
+  68 001e 0A92     		str	r2, [sp, #40]	@ float
   41:Lib/compute/pid/pll.cpp **** volatile float debug_pll_Ts_min = Ts_min;
-  67              		.loc 1 41 1 is_stmt 1 view .LVU10
-  68              		.loc 1 41 16 is_stmt 0 view .LVU11
-  69 0020 6F4B     		ldr	r3, .L15+24
-  70 0022 0993     		str	r3, [sp, #36]	@ float
+  69              		.loc 1 41 1 is_stmt 1 view .LVU11
+  70              		.loc 1 41 16 is_stmt 0 view .LVU12
+  71 0020 6D49     		ldr	r1, .L15+24
+  72              	.LVL2:
+  73              		.loc 1 41 16 view .LVU13
+  74 0022 0991     		str	r1, [sp, #36]	@ float
+ARM GAS  /tmp/cc1PSUJd.s 			page 3
+
+
   42:Lib/compute/pid/pll.cpp **** volatile float debug_pll_Ts_max = Ts_max;
-  71              		.loc 1 42 1 is_stmt 1 view .LVU12
-  72              		.loc 1 42 16 is_stmt 0 view .LVU13
-  73 0024 6F4B     		ldr	r3, .L15+28
-ARM GAS  /tmp/cc32IpPP.s 			page 3
-
-
-  74 0026 0893     		str	r3, [sp, #32]	@ float
+  75              		.loc 1 42 1 is_stmt 1 view .LVU14
+  76              		.loc 1 42 16 is_stmt 0 view .LVU15
+  77 0024 0892     		str	r2, [sp, #32]	@ float
   43:Lib/compute/pid/pll.cpp **** volatile float debug_pll_wn_min = Wn_min;
-  75              		.loc 1 43 1 is_stmt 1 view .LVU14
-  76              		.loc 1 43 16 is_stmt 0 view .LVU15
-  77 0028 6F4B     		ldr	r3, .L15+32
-  78 002a 0793     		str	r3, [sp, #28]	@ float
+  78              		.loc 1 43 1 is_stmt 1 view .LVU16
+  79              		.loc 1 43 16 is_stmt 0 view .LVU17
+  80 0026 0793     		str	r3, [sp, #28]	@ float
   44:Lib/compute/pid/pll.cpp **** volatile float debug_pll_wn_max = Wn_max;
-  79              		.loc 1 44 1 is_stmt 1 view .LVU16
-  80              		.loc 1 44 16 is_stmt 0 view .LVU17
-  81 002c 6F4B     		ldr	r3, .L15+36
-  82 002e 0693     		str	r3, [sp, #24]	@ float
+  81              		.loc 1 44 1 is_stmt 1 view .LVU18
+  82              		.loc 1 44 16 is_stmt 0 view .LVU19
+  83 0028 6C4B     		ldr	r3, .L15+28
+  84 002a 0693     		str	r3, [sp, #24]	@ float
   45:Lib/compute/pid/pll.cpp ****                     
   46:Lib/compute/pid/pll.cpp **** 
   47:Lib/compute/pid/pll.cpp ****     UTILS_NAN_ZERO(*reg_out);//如果输出角度是非数字(NaN)或无穷大置零
-  83              		.loc 1 47 5 is_stmt 1 view .LVU18
-  84 0030 D0ED007A 		vldr.32	s15, [r0]
-  85              		.loc 1 47 5 is_stmt 0 discriminator 1 view .LVU19
-  86 0034 F4EE677A 		vcmp.f32	s15, s15
-  87 0038 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
-  88 003c 08D6     		bvs	.L2
-  89              	.LVL1:
-  90              	.LBB12:
-  91              	.LBI12:
-  92              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+  85              		.loc 1 47 5 is_stmt 1 view .LVU20
+  86 002c D0ED007A 		vldr.32	s15, [r0]
+  87              		.loc 1 47 5 is_stmt 0 discriminator 1 view .LVU21
+  88 0030 F4EE677A 		vcmp.f32	s15, s15
+  89 0034 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+  90 0038 08D6     		bvs	.L2
+  91              	.LVL3:
+  92              	.LBB12:
+  93              	.LBI12:
+  94              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
    1:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** // -*- C++ -*- C forwarding header.
    2:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
    3:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** // Copyright (C) 1997-2024 Free Software Foundation, Inc.
@@ -176,11 +178,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
   29:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****  *  This is the C++ version of the Standard C Library header @c math.h,
   30:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****  *  and its contents are (mostly) the same as that header, but are all
   31:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****  *  contained in the namespace @c std (except for names which are defined
+ARM GAS  /tmp/cc1PSUJd.s 			page 4
+
+
   32:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****  *  as macros in C).
   33:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****  */
-ARM GAS  /tmp/cc32IpPP.s 			page 4
-
-
   34:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
   35:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** //
   36:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** // ISO C++ 14882: 26.5  C library
@@ -236,11 +238,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
   86:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** {
   87:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** _GLIBCXX_BEGIN_NAMESPACE_VERSION
   88:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 5
+
+
   89:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   using ::acos;
   90:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
-ARM GAS  /tmp/cc32IpPP.s 			page 5
-
-
   91:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #ifndef __CORRECT_ISO_CPP_MATH_H_PROTO
   92:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   inline _GLIBCXX_CONSTEXPR float
   93:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   acos(float __x)
@@ -296,11 +298,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  143:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     atan(_Tp __x)
  144:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     { return __builtin_atan(__x); }
  145:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 6
+
+
  146:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   using ::atan2;
  147:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
-ARM GAS  /tmp/cc32IpPP.s 			page 6
-
-
  148:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #ifndef __CORRECT_ISO_CPP_MATH_H_PROTO
  149:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   inline _GLIBCXX_CONSTEXPR float
  150:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   atan2(float __y, float __x)
@@ -356,11 +358,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  200:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   cosh(float __x)
  201:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_coshf(__x); }
  202:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 7
+
+
  203:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   inline _GLIBCXX_CONSTEXPR long double
  204:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   cosh(long double __x)
-ARM GAS  /tmp/cc32IpPP.s 			page 7
-
-
  205:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_coshl(__x); }
  206:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #endif
  207:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
@@ -416,11 +418,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  257:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   floor(float __x)
  258:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_floorf(__x); }
  259:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 8
+
+
  260:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   inline _GLIBCXX_CONSTEXPR long double
  261:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   floor(long double __x)
-ARM GAS  /tmp/cc32IpPP.s 			page 8
-
-
  262:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_floorl(__x); }
  263:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #endif
  264:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
@@ -476,11 +478,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  314:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  315:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   template<typename _Tp>
  316:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     inline _GLIBCXX_CONSTEXPR
+ARM GAS  /tmp/cc1PSUJd.s 			page 9
+
+
  317:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     typename __gnu_cxx::__enable_if<__is_integer<_Tp>::__value, 
  318:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****                                     double>::__type
-ARM GAS  /tmp/cc32IpPP.s 			page 9
-
-
  319:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     ldexp(_Tp __x, int __exp)
  320:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     { return __builtin_ldexp(__x, __exp); }
  321:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
@@ -536,11 +538,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  371:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  372:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   using ::pow;
  373:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 10
+
+
  374:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #ifndef __CORRECT_ISO_CPP_MATH_H_PROTO
  375:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   inline _GLIBCXX_CONSTEXPR float
-ARM GAS  /tmp/cc32IpPP.s 			page 10
-
-
  376:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   pow(float __x, float __y)
  377:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_powf(__x, __y); }
  378:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
@@ -596,11 +598,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  428:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_sinhl(__x); }
  429:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #endif
  430:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 11
+
+
  431:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   template<typename _Tp>
  432:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     inline _GLIBCXX_CONSTEXPR
-ARM GAS  /tmp/cc32IpPP.s 			page 11
-
-
  433:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     typename __gnu_cxx::__enable_if<__is_integer<_Tp>::__value, 
  434:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****                                     double>::__type
  435:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     sinh(_Tp __x)
@@ -656,11 +658,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  485:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_tanhl(__x); }
  486:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #endif
  487:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 12
+
+
  488:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   template<typename _Tp>
  489:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     inline _GLIBCXX_CONSTEXPR
-ARM GAS  /tmp/cc32IpPP.s 			page 12
-
-
  490:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     typename __gnu_cxx::__enable_if<__is_integer<_Tp>::__value, 
  491:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****                                     double>::__type
  492:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     tanh(_Tp __x)
@@ -716,11 +718,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  542:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return _Float16(__builtin_frexpf(__x, __exp)); }
  543:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  544:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float16
+ARM GAS  /tmp/cc1PSUJd.s 			page 13
+
+
  545:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   ldexp(_Float16 __x, int __exp)
  546:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return _Float16(__builtin_ldexpf(__x, __exp)); }
-ARM GAS  /tmp/cc32IpPP.s 			page 13
-
-
  547:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  548:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float16
  549:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   log(_Float16 __x)
@@ -776,11 +778,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  599:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   atan(_Float32 __x)
  600:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_atanf(__x); }
  601:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 14
+
+
  602:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float32
  603:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   atan2(_Float32 __y, _Float32 __x)
-ARM GAS  /tmp/cc32IpPP.s 			page 14
-
-
  604:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_atan2f(__y, __x); }
  605:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  606:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float32
@@ -836,11 +838,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  656:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   }
  657:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  658:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float32
+ARM GAS  /tmp/cc1PSUJd.s 			page 15
+
+
  659:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   pow(_Float32 __x, _Float32 __y)
  660:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_powf(__x, __y); }
-ARM GAS  /tmp/cc32IpPP.s 			page 15
-
-
  661:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  662:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float32
  663:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   sin(_Float32 __x)
@@ -896,11 +898,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  713:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   exp(_Float64 __x)
  714:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_exp(__x); }
  715:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 16
+
+
  716:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float64
  717:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   fabs(_Float64 __x)
-ARM GAS  /tmp/cc32IpPP.s 			page 16
-
-
  718:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_fabs(__x); }
  719:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  720:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float64
@@ -956,11 +958,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  770:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_tan(__x); }
  771:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  772:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float64
+ARM GAS  /tmp/cc1PSUJd.s 			page 17
+
+
  773:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   tanh(_Float64 __x)
  774:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_tanh(__x); }
-ARM GAS  /tmp/cc32IpPP.s 			page 17
-
-
  775:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #endif
  776:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  777:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #if defined(__STDCPP_FLOAT128_T__) && defined(_GLIBCXX_LDOUBLE_IS_IEEE_BINARY128)
@@ -1016,11 +1018,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  827:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   ldexp(_Float128 __x, int __exp)
  828:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_ldexpl(__x, __exp); }
  829:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
+ARM GAS  /tmp/cc1PSUJd.s 			page 18
+
+
  830:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float128
  831:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   log(_Float128 __x)
-ARM GAS  /tmp/cc32IpPP.s 			page 18
-
-
  832:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_logl(__x); }
  833:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  834:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float128
@@ -1076,11 +1078,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  884:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_atan2f128(__y, __x); }
  885:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  886:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float128
+ARM GAS  /tmp/cc1PSUJd.s 			page 19
+
+
  887:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   ceil(_Float128 __x)
  888:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_ceilf128(__x); }
-ARM GAS  /tmp/cc32IpPP.s 			page 19
-
-
  889:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  890:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float128
  891:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   cos(_Float128 __x)
@@ -1136,11 +1138,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  941:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
  942:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float128
  943:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   sinh(_Float128 __x)
+ARM GAS  /tmp/cc1PSUJd.s 			page 20
+
+
  944:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_sinhf128(__x); }
  945:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
-ARM GAS  /tmp/cc32IpPP.s 			page 20
-
-
  946:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr _Float128
  947:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   sqrt(_Float128 __x)
  948:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_sqrtf128(__x); }
@@ -1196,11 +1198,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  998:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __gnu_cxx::__bfloat16_t(__builtin_floorf(__x)); }
  999:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
 1000:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr __gnu_cxx::__bfloat16_t
+ARM GAS  /tmp/cc1PSUJd.s 			page 21
+
+
 1001:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   fmod(__gnu_cxx::__bfloat16_t __x, __gnu_cxx::__bfloat16_t __y)
 1002:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __gnu_cxx::__bfloat16_t(__builtin_fmodf(__x, __y)); }
-ARM GAS  /tmp/cc32IpPP.s 			page 21
-
-
 1003:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
 1004:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   inline __gnu_cxx::__bfloat16_t
 1005:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   frexp(__gnu_cxx::__bfloat16_t __x, int* __exp)
@@ -1256,11 +1258,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
 1055:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     typename __gnu_cxx::__promote_2<_Tp, _Up>::__type
 1056:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     atan2(_Tp __y, _Up __x)
 1057:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     {
+ARM GAS  /tmp/cc1PSUJd.s 			page 22
+
+
 1058:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****       typedef typename __gnu_cxx::__promote_2<_Tp, _Up>::__type __type;
 1059:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****       return atan2(__type(__y), __type(__x));
-ARM GAS  /tmp/cc32IpPP.s 			page 22
-
-
 1060:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     }
 1061:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
 1062:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   template<typename _Tp, typename _Up>
@@ -1316,11 +1318,11 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
 1112:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_fpclassify(FP_NAN, FP_INFINITE, FP_NORMAL,
 1113:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 				FP_SUBNORMAL, FP_ZERO, __x); }
 1114:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #endif
+ARM GAS  /tmp/cc1PSUJd.s 			page 23
+
+
 1115:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** 
 1116:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #ifndef __CORRECT_ISO_CPP11_MATH_H_PROTO_INT
-ARM GAS  /tmp/cc32IpPP.s 			page 23
-
-
 1117:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   template<typename _Tp>
 1118:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****     constexpr typename __gnu_cxx::__enable_if<__is_integer<_Tp>::__value,
 1119:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****                                               int>::__type
@@ -1353,296 +1355,293 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
 1146:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath **** #ifndef __CORRECT_ISO_CPP11_MATH_H_PROTO_FP
 1147:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   constexpr bool
 1148:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   isinf(float __x)
-  93              		.loc 2 1148 3 is_stmt 1 view .LVU20
-  94              	.LBB13:
+  95              		.loc 2 1148 3 is_stmt 1 view .LVU22
+  96              	.LBB13:
 1149:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_isinf(__x); }
-  95              		.loc 2 1149 5 view .LVU21
-  96              		.loc 2 1149 27 is_stmt 0 view .LVU22
-  97 003e F0EEE77A 		vabs.f32	s15, s15
-  98              	.LVL2:
-  99              		.loc 2 1149 27 view .LVU23
- 100              	.LBE13:
- 101              	.LBE12:
- 102              		.loc 1 47 5 discriminator 1 view .LVU24
- 103 0042 9FED6B7A 		vldr.32	s14, .L15+40
- 104 0046 F4EE477A 		vcmp.f32	s15, s14
- 105 004a F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 106 004e 02DD     		ble	.L3
- 107              	.L2:
- 108              		.loc 1 47 5 is_stmt 1 discriminator 7 view .LVU25
- 109 0050 0023     		movs	r3, #0
- 110 0052 CAF80030 		str	r3, [r10]	@ float
- 111              	.L3:
- 112              		.loc 1 47 29 discriminator 9 view .LVU26
+  97              		.loc 2 1149 5 view .LVU23
+  98              		.loc 2 1149 27 is_stmt 0 view .LVU24
+  99 003a F0EEE77A 		vabs.f32	s15, s15
+ 100              	.LVL4:
+ 101              		.loc 2 1149 27 view .LVU25
+ 102              	.LBE13:
+ 103              	.LBE12:
+ 104              		.loc 1 47 5 discriminator 1 view .LVU26
+ 105 003e 9FED687A 		vldr.32	s14, .L15+32
+ 106 0042 F4EE477A 		vcmp.f32	s15, s14
+ 107 0046 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 108 004a 02DD     		ble	.L3
+ 109              	.L2:
+ 110              		.loc 1 47 5 is_stmt 1 discriminator 7 view .LVU27
+ 111 004c 0023     		movs	r3, #0
+ 112 004e CAF80030 		str	r3, [r10]	@ float
+ 113              	.L3:
+ 114              		.loc 1 47 29 discriminator 9 view .LVU28
   48:Lib/compute/pid/pll.cpp ****     float delta_theta = reg_in - *reg_out;//计算输入角度与输出角度的误差
- 113              		.loc 1 48 5 view .LVU27
- 114              		.loc 1 48 34 is_stmt 0 view .LVU28
- 115 0056 DAED007A 		vldr.32	s15, [r10]
-ARM GAS  /tmp/cc32IpPP.s 			page 24
+ 115              		.loc 1 48 5 view .LVU29
+ARM GAS  /tmp/cc1PSUJd.s 			page 24
 
 
- 116              	.LVL3:
+ 116              		.loc 1 48 34 is_stmt 0 view .LVU30
+ 117 0052 DAED007A 		vldr.32	s15, [r10]
+ 118              	.LVL5:
   49:Lib/compute/pid/pll.cpp ****     delta_theta = wrap_to_PI(delta_theta);//将误差限制在 -π 到 π 之间
- 117              		.loc 1 49 5 is_stmt 1 view .LVU29
- 118              	.LBB14:
- 119              		.loc 1 49 19 view .LVU30
- 120 005a 70EE677A 		vsub.f32	s15, s0, s15
- 121              	.LVL4:
- 122              		.loc 1 49 19 is_stmt 0 view .LVU31
- 123 005e 17EE900A 		vmov	r0, s15
- 124              	.LVL5:
- 125              		.loc 1 49 19 view .LVU32
- 126 0062 FFF7FEFF 		bl	__aeabi_f2d
- 127              	.LVL6:
- 128              		.loc 1 49 19 view .LVU33
- 129 0066 58A3     		adr	r3, .L15
- 130 0068 D3E90023 		ldrd	r2, [r3]
- 131 006c FFF7FEFF 		bl	__aeabi_dadd
- 132              	.LVL7:
- 133 0070 FFF7FEFF 		bl	__aeabi_d2f
- 134              	.LVL8:
- 135 0074 DFED5F0A 		vldr.32	s1, .L15+44
- 136 0078 00EE100A 		vmov	s0, r0
- 137 007c FFF7FEFF 		bl	fmodf
- 138              	.LVL9:
- 139              		.loc 1 49 19 is_stmt 1 discriminator 1 view .LVU34
- 140 0080 B5EEC00A 		vcmpe.f32	s0, #0
- 141 0084 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 142 0088 00F19180 		bmi	.L13
- 143              	.LVL10:
- 144              	.L4:
- 145              		.loc 1 49 19 discriminator 3 view .LVU35
- 146 008c 10EE100A 		vmov	r0, s0
- 147 0090 FFF7FEFF 		bl	__aeabi_f2d
- 148              	.LVL11:
- 149              		.loc 1 49 19 is_stmt 0 discriminator 3 view .LVU36
- 150 0094 4CA3     		adr	r3, .L15
- 151 0096 D3E90023 		ldrd	r2, [r3]
- 152 009a FFF7FEFF 		bl	__aeabi_dsub
- 153              	.LVL12:
- 154              	.LBE14:
- 155              		.loc 1 49 17 discriminator 3 view .LVU37
- 156 009e FFF7FEFF 		bl	__aeabi_d2f
- 157              	.LVL13:
- 158 00a2 8046     		mov	r8, r0	@ float
- 159              	.LVL14:
+ 119              		.loc 1 49 5 is_stmt 1 view .LVU31
+ 120              	.LBB14:
+ 121              		.loc 1 49 19 view .LVU32
+ 122 0056 70EE677A 		vsub.f32	s15, s0, s15
+ 123              	.LVL6:
+ 124              		.loc 1 49 19 is_stmt 0 view .LVU33
+ 125 005a 17EE900A 		vmov	r0, s15
+ 126              	.LVL7:
+ 127              		.loc 1 49 19 view .LVU34
+ 128 005e FFF7FEFF 		bl	__aeabi_f2d
+ 129              	.LVL8:
+ 130              		.loc 1 49 19 view .LVU35
+ 131 0062 57A3     		adr	r3, .L15
+ 132 0064 D3E90023 		ldrd	r2, [r3]
+ 133 0068 FFF7FEFF 		bl	__aeabi_dadd
+ 134              	.LVL9:
+ 135 006c FFF7FEFF 		bl	__aeabi_d2f
+ 136              	.LVL10:
+ 137 0070 DFED5C0A 		vldr.32	s1, .L15+36
+ 138 0074 00EE100A 		vmov	s0, r0
+ 139 0078 FFF7FEFF 		bl	fmodf
+ 140              	.LVL11:
+ 141              		.loc 1 49 19 is_stmt 1 discriminator 1 view .LVU36
+ 142 007c B5EEC00A 		vcmpe.f32	s0, #0
+ 143 0080 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 144 0084 00F19180 		bmi	.L13
+ 145              	.LVL12:
+ 146              	.L4:
+ 147              		.loc 1 49 19 discriminator 3 view .LVU37
+ 148 0088 10EE100A 		vmov	r0, s0
+ 149 008c FFF7FEFF 		bl	__aeabi_f2d
+ 150              	.LVL13:
+ 151              		.loc 1 49 19 is_stmt 0 discriminator 3 view .LVU38
+ 152 0090 4BA3     		adr	r3, .L15
+ 153 0092 D3E90023 		ldrd	r2, [r3]
+ 154 0096 FFF7FEFF 		bl	__aeabi_dsub
+ 155              	.LVL14:
+ 156              	.LBE14:
+ 157              		.loc 1 49 17 discriminator 3 view .LVU39
+ 158 009a FFF7FEFF 		bl	__aeabi_d2f
+ 159              	.LVL15:
+ 160 009e 8046     		mov	r8, r0	@ float
+ 161              	.LVL16:
   50:Lib/compute/pid/pll.cpp ****     UTILS_NAN_ZERO(*Angular_velocity);//如果输出角速度是非数字(NaN)或无穷大置零
- 160              		.loc 1 50 5 is_stmt 1 view .LVU38
- 161 00a4 D4ED007A 		vldr.32	s15, [r4]
- 162              		.loc 1 50 5 is_stmt 0 discriminator 1 view .LVU39
- 163 00a8 F4EE677A 		vcmp.f32	s15, s15
- 164 00ac F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 165 00b0 08D6     		bvs	.L6
- 166              	.LVL15:
- 167              	.LBB15:
- 168              	.LBI15:
+ 162              		.loc 1 50 5 is_stmt 1 view .LVU40
+ 163 00a0 D4ED007A 		vldr.32	s15, [r4]
+ 164              		.loc 1 50 5 is_stmt 0 discriminator 1 view .LVU41
+ 165 00a4 F4EE677A 		vcmp.f32	s15, s15
+ 166 00a8 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 167 00ac 08D6     		bvs	.L6
+ 168              	.LVL17:
+ 169              	.LBB15:
+ 170              	.LBI15:
+ARM GAS  /tmp/cc1PSUJd.s 			page 25
+
+
 1148:/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath ****   { return __builtin_isinf(__x); }
- 169              		.loc 2 1148 3 is_stmt 1 view .LVU40
-ARM GAS  /tmp/cc32IpPP.s 			page 25
-
-
- 170              	.LBB16:
- 171              		.loc 2 1149 5 view .LVU41
- 172              		.loc 2 1149 27 is_stmt 0 view .LVU42
- 173 00b2 F0EEE77A 		vabs.f32	s15, s15
- 174              	.LVL16:
- 175              		.loc 2 1149 27 view .LVU43
- 176              	.LBE16:
- 177              	.LBE15:
- 178              		.loc 1 50 5 discriminator 1 view .LVU44
- 179 00b6 9FED4E7A 		vldr.32	s14, .L15+40
- 180 00ba F4EE477A 		vcmp.f32	s15, s14
- 181 00be F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 182 00c2 01DD     		ble	.L7
- 183              	.L6:
- 184              		.loc 1 50 5 is_stmt 1 discriminator 7 view .LVU45
- 185 00c4 0023     		movs	r3, #0
- 186 00c6 2360     		str	r3, [r4]	@ float
- 187              	.L7:
- 188              		.loc 1 50 38 discriminator 9 view .LVU46
+ 171              		.loc 2 1148 3 is_stmt 1 view .LVU42
+ 172              	.LBB16:
+ 173              		.loc 2 1149 5 view .LVU43
+ 174              		.loc 2 1149 27 is_stmt 0 view .LVU44
+ 175 00ae F0EEE77A 		vabs.f32	s15, s15
+ 176              	.LVL18:
+ 177              		.loc 2 1149 27 view .LVU45
+ 178              	.LBE16:
+ 179              	.LBE15:
+ 180              		.loc 1 50 5 discriminator 1 view .LVU46
+ 181 00b2 9FED4B7A 		vldr.32	s14, .L15+32
+ 182 00b6 F4EE477A 		vcmp.f32	s15, s14
+ 183 00ba F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 184 00be 01DD     		ble	.L7
+ 185              	.L6:
+ 186              		.loc 1 50 5 is_stmt 1 discriminator 7 view .LVU47
+ 187 00c0 0023     		movs	r3, #0
+ 188 00c2 2360     		str	r3, [r4]	@ float
+ 189              	.L7:
+ 190              		.loc 1 50 38 discriminator 9 view .LVU48
   51:Lib/compute/pid/pll.cpp ****     // 对应：θ_out[k+1] = θ_out[k] + (ω_out[k] + Kp·Δθ[k]) × Ts
   52:Lib/compute/pid/pll.cpp ****     *reg_out += (*Angular_velocity + conf->foc_pll_kp * delta_theta) * dt; //更新输出角度 310
- 189              		.loc 1 52 5 view .LVU47
- 190 00c8 DAF80000 		ldr	r0, [r10]	@ float
- 191              	.LVL17:
- 192              		.loc 1 52 5 is_stmt 0 view .LVU48
- 193 00cc FFF7FEFF 		bl	__aeabi_f2d
- 194              	.LVL18:
- 195 00d0 CDE90001 		strd	r0, [sp]
- 196              		.loc 1 52 18 view .LVU49
- 197 00d4 2068     		ldr	r0, [r4]	@ float
- 198 00d6 FFF7FEFF 		bl	__aeabi_f2d
- 199              	.LVL19:
- 200 00da CDE90201 		strd	r0, [sp, #8]
- 201              		.loc 1 52 44 view .LVU50
- 202 00de D5E90067 		ldrd	r6, [r5]
- 203              		.loc 1 52 57 view .LVU51
- 204 00e2 4046     		mov	r0, r8	@ float
- 205 00e4 FFF7FEFF 		bl	__aeabi_f2d
- 206              	.LVL20:
- 207 00e8 0246     		mov	r2, r0
- 208 00ea 0B46     		mov	r3, r1
- 209 00ec CDE90423 		strd	r2, [sp, #16]
- 210              		.loc 1 52 55 view .LVU52
- 211 00f0 3046     		mov	r0, r6
- 212 00f2 3946     		mov	r1, r7
- 213 00f4 FFF7FEFF 		bl	__aeabi_dmul
- 214              	.LVL21:
- 215 00f8 0246     		mov	r2, r0
- 216 00fa 0B46     		mov	r3, r1
- 217              		.loc 1 52 36 view .LVU53
- 218 00fc DDE90201 		ldrd	r0, [sp, #8]
- 219 0100 FFF7FEFF 		bl	__aeabi_dadd
- 220              	.LVL22:
- 221 0104 8046     		mov	r8, r0
- 222              	.LVL23:
- 223              		.loc 1 52 36 view .LVU54
- 224 0106 8946     		mov	r9, r1
-ARM GAS  /tmp/cc32IpPP.s 			page 26
+ 191              		.loc 1 52 5 view .LVU49
+ 192 00c4 DAF80000 		ldr	r0, [r10]	@ float
+ 193              	.LVL19:
+ 194              		.loc 1 52 5 is_stmt 0 view .LVU50
+ 195 00c8 FFF7FEFF 		bl	__aeabi_f2d
+ 196              	.LVL20:
+ 197 00cc CDE90001 		strd	r0, [sp]
+ 198              		.loc 1 52 18 view .LVU51
+ 199 00d0 2068     		ldr	r0, [r4]	@ float
+ 200 00d2 FFF7FEFF 		bl	__aeabi_f2d
+ 201              	.LVL21:
+ 202 00d6 CDE90201 		strd	r0, [sp, #8]
+ 203              		.loc 1 52 44 view .LVU52
+ 204 00da D5E90067 		ldrd	r6, [r5]
+ 205              		.loc 1 52 57 view .LVU53
+ 206 00de 4046     		mov	r0, r8	@ float
+ 207 00e0 FFF7FEFF 		bl	__aeabi_f2d
+ 208              	.LVL22:
+ 209 00e4 0246     		mov	r2, r0
+ 210 00e6 0B46     		mov	r3, r1
+ 211 00e8 CDE90423 		strd	r2, [sp, #16]
+ 212              		.loc 1 52 55 view .LVU54
+ 213 00ec 3046     		mov	r0, r6
+ 214 00ee 3946     		mov	r1, r7
+ 215 00f0 FFF7FEFF 		bl	__aeabi_dmul
+ 216              	.LVL23:
+ 217 00f4 0246     		mov	r2, r0
+ 218 00f6 0B46     		mov	r3, r1
+ 219              		.loc 1 52 36 view .LVU55
+ 220 00f8 DDE90201 		ldrd	r0, [sp, #8]
+ 221 00fc FFF7FEFF 		bl	__aeabi_dadd
+ 222              	.LVL24:
+ 223 0100 8046     		mov	r8, r0
+ 224              	.LVL25:
+ARM GAS  /tmp/cc1PSUJd.s 			page 26
 
 
- 225              		.loc 1 52 72 view .LVU55
- 226 0108 5846     		mov	r0, fp	@ float
- 227 010a FFF7FEFF 		bl	__aeabi_f2d
- 228              	.LVL24:
- 229 010e 0646     		mov	r6, r0
- 230 0110 0F46     		mov	r7, r1
- 231              		.loc 1 52 70 view .LVU56
- 232 0112 0246     		mov	r2, r0
- 233 0114 0B46     		mov	r3, r1
- 234 0116 4046     		mov	r0, r8
- 235 0118 4946     		mov	r1, r9
- 236 011a FFF7FEFF 		bl	__aeabi_dmul
- 237              	.LVL25:
- 238 011e 0246     		mov	r2, r0
- 239 0120 0B46     		mov	r3, r1
- 240              		.loc 1 52 14 view .LVU57
- 241 0122 DDE90001 		ldrd	r0, [sp]
- 242 0126 FFF7FEFF 		bl	__aeabi_dadd
- 243              	.LVL26:
- 244 012a FFF7FEFF 		bl	__aeabi_d2f
- 245              	.LVL27:
- 246 012e CAF80000 		str	r0, [r10]	@ float
+ 225              		.loc 1 52 36 view .LVU56
+ 226 0102 8946     		mov	r9, r1
+ 227              		.loc 1 52 72 view .LVU57
+ 228 0104 5846     		mov	r0, fp	@ float
+ 229 0106 FFF7FEFF 		bl	__aeabi_f2d
+ 230              	.LVL26:
+ 231 010a 0646     		mov	r6, r0
+ 232 010c 0F46     		mov	r7, r1
+ 233              		.loc 1 52 70 view .LVU58
+ 234 010e 0246     		mov	r2, r0
+ 235 0110 0B46     		mov	r3, r1
+ 236 0112 4046     		mov	r0, r8
+ 237 0114 4946     		mov	r1, r9
+ 238 0116 FFF7FEFF 		bl	__aeabi_dmul
+ 239              	.LVL27:
+ 240 011a 0246     		mov	r2, r0
+ 241 011c 0B46     		mov	r3, r1
+ 242              		.loc 1 52 14 view .LVU59
+ 243 011e DDE90001 		ldrd	r0, [sp]
+ 244 0122 FFF7FEFF 		bl	__aeabi_dadd
+ 245              	.LVL28:
+ 246 0126 FFF7FEFF 		bl	__aeabi_d2f
+ 247              	.LVL29:
+ 248 012a CAF80000 		str	r0, [r10]	@ float
   53:Lib/compute/pid/pll.cpp ****     *reg_out = wrap_to_PI(*reg_out);//将输出角度限制在 -π 到 π 之间
- 247              		.loc 1 53 5 is_stmt 1 view .LVU58
- 248              	.LBB17:
- 249              		.loc 1 53 16 view .LVU59
- 250 0132 FFF7FEFF 		bl	__aeabi_f2d
- 251              	.LVL28:
- 252 0136 24A3     		adr	r3, .L15
- 253 0138 D3E90023 		ldrd	r2, [r3]
- 254 013c FFF7FEFF 		bl	__aeabi_dadd
- 255              	.LVL29:
- 256 0140 FFF7FEFF 		bl	__aeabi_d2f
- 257              	.LVL30:
- 258 0144 DFED2B0A 		vldr.32	s1, .L15+44
- 259 0148 00EE100A 		vmov	s0, r0
- 260 014c FFF7FEFF 		bl	fmodf
- 261              	.LVL31:
- 262              		.loc 1 53 16 discriminator 1 view .LVU60
- 263 0150 B5EEC00A 		vcmpe.f32	s0, #0
- 264 0154 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 265 0158 2ED4     		bmi	.L14
- 266              	.LVL32:
- 267              	.L8:
- 268              		.loc 1 53 16 discriminator 3 view .LVU61
- 269 015a 10EE100A 		vmov	r0, s0
- 270 015e FFF7FEFF 		bl	__aeabi_f2d
- 271              	.LVL33:
- 272              		.loc 1 53 16 is_stmt 0 discriminator 3 view .LVU62
- 273 0162 19A3     		adr	r3, .L15
- 274 0164 D3E90023 		ldrd	r2, [r3]
- 275 0168 FFF7FEFF 		bl	__aeabi_dsub
- 276              	.LVL34:
- 277              	.LBE17:
- 278 016c FFF7FEFF 		bl	__aeabi_d2f
- 279              	.LVL35:
- 280              		.loc 1 53 14 discriminator 3 view .LVU63
-ARM GAS  /tmp/cc32IpPP.s 			page 27
+ 249              		.loc 1 53 5 is_stmt 1 view .LVU60
+ 250              	.LBB17:
+ 251              		.loc 1 53 16 view .LVU61
+ 252 012e FFF7FEFF 		bl	__aeabi_f2d
+ 253              	.LVL30:
+ 254 0132 23A3     		adr	r3, .L15
+ 255 0134 D3E90023 		ldrd	r2, [r3]
+ 256 0138 FFF7FEFF 		bl	__aeabi_dadd
+ 257              	.LVL31:
+ 258 013c FFF7FEFF 		bl	__aeabi_d2f
+ 259              	.LVL32:
+ 260 0140 DFED280A 		vldr.32	s1, .L15+36
+ 261 0144 00EE100A 		vmov	s0, r0
+ 262 0148 FFF7FEFF 		bl	fmodf
+ 263              	.LVL33:
+ 264              		.loc 1 53 16 discriminator 1 view .LVU62
+ 265 014c B5EEC00A 		vcmpe.f32	s0, #0
+ 266 0150 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 267 0154 2ED4     		bmi	.L14
+ 268              	.LVL34:
+ 269              	.L8:
+ 270              		.loc 1 53 16 discriminator 3 view .LVU63
+ 271 0156 10EE100A 		vmov	r0, s0
+ 272 015a FFF7FEFF 		bl	__aeabi_f2d
+ 273              	.LVL35:
+ 274              		.loc 1 53 16 is_stmt 0 discriminator 3 view .LVU64
+ 275 015e 18A3     		adr	r3, .L15
+ 276 0160 D3E90023 		ldrd	r2, [r3]
+ 277 0164 FFF7FEFF 		bl	__aeabi_dsub
+ 278              	.LVL36:
+ 279              	.LBE17:
+ 280 0168 FFF7FEFF 		bl	__aeabi_d2f
+ARM GAS  /tmp/cc1PSUJd.s 			page 27
 
 
- 281 0170 CAF80000 		str	r0, [r10]	@ float
+ 281              	.LVL37:
+ 282              		.loc 1 53 14 discriminator 3 view .LVU65
+ 283 016c CAF80000 		str	r0, [r10]	@ float
   54:Lib/compute/pid/pll.cpp ****     *Angular_velocity += conf->foc_pll_ki * delta_theta * dt; //更新输出角速度
- 282              		.loc 1 54 5 is_stmt 1 view .LVU64
- 283 0174 2068     		ldr	r0, [r4]	@ float
- 284 0176 FFF7FEFF 		bl	__aeabi_f2d
- 285              	.LVL36:
- 286 017a 8046     		mov	r8, r0
- 287 017c 8946     		mov	r9, r1
- 288              		.loc 1 54 43 is_stmt 0 view .LVU65
- 289 017e D5E90223 		ldrd	r2, [r5, #8]
- 290 0182 DDE90401 		ldrd	r0, [sp, #16]
- 291 0186 FFF7FEFF 		bl	__aeabi_dmul
- 292              	.LVL37:
- 293 018a 0246     		mov	r2, r0
- 294 018c 0B46     		mov	r3, r1
- 295              		.loc 1 54 57 view .LVU66
- 296 018e 3046     		mov	r0, r6
- 297 0190 3946     		mov	r1, r7
- 298 0192 FFF7FEFF 		bl	__aeabi_dmul
- 299              	.LVL38:
- 300 0196 0246     		mov	r2, r0
- 301 0198 0B46     		mov	r3, r1
- 302              		.loc 1 54 23 view .LVU67
- 303 019a 4046     		mov	r0, r8
- 304 019c 4946     		mov	r1, r9
- 305 019e FFF7FEFF 		bl	__aeabi_dadd
- 306              	.LVL39:
- 307 01a2 FFF7FEFF 		bl	__aeabi_d2f
- 308              	.LVL40:
- 309 01a6 2060     		str	r0, [r4]	@ float
+ 284              		.loc 1 54 5 is_stmt 1 view .LVU66
+ 285 0170 2068     		ldr	r0, [r4]	@ float
+ 286 0172 FFF7FEFF 		bl	__aeabi_f2d
+ 287              	.LVL38:
+ 288 0176 8046     		mov	r8, r0
+ 289 0178 8946     		mov	r9, r1
+ 290              		.loc 1 54 43 is_stmt 0 view .LVU67
+ 291 017a D5E90223 		ldrd	r2, [r5, #8]
+ 292 017e DDE90401 		ldrd	r0, [sp, #16]
+ 293 0182 FFF7FEFF 		bl	__aeabi_dmul
+ 294              	.LVL39:
+ 295 0186 0246     		mov	r2, r0
+ 296 0188 0B46     		mov	r3, r1
+ 297              		.loc 1 54 57 view .LVU68
+ 298 018a 3046     		mov	r0, r6
+ 299 018c 3946     		mov	r1, r7
+ 300 018e FFF7FEFF 		bl	__aeabi_dmul
+ 301              	.LVL40:
+ 302 0192 0246     		mov	r2, r0
+ 303 0194 0B46     		mov	r3, r1
+ 304              		.loc 1 54 23 view .LVU69
+ 305 0196 4046     		mov	r0, r8
+ 306 0198 4946     		mov	r1, r9
+ 307 019a FFF7FEFF 		bl	__aeabi_dadd
+ 308              	.LVL41:
+ 309 019e FFF7FEFF 		bl	__aeabi_d2f
+ 310              	.LVL42:
+ 311 01a2 2060     		str	r0, [r4]	@ float
   55:Lib/compute/pid/pll.cpp **** }
- 310              		.loc 1 55 1 view .LVU68
- 311 01a8 0FB0     		add	sp, sp, #60
- 312              		.cfi_remember_state
- 313              		.cfi_def_cfa_offset 36
- 314              		@ sp needed
- 315 01aa BDE8F08F 		pop	{r4, r5, r6, r7, r8, r9, r10, fp, pc}
- 316              	.LVL41:
- 317              	.L13:
- 318              		.cfi_restore_state
- 319              	.LBB18:
+ 312              		.loc 1 55 1 view .LVU70
+ 313 01a4 0FB0     		add	sp, sp, #60
+ 314              		.cfi_remember_state
+ 315              		.cfi_def_cfa_offset 36
+ 316              		@ sp needed
+ 317 01a6 BDE8F08F 		pop	{r4, r5, r6, r7, r8, r9, r10, fp, pc}
+ 318              	.LVL43:
+ 319              	.L13:
+ 320              		.cfi_restore_state
+ 321              	.LBB18:
   49:Lib/compute/pid/pll.cpp ****     UTILS_NAN_ZERO(*Angular_velocity);//如果输出角速度是非数字(NaN)或无穷大置零
- 320              		.loc 1 49 19 is_stmt 1 discriminator 1 view .LVU69
- 321 01ae DFED117A 		vldr.32	s15, .L15+44
- 322 01b2 30EE270A 		vadd.f32	s0, s0, s15
- 323              	.LVL42:
+ 322              		.loc 1 49 19 is_stmt 1 discriminator 1 view .LVU71
+ 323 01aa DFED0E7A 		vldr.32	s15, .L15+36
+ 324 01ae 30EE270A 		vadd.f32	s0, s0, s15
+ 325              	.LVL44:
   49:Lib/compute/pid/pll.cpp ****     UTILS_NAN_ZERO(*Angular_velocity);//如果输出角速度是非数字(NaN)或无穷大置零
- 324              		.loc 1 49 19 is_stmt 0 discriminator 1 view .LVU70
- 325 01b6 69E7     		b	.L4
- 326              	.LVL43:
- 327              	.L14:
+ 326              		.loc 1 49 19 is_stmt 0 discriminator 1 view .LVU72
+ 327 01b2 69E7     		b	.L4
+ 328              	.LVL45:
+ 329              	.L14:
   49:Lib/compute/pid/pll.cpp ****     UTILS_NAN_ZERO(*Angular_velocity);//如果输出角速度是非数字(NaN)或无穷大置零
- 328              		.loc 1 49 19 discriminator 1 view .LVU71
- 329              	.LBE18:
- 330              	.LBB19:
-  53:Lib/compute/pid/pll.cpp ****     *Angular_velocity += conf->foc_pll_ki * delta_theta * dt; //更新输出角速度
- 331              		.loc 1 53 16 is_stmt 1 discriminator 1 view .LVU72
-ARM GAS  /tmp/cc32IpPP.s 			page 28
+ 330              		.loc 1 49 19 discriminator 1 view .LVU73
+ 331              	.LBE18:
+ 332              	.LBB19:
+ARM GAS  /tmp/cc1PSUJd.s 			page 28
 
 
- 332 01b8 DFED0E7A 		vldr.32	s15, .L15+44
- 333 01bc 30EE270A 		vadd.f32	s0, s0, s15
- 334              	.LVL44:
   53:Lib/compute/pid/pll.cpp ****     *Angular_velocity += conf->foc_pll_ki * delta_theta * dt; //更新输出角速度
- 335              		.loc 1 53 16 is_stmt 0 discriminator 1 view .LVU73
- 336 01c0 CBE7     		b	.L8
- 337              	.L16:
- 338 01c2 00BFAFF3 		.align	3
- 338      0080
- 339              	.L15:
- 340 01c8 182D4454 		.word	1413754136
- 341 01cc FB210940 		.word	1074340347
- 342 01d0 00001643 		.word	1125515264
- 343 01d4 98D52F46 		.word	1177539992
- 344 01d8 012AD442 		.word	1121200641
- 345 01dc 00002042 		.word	1109393408
- 346 01e0 CA1BD83F 		.word	1071127498
- 347 01e4 5E118743 		.word	1132925278
- 348 01e8 D2537B41 		.word	1098601426
- 349 01ec 63141D45 		.word	1159533667
- 350 01f0 FFFF7F7F 		.word	2139095039
- 351 01f4 DB0FC940 		.word	1086918619
+ 333              		.loc 1 53 16 is_stmt 1 discriminator 1 view .LVU74
+ 334 01b4 DFED0B7A 		vldr.32	s15, .L15+36
+ 335 01b8 30EE270A 		vadd.f32	s0, s0, s15
+ 336              	.LVL46:
+  53:Lib/compute/pid/pll.cpp ****     *Angular_velocity += conf->foc_pll_ki * delta_theta * dt; //更新输出角速度
+ 337              		.loc 1 53 16 is_stmt 0 discriminator 1 view .LVU75
+ 338 01bc CBE7     		b	.L8
+ 339              	.L16:
+ 340 01be 00BF     		.align	3
+ 341              	.L15:
+ 342 01c0 182D4454 		.word	1413754136
+ 343 01c4 FB210940 		.word	1074340347
+ 344 01c8 33E35F44 		.word	1147134771
+ 345 01cc C0DCC348 		.word	1220795584
+ 346 01d0 16561E44 		.word	1142838806
+ 347 01d4 B664D640 		.word	1087792310
+ 348 01d8 CA1BD83F 		.word	1071127498
+ 349 01dc 63141D45 		.word	1159533667
+ 350 01e0 FFFF7F7F 		.word	2139095039
+ 351 01e4 DB0FC940 		.word	1086918619
  352              	.LBE19:
  353              		.cfi_endproc
  354              	.LFE1310:
@@ -1655,14 +1654,14 @@ ARM GAS  /tmp/cc32IpPP.s 			page 1
  362              		.file 8 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+fp
  363              		.file 9 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
  364              		.file 10 "Lib/compute/pid/pll.hpp"
-ARM GAS  /tmp/cc32IpPP.s 			page 29
+ARM GAS  /tmp/cc1PSUJd.s 			page 29
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 pll.cpp
-     /tmp/cc32IpPP.s:20     .text:00000000 $t
-     /tmp/cc32IpPP.s:26     .text:00000000 _Z11foc_pll_runffPfS_P13PLL_Parameter
-     /tmp/cc32IpPP.s:340    .text:000001c8 $d
+     /tmp/cc1PSUJd.s:20     .text:00000000 $t
+     /tmp/cc1PSUJd.s:26     .text:00000000 _Z11foc_pll_runffPfS_P13PLL_Parameter
+     /tmp/cc1PSUJd.s:342    .text:000001c0 $d
 
 UNDEFINED SYMBOLS
 __aeabi_f2d

@@ -32,7 +32,7 @@ public:
         _current_tick = 0;                // 当前周期位置清零
     }
 
-    WaveGenerator(WaveType type, uint16_t period_tick = 1000, float gain = 1.0f, float offset = 0.0f)
+    WaveGenerator(WaveType type, uint32_t period_tick = 1000, float gain = 1.0f, float offset = 0.0f)
     {
         _wave_type = type;                // 设置当前波形类型
         _period_tick = period_tick;       // 设置周期
@@ -51,17 +51,17 @@ public:
 
     void reset_tick(void) { _current_tick = 0; }  // 重置当前周期位置
 
-    void set_period_tick(uint16_t period_tick) { _new_period_tick = period_tick; }  // 设置周期
+    void set_period_tick(uint32_t period_tick) { _new_period_tick = period_tick; }  // 设置周期
     void set_gain(float gain) { _new_gain = gain; }                                  // 设置幅值
     void set_offset(float offset) { _new_offset = offset; }                          // 设置偏置
 
-    uint16_t get_current_tick(void) { return _current_tick; }  // 获取当前tick
-    uint16_t get_period_tick(void) { return _new_period_tick; } // 获取周期
+    uint32_t get_current_tick(void) { return _current_tick; }
+    uint32_t get_period_tick(void) { return _new_period_tick; }
     float get_gain(void) { return _new_gain; }                  // 获取幅值
     float get_offset(void) { return _new_offset; }              // 获取偏置
 
-    void add(uint16_t delta_tick = 5) { _update_status(delta_tick); }  // 仅更新波形状态
-    float next(uint16_t delta_tick = 5);                              // 更新并输出波形值
+    void add(uint32_t delta_tick = 5) { _update_status(delta_tick); }
+    float next(uint32_t delta_tick = 5);
 
     void config_step(const float *step_table, uint16_t step_table_size)
     {
@@ -70,12 +70,12 @@ public:
     }
 
 protected:
-    uint16_t _current_tick;       // 当前周期计数
-    uint16_t _period_tick;        // 当前周期长度
+    uint32_t _current_tick;
+    uint32_t _period_tick;
     float _gain;                  // 当前幅值
     float _offset;                // 当前偏置
 
-    uint16_t _new_period_tick;    // 待更新周期
+    uint32_t _new_period_tick;
     float _new_gain;              // 待更新幅值
     float _new_offset;            // 待更新偏置
 
@@ -86,7 +86,7 @@ private:
     const float *_step_table = NULL;  // 阶梯波数据表
     uint16_t _step_table_size = 0;    // 阶梯波数量
 
-    void _update_status(uint16_t delta_tick);  // 更新波形状态
+    void _update_status(uint32_t delta_tick);
 
     float _generate_sine_wave(void);      // 生成正弦波
     float _generate_square_wave(void);     // 生成方波

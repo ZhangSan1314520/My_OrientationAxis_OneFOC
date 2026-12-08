@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccAi9i2T.s 			page 1
+ARM GAS  /tmp/ccVioKW0.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -50,7 +50,7 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
   32              		.thumb
   33              		.thumb_func
   35              	_Z8look_memv:
-  36              	.LFB1378:
+  36              	.LFB1397:
    1:My_Top/Task/Task_Test.cpp **** 
    2:My_Top/Task/Task_Test.cpp **** #include "FreeRTOS.h"
    3:My_Top/Task/Task_Test.cpp **** #include "task.h"
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
    5:My_Top/Task/Task_Test.cpp **** #include "My_Vofa.hpp"
    6:My_Top/Task/Task_Test.cpp **** #include "uorb.hpp"
    7:My_Top/Task/Task_Test.cpp **** #include "bsp.hpp"
-ARM GAS  /tmp/ccAi9i2T.s 			page 2
+ARM GAS  /tmp/ccVioKW0.s 			page 2
 
 
    8:My_Top/Task/Task_Test.cpp **** #include "FocMotor_ClosedLoop.hpp"
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
   75 0028 FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
   76              	.LVL3:
   77 002c 0746     		mov	r7, r0
-ARM GAS  /tmp/ccAi9i2T.s 			page 3
+ARM GAS  /tmp/ccVioKW0.s 			page 3
 
 
   78              		.loc 1 23 11 discriminator 4 view .LVU6
@@ -178,20 +178,20 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
  123 0080 00000000 		.word	DroneCANHandle
  124 0084 00000000 		.word	MotorPubHandle
  125 0088 00000000 		.word	VofaTxHandle
-ARM GAS  /tmp/ccAi9i2T.s 			page 4
+ARM GAS  /tmp/ccVioKW0.s 			page 4
 
 
  126 008c 80380100 		.word	80000
  127 0090 00000000 		.word	.LC0
  128              		.cfi_endproc
- 129              	.LFE1378:
+ 129              	.LFE1397:
  131              		.align	1
  132              		.global	_Z10test_laji1v
  133              		.syntax unified
  134              		.thumb
  135              		.thumb_func
  137              	_Z10test_laji1v:
- 138              	.LFB1379:
+ 138              	.LFB1398:
   33:My_Top/Task/Task_Test.cpp **** 
   34:My_Top/Task/Task_Test.cpp **** uint8_t add[]= {0x35,0x01,0x02,0x03,0x04,0x05,0x06,0x07,0x08,0x09,0x0a,0x0d,0x10,0x11,0x12,0x16,0x7
   35:My_Top/Task/Task_Test.cpp **** uint8_t data_tx[]= {0x00,0x00,0x80,0xff,0x03,0x00,0x07,0x00,0x00,0xa5,0xa5,0x88,0x00,0xaC,0x02,0x08
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
  165 00be 27EE877A 		vmul.f32	s14, s15, s14
  166 00c2 BCEEC77A 		vcvt.u32.f32	s14, s14
  167 00c6 17EE103A 		vmov	r3, s14	@ int
-ARM GAS  /tmp/ccAi9i2T.s 			page 5
+ARM GAS  /tmp/ccVioKW0.s 			page 5
 
 
  168 00ca 9BB2     		uxth	r3, r3
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
  213              		.loc 1 58 5 is_stmt 1 view .LVU30
  214 0112 2268     		ldr	r2, [r4]
  215 0114 1368     		ldr	r3, [r2]
-ARM GAS  /tmp/ccAi9i2T.s 			page 6
+ARM GAS  /tmp/ccVioKW0.s 			page 6
 
 
  216 0116 43F00103 		orr	r3, r3, #1
@@ -358,18 +358,18 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
  259 0154 00000000 		.word	htim1
  260 0158 00080048 		.word	1207961600
  261 015c 00000000 		.word	M1
-ARM GAS  /tmp/ccAi9i2T.s 			page 7
+ARM GAS  /tmp/ccVioKW0.s 			page 7
 
 
  262              		.cfi_endproc
- 263              	.LFE1379:
+ 263              	.LFE1398:
  265              		.align	1
  266              		.global	_Z10test_laji2v
  267              		.syntax unified
  268              		.thumb
  269              		.thumb_func
  271              	_Z10test_laji2v:
- 272              	.LFB1383:
+ 272              	.LFB1402:
   70:My_Top/Task/Task_Test.cpp **** 
   71:My_Top/Task/Task_Test.cpp **** #include "rs422.hpp"
   72:My_Top/Task/Task_Test.cpp **** 
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
  308              		.loc 1 79 28 is_stmt 0 view .LVU52
  309 0186 0B4E     		ldr	r6, .L11+12
  310 0188 227C     		ldrb	r2, [r4, #16]	@ zero_extendqisi2
-ARM GAS  /tmp/ccAi9i2T.s 			page 8
+ARM GAS  /tmp/ccVioKW0.s 			page 8
 
 
  311 018a 3146     		mov	r1, r6
@@ -450,7 +450,7 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
  334 01b0 00000000 		.word	rs422_2
  335 01b4 00000000 		.word	.LANCHOR1
  336              		.cfi_endproc
- 337              	.LFE1383:
+ 337              	.LFE1402:
  339              		.section	.rodata.str1.4
  340              		.align	2
  341              	.LC1:
@@ -460,392 +460,287 @@ ARM GAS  /tmp/ccAi9i2T.s 			page 1
  342      8AA8E4
  343 0073 B8AD0D0A 		.ascii	"\270\255\015\012\000"
  343      00
- 344              		.align	2
- 345              	.LC2:
- 346 0078 323A6C61 		.ascii	"2:laji:%d %d\015\012\000"
- 346      6A693A25 
- 346      64202564 
- 346      0D0A00
- 347              		.text
- 348              		.align	1
- 349              		.global	_Z9Task_TestPv
- 350              		.syntax unified
- 351              		.thumb
- 352              		.thumb_func
- 354              	_Z9Task_TestPv:
- 355              	.LVL28:
- 356              	.LFB1384:
+ 344              		.text
+ 345              		.align	1
+ 346              		.global	_Z9Task_TestPv
+ 347              		.syntax unified
+ 348              		.thumb
+ 349              		.thumb_func
+ 351              	_Z9Task_TestPv:
+ 352              	.LVL28:
+ 353              	.LFB1403:
   83:My_Top/Task/Task_Test.cpp **** 
   84:My_Top/Task/Task_Test.cpp **** 
   85:My_Top/Task/Task_Test.cpp **** 
-ARM GAS  /tmp/ccAi9i2T.s 			page 9
-
-
   86:My_Top/Task/Task_Test.cpp **** 
   87:My_Top/Task/Task_Test.cpp **** HAL_StatusTypeDef ret1, ret2;
   88:My_Top/Task/Task_Test.cpp **** 
   89:My_Top/Task/Task_Test.cpp **** void Task_Test(void *argument)
   90:My_Top/Task/Task_Test.cpp **** {
- 357              		.loc 1 90 1 is_stmt 1 view -0
- 358              		.cfi_startproc
- 359              		@ args = 0, pretend = 0, frame = 0
- 360              		@ frame_needed = 0, uses_anonymous_args = 0
- 361              		.loc 1 90 1 is_stmt 0 view .LVU59
- 362 01b8 F8B5     		push	{r3, r4, r5, r6, r7, lr}
- 363              		.cfi_def_cfa_offset 24
- 364              		.cfi_offset 3, -24
- 365              		.cfi_offset 4, -20
- 366              		.cfi_offset 5, -16
- 367              		.cfi_offset 6, -12
- 368              		.cfi_offset 7, -8
- 369              		.cfi_offset 14, -4
-  91:My_Top/Task/Task_Test.cpp ****     uint8_t fr_hz1 = 1;
- 370              		.loc 1 91 5 is_stmt 1 view .LVU60
- 371              	.LVL29:
-  92:My_Top/Task/Task_Test.cpp ****     uint8_t fr_hz2 = 100;
- 372              		.loc 1 92 5 view .LVU61
-  93:My_Top/Task/Task_Test.cpp ****     uint32_t fr_hz1_cnt = 0;
- 373              		.loc 1 93 5 view .LVU62
-  94:My_Top/Task/Task_Test.cpp ****     uint32_t fr_hz2_cnt = 0;
- 374              		.loc 1 94 5 view .LVU63
-  95:My_Top/Task/Task_Test.cpp ****     printf("1-任务启动中\r\n");
- 375              		.loc 1 95 5 view .LVU64
- 376              		.loc 1 95 11 is_stmt 0 view .LVU65
- 377 01ba 2348     		ldr	r0, .L20
- 378              	.LVL30:
- 379              		.loc 1 95 11 view .LVU66
- 380 01bc FFF7FEFF 		bl	printf_
- 381              	.LVL31:
-  96:My_Top/Task/Task_Test.cpp ****     ret1 = FM24V02A0.write(0x00, add, len); //写入多个寄存器
- 382              		.loc 1 96 5 is_stmt 1 view .LVU67
- 383              		.loc 1 96 27 is_stmt 0 view .LVU68
- 384 01c0 224D     		ldr	r5, .L20+4
- 385 01c2 234E     		ldr	r6, .L20+8
- 386 01c4 2B7C     		ldrb	r3, [r5, #16]	@ zero_extendqisi2
- 387 01c6 05F12802 		add	r2, r5, #40
- 388 01ca 0021     		movs	r1, #0
- 389 01cc 3046     		mov	r0, r6
- 390 01ce FFF7FEFF 		bl	_ZN11My_FM24V02A5writeEtPht
- 391              	.LVL32:
- 392              		.loc 1 96 10 discriminator 1 view .LVU69
- 393 01d2 204C     		ldr	r4, .L20+12
- 394 01d4 84F82800 		strb	r0, [r4, #40]
-  97:My_Top/Task/Task_Test.cpp ****     vTaskDelay(pdMS_TO_TICKS(100));
- 395              		.loc 1 97 5 is_stmt 1 view .LVU70
- 396              		.loc 1 97 15 is_stmt 0 view .LVU71
- 397 01d8 6420     		movs	r0, #100
- 398 01da FFF7FEFF 		bl	vTaskDelay
- 399              	.LVL33:
-  98:My_Top/Task/Task_Test.cpp ****     ret2 = FM24V02A0.read(0x00, data_rx1, len); //读取多个寄存器
- 400              		.loc 1 98 5 is_stmt 1 view .LVU72
-ARM GAS  /tmp/ccAi9i2T.s 			page 10
+ 354              		.loc 1 90 1 is_stmt 1 view -0
+ARM GAS  /tmp/ccVioKW0.s 			page 9
 
 
- 401              		.loc 1 98 26 is_stmt 0 view .LVU73
- 402 01de 2B7C     		ldrb	r3, [r5, #16]	@ zero_extendqisi2
- 403 01e0 04F12C02 		add	r2, r4, #44
- 404 01e4 0021     		movs	r1, #0
- 405 01e6 3046     		mov	r0, r6
- 406 01e8 FFF7FEFF 		bl	_ZN11My_FM24V02A4readEtPht
- 407              	.LVL34:
- 408              		.loc 1 98 10 discriminator 1 view .LVU74
- 409 01ec 84F84000 		strb	r0, [r4, #64]
-  92:My_Top/Task/Task_Test.cpp ****     uint32_t fr_hz1_cnt = 0;
- 410              		.loc 1 92 13 view .LVU75
- 411 01f0 6424     		movs	r4, #100
-  91:My_Top/Task/Task_Test.cpp ****     uint8_t fr_hz2 = 100;
- 412              		.loc 1 91 13 view .LVU76
- 413 01f2 0125     		movs	r5, #1
- 414 01f4 19E0     		b	.L16
- 415              	.LVL35:
- 416              	.L14:
-  99:My_Top/Task/Task_Test.cpp ****     
- 100:My_Top/Task/Task_Test.cpp **** 
- 101:My_Top/Task/Task_Test.cpp ****     // test_laji1();
- 102:My_Top/Task/Task_Test.cpp ****     while (1)
- 103:My_Top/Task/Task_Test.cpp ****     {
- 104:My_Top/Task/Task_Test.cpp ****         
- 105:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_SetValue(&hdac1, DAC_CHANNEL_1, DAC_ALIGN_12B_R, V1*4095/3.3f); // 设置DAC通�
- 106:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_SetValue(&hdac1, DAC_CHANNEL_2, DAC_ALIGN_12B_R, V2*4095/3.3f); // 设置DAC通�
- 107:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_Start(DAC1_hdac, DAC_CHANNEL_1);
- 108:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_Start(DAC1_hdac, DAC_CHANNEL_2);
- 109:My_Top/Task/Task_Test.cpp ****         
- 110:My_Top/Task/Task_Test.cpp ****         M1.laji++;
- 111:My_Top/Task/Task_Test.cpp ****         test_laji2();
- 112:My_Top/Task/Task_Test.cpp ****         fr_hz1++;
- 113:My_Top/Task/Task_Test.cpp ****         if (fr_hz1 == 100) fr_hz1 = 1;
- 114:My_Top/Task/Task_Test.cpp ****         fr_hz1_cnt = (uint32_t)fr_hz1*1000;
- 417              		.loc 1 114 9 is_stmt 1 view .LVU77
- 418              		.loc 1 114 20 is_stmt 0 view .LVU78
- 419 01f6 4FF47A76 		mov	r6, #1000
- 420 01fa 05FB06F6 		mul	r6, r5, r6
- 421              	.LVL36:
- 115:My_Top/Task/Task_Test.cpp **** 
- 116:My_Top/Task/Task_Test.cpp ****         fr_hz2--;
- 422              		.loc 1 116 9 is_stmt 1 view .LVU79
- 423              		.loc 1 116 15 is_stmt 0 view .LVU80
- 424 01fe 013C     		subs	r4, r4, #1
- 425              	.LVL37:
- 117:My_Top/Task/Task_Test.cpp ****         if (fr_hz2 == 0) fr_hz2 = 100;
- 426              		.loc 1 117 9 is_stmt 1 view .LVU81
- 427 0200 14F0FF04 		ands	r4, r4, #255
- 428              	.LVL38:
- 429              		.loc 1 117 9 is_stmt 0 view .LVU82
- 430 0204 00D1     		bne	.L15
- 431              		.loc 1 117 33 discriminator 1 view .LVU83
- 432 0206 6424     		movs	r4, #100
- 433              	.L15:
- 434              	.LVL39:
- 118:My_Top/Task/Task_Test.cpp ****         fr_hz2_cnt = (uint32_t)fr_hz2*1000;
- 435              		.loc 1 118 9 is_stmt 1 view .LVU84
-ARM GAS  /tmp/ccAi9i2T.s 			page 11
+ 355              		.cfi_startproc
+ 356              		@ Volatile: function does not return.
+ 357              		@ args = 0, pretend = 0, frame = 0
+ 358              		@ frame_needed = 0, uses_anonymous_args = 0
+ 359              		.loc 1 90 1 is_stmt 0 view .LVU59
+ 360 01b8 08B5     		push	{r3, lr}
+ 361              		.cfi_def_cfa_offset 8
+ 362              		.cfi_offset 3, -8
+ 363              		.cfi_offset 14, -4
+  91:My_Top/Task/Task_Test.cpp ****     printf("1-任务启动中\r\n");
+ 364              		.loc 1 91 5 is_stmt 1 view .LVU60
+ 365              		.loc 1 91 11 is_stmt 0 view .LVU61
+ 366 01ba 1448     		ldr	r0, .L16
+ 367              	.LVL29:
+ 368              		.loc 1 91 11 view .LVU62
+ 369 01bc FFF7FEFF 		bl	printf_
+ 370              	.LVL30:
+  92:My_Top/Task/Task_Test.cpp ****     ret1 = FM24V02A0.write(0x00, add, len); //写入多个寄存器
+ 371              		.loc 1 92 5 is_stmt 1 view .LVU63
+ 372              		.loc 1 92 27 is_stmt 0 view .LVU64
+ 373 01c0 134D     		ldr	r5, .L16+4
+ 374 01c2 144E     		ldr	r6, .L16+8
+ 375 01c4 2B7C     		ldrb	r3, [r5, #16]	@ zero_extendqisi2
+ 376 01c6 05F12802 		add	r2, r5, #40
+ 377 01ca 0021     		movs	r1, #0
+ 378 01cc 3046     		mov	r0, r6
+ 379 01ce FFF7FEFF 		bl	_ZN11My_FM24V02A5writeEtPht
+ 380              	.LVL31:
+ 381              		.loc 1 92 10 discriminator 1 view .LVU65
+ 382 01d2 114C     		ldr	r4, .L16+12
+ 383 01d4 84F82800 		strb	r0, [r4, #40]
+  93:My_Top/Task/Task_Test.cpp ****     vTaskDelay(pdMS_TO_TICKS(100));
+ 384              		.loc 1 93 5 is_stmt 1 view .LVU66
+ 385              		.loc 1 93 15 is_stmt 0 view .LVU67
+ 386 01d8 6420     		movs	r0, #100
+ 387 01da FFF7FEFF 		bl	vTaskDelay
+ 388              	.LVL32:
+  94:My_Top/Task/Task_Test.cpp ****     ret2 = FM24V02A0.read(0x00, data_rx1, len); //读取多个寄存器
+ 389              		.loc 1 94 5 is_stmt 1 view .LVU68
+ 390              		.loc 1 94 26 is_stmt 0 view .LVU69
+ 391 01de 2B7C     		ldrb	r3, [r5, #16]	@ zero_extendqisi2
+ 392 01e0 04F12C02 		add	r2, r4, #44
+ 393 01e4 0021     		movs	r1, #0
+ 394 01e6 3046     		mov	r0, r6
+ 395 01e8 FFF7FEFF 		bl	_ZN11My_FM24V02A4readEtPht
+ 396              	.LVL33:
+ 397              		.loc 1 94 10 discriminator 1 view .LVU70
+ 398 01ec 84F84000 		strb	r0, [r4, #64]
+ 399              	.L14:
+  95:My_Top/Task/Task_Test.cpp ****     
+  96:My_Top/Task/Task_Test.cpp **** 
+  97:My_Top/Task/Task_Test.cpp ****     // test_laji1();
+  98:My_Top/Task/Task_Test.cpp ****     while (1)
+ 400              		.loc 1 98 5 is_stmt 1 view .LVU71
+  99:My_Top/Task/Task_Test.cpp ****     {
+ 100:My_Top/Task/Task_Test.cpp ****         
+ 101:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_SetValue(&hdac1, DAC_CHANNEL_1, DAC_ALIGN_12B_R, V1*4095/3.3f); // 设置DAC通�
+ARM GAS  /tmp/ccVioKW0.s 			page 10
 
 
- 436              		.loc 1 118 20 is_stmt 0 view .LVU85
- 437 0208 4FF47A77 		mov	r7, #1000
- 438 020c 04FB07F7 		mul	r7, r4, r7
- 439              	.LVL40:
- 119:My_Top/Task/Task_Test.cpp **** 
- 120:My_Top/Task/Task_Test.cpp ****         SinDac_Init(fr_hz1_cnt, fr_hz2_cnt);
- 440              		.loc 1 120 9 is_stmt 1 view .LVU86
- 441              		.loc 1 120 20 is_stmt 0 view .LVU87
- 442 0210 3946     		mov	r1, r7
- 443 0212 3046     		mov	r0, r6
- 444 0214 FFF7FEFF 		bl	_Z11SinDac_Initmm
- 445              	.LVL41:
- 121:My_Top/Task/Task_Test.cpp ****         printf("2:laji:%d %d\r\n", fr_hz1_cnt,fr_hz2_cnt);
- 446              		.loc 1 121 9 is_stmt 1 view .LVU88
- 447              		.loc 1 121 15 is_stmt 0 view .LVU89
- 448 0218 3A46     		mov	r2, r7
- 449 021a 3146     		mov	r1, r6
- 450 021c 0E48     		ldr	r0, .L20+16
- 451 021e FFF7FEFF 		bl	printf_
- 452              	.LVL42:
- 122:My_Top/Task/Task_Test.cpp ****         vTaskDelay(pdMS_TO_TICKS(3000));
- 453              		.loc 1 122 9 is_stmt 1 view .LVU90
- 454              		.loc 1 122 19 is_stmt 0 view .LVU91
- 455 0222 40F6B830 		movw	r0, #3000
- 456 0226 FFF7FEFF 		bl	vTaskDelay
- 457              	.LVL43:
- 102:My_Top/Task/Task_Test.cpp ****     {
- 458              		.loc 1 102 5 is_stmt 1 view .LVU92
- 459              	.L16:
- 102:My_Top/Task/Task_Test.cpp ****     {
- 460              		.loc 1 102 5 view .LVU93
- 110:My_Top/Task/Task_Test.cpp ****         test_laji2();
- 461              		.loc 1 110 9 view .LVU94
- 110:My_Top/Task/Task_Test.cpp ****         test_laji2();
- 462              		.loc 1 110 12 is_stmt 0 view .LVU95
- 463 022a 0C4A     		ldr	r2, .L20+20
- 464 022c D2F89430 		ldr	r3, [r2, #148]
- 110:My_Top/Task/Task_Test.cpp ****         test_laji2();
- 465              		.loc 1 110 16 view .LVU96
- 466 0230 0133     		adds	r3, r3, #1
- 467 0232 C2F89430 		str	r3, [r2, #148]
- 111:My_Top/Task/Task_Test.cpp ****         fr_hz1++;
- 468              		.loc 1 111 9 is_stmt 1 view .LVU97
- 111:My_Top/Task/Task_Test.cpp ****         fr_hz1++;
- 469              		.loc 1 111 19 is_stmt 0 view .LVU98
- 470 0236 FFF7FEFF 		bl	_Z10test_laji2v
- 471              	.LVL44:
- 112:My_Top/Task/Task_Test.cpp ****         if (fr_hz1 == 100) fr_hz1 = 1;
- 472              		.loc 1 112 9 is_stmt 1 view .LVU99
- 112:My_Top/Task/Task_Test.cpp ****         if (fr_hz1 == 100) fr_hz1 = 1;
- 473              		.loc 1 112 15 is_stmt 0 view .LVU100
- 474 023a 0135     		adds	r5, r5, #1
- 475              	.LVL45:
- 112:My_Top/Task/Task_Test.cpp ****         if (fr_hz1 == 100) fr_hz1 = 1;
- 476              		.loc 1 112 15 view .LVU101
- 477 023c EDB2     		uxtb	r5, r5
- 478              	.LVL46:
-ARM GAS  /tmp/ccAi9i2T.s 			page 12
+ 102:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_SetValue(&hdac1, DAC_CHANNEL_2, DAC_ALIGN_12B_R, V2*4095/3.3f); // 设置DAC通�
+ 103:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_Start(DAC1_hdac, DAC_CHANNEL_1);
+ 104:My_Top/Task/Task_Test.cpp ****         // HAL_DAC_Start(DAC1_hdac, DAC_CHANNEL_2);
+ 105:My_Top/Task/Task_Test.cpp ****         
+ 106:My_Top/Task/Task_Test.cpp ****         M1.laji++;
+ 401              		.loc 1 106 9 view .LVU72
+ 402              		.loc 1 106 12 is_stmt 0 view .LVU73
+ 403 01f0 0A4A     		ldr	r2, .L16+16
+ 404 01f2 D2F89830 		ldr	r3, [r2, #152]
+ 405              		.loc 1 106 16 view .LVU74
+ 406 01f6 0133     		adds	r3, r3, #1
+ 407 01f8 C2F89830 		str	r3, [r2, #152]
+ 107:My_Top/Task/Task_Test.cpp ****         test_laji2();
+ 408              		.loc 1 107 9 is_stmt 1 view .LVU75
+ 409              		.loc 1 107 19 is_stmt 0 view .LVU76
+ 410 01fc FFF7FEFF 		bl	_Z10test_laji2v
+ 411              	.LVL34:
+ 108:My_Top/Task/Task_Test.cpp ****         // printf("2:laji:%d\r\n", M1.laji);
+ 109:My_Top/Task/Task_Test.cpp ****         vTaskDelay(pdMS_TO_TICKS(1000));
+ 412              		.loc 1 109 9 is_stmt 1 discriminator 1 view .LVU77
+ 413              		.loc 1 109 19 is_stmt 0 discriminator 1 view .LVU78
+ 414 0200 4FF47A70 		mov	r0, #1000
+ 415 0204 FFF7FEFF 		bl	vTaskDelay
+ 416              	.LVL35:
+  98:My_Top/Task/Task_Test.cpp ****     {
+ 417              		.loc 1 98 5 is_stmt 1 view .LVU79
+ 418 0208 F2E7     		b	.L14
+ 419              	.L17:
+ 420 020a 00BF     		.align	2
+ 421              	.L16:
+ 422 020c 64000000 		.word	.LC1
+ 423 0210 00000000 		.word	.LANCHOR0
+ 424 0214 00000000 		.word	FM24V02A0
+ 425 0218 00000000 		.word	.LANCHOR1
+ 426 021c 00000000 		.word	M1
+ 427              		.cfi_endproc
+ 428              	.LFE1403:
+ 430              		.global	ret2
+ 431              		.global	ret1
+ 432              		.global	ARR
+ 433              		.global	DR3
+ 434              		.global	DR2
+ 435              		.global	DR1
+ 436              		.global	data_rx5
+ 437              		.global	data_rx4
+ 438              		.global	data_rx3
+ 439              		.global	data_rx2
+ 440              		.global	data_rx1
+ 441              		.global	len
+ 442              		.global	data_tx
+ 443              		.global	add
+ 444              		.data
+ 445              		.align	2
+ 446              		.set	.LANCHOR0,. + 0
+ 449              	ARR:
+ 450 0000 0010A445 		.word	1168379904
+ 453              	DR1:
+ARM GAS  /tmp/ccVioKW0.s 			page 11
 
 
- 113:My_Top/Task/Task_Test.cpp ****         fr_hz1_cnt = (uint32_t)fr_hz1*1000;
- 479              		.loc 1 113 9 is_stmt 1 view .LVU102
- 480 023e 642D     		cmp	r5, #100
- 481 0240 D9D1     		bne	.L14
- 113:My_Top/Task/Task_Test.cpp ****         fr_hz1_cnt = (uint32_t)fr_hz1*1000;
- 482              		.loc 1 113 35 is_stmt 0 discriminator 1 view .LVU103
- 483 0242 0125     		movs	r5, #1
- 484              	.LVL47:
- 113:My_Top/Task/Task_Test.cpp ****         fr_hz1_cnt = (uint32_t)fr_hz1*1000;
- 485              		.loc 1 113 35 discriminator 1 view .LVU104
- 486 0244 D7E7     		b	.L14
- 487              	.L21:
- 488 0246 00BF     		.align	2
- 489              	.L20:
- 490 0248 64000000 		.word	.LC1
- 491 024c 00000000 		.word	.LANCHOR0
- 492 0250 00000000 		.word	FM24V02A0
- 493 0254 00000000 		.word	.LANCHOR1
- 494 0258 78000000 		.word	.LC2
- 495 025c 00000000 		.word	M1
- 496              		.cfi_endproc
- 497              	.LFE1384:
- 499              		.global	ret2
- 500              		.global	ret1
- 501              		.global	ARR
- 502              		.global	DR3
- 503              		.global	DR2
- 504              		.global	DR1
- 505              		.global	data_rx5
- 506              		.global	data_rx4
- 507              		.global	data_rx3
- 508              		.global	data_rx2
- 509              		.global	data_rx1
- 510              		.global	len
- 511              		.global	data_tx
- 512              		.global	add
- 513              		.data
- 514              		.align	2
- 515              		.set	.LANCHOR0,. + 0
- 518              	ARR:
- 519 0000 0010A445 		.word	1168379904
- 522              	DR1:
- 523 0004 CDCCCC3D 		.word	1036831949
- 526              	DR2:
- 527 0008 CDCC4C3E 		.word	1045220557
- 530              	DR3:
- 531 000c 9A99993E 		.word	1050253722
- 534              	len:
- 535 0010 11       		.byte	17
- 536 0011 000000   		.space	3
- 539              	data_tx:
- 540 0014 000080FF 		.ascii	"\000\000\200\377\003\000\007\000\000\245\245\210\000"
- 540      03000700 
- 540      00A5A588 
- 540      00
- 541 0021 AC020800 		.ascii	"\254\002\010\000"
- 542 0025 000000   		.space	3
-ARM GAS  /tmp/ccAi9i2T.s 			page 13
+ 454 0004 CDCCCC3D 		.word	1036831949
+ 457              	DR2:
+ 458 0008 CDCC4C3E 		.word	1045220557
+ 461              	DR3:
+ 462 000c 9A99993E 		.word	1050253722
+ 465              	len:
+ 466 0010 11       		.byte	17
+ 467 0011 000000   		.space	3
+ 470              	data_tx:
+ 471 0014 000080FF 		.ascii	"\000\000\200\377\003\000\007\000\000\245\245\210\000"
+ 471      03000700 
+ 471      00A5A588 
+ 471      00
+ 472 0021 AC020800 		.ascii	"\254\002\010\000"
+ 473 0025 000000   		.space	3
+ 476              	add:
+ 477 0028 35010203 		.ascii	"5\001\002\003\004\005\006\007\010\011\012\015\020\021"
+ 477      04050607 
+ 477      08090A0D 
+ 477      1011
+ 478 0036 121672   		.ascii	"\022\026r"
+ 479              		.bss
+ 480              		.align	2
+ 481              		.set	.LANCHOR1,. + 0
+ 484              	data_rx2:
+ 485 0000 00000000 		.space	20
+ 485      00000000 
+ 485      00000000 
+ 485      00000000 
+ 485      00000000 
+ 488              	data_rx3:
+ 489 0014 00000000 		.space	20
+ 489      00000000 
+ 489      00000000 
+ 489      00000000 
+ 489      00000000 
+ 492              	ret1:
+ 493 0028 00       		.space	1
+ 494 0029 000000   		.space	3
+ 497              	data_rx1:
+ 498 002c 00000000 		.space	20
+ 498      00000000 
+ 498      00000000 
+ 498      00000000 
+ 498      00000000 
+ 501              	ret2:
+ 502 0040 00       		.space	1
+ 503 0041 000000   		.space	3
+ 506              	data_rx5:
+ 507 0044 00000000 		.space	20
+ 507      00000000 
+ 507      00000000 
+ 507      00000000 
+ 507      00000000 
+ 510              	data_rx4:
+ 511 0058 00000000 		.space	20
+ 511      00000000 
+ARM GAS  /tmp/ccVioKW0.s 			page 12
 
 
- 545              	add:
- 546 0028 35010203 		.ascii	"5\001\002\003\004\005\006\007\010\011\012\015\020\021"
- 546      04050607 
- 546      08090A0D 
- 546      1011
- 547 0036 121672   		.ascii	"\022\026r"
- 548              		.bss
- 549              		.align	2
- 550              		.set	.LANCHOR1,. + 0
- 553              	data_rx2:
- 554 0000 00000000 		.space	20
- 554      00000000 
- 554      00000000 
- 554      00000000 
- 554      00000000 
- 557              	data_rx3:
- 558 0014 00000000 		.space	20
- 558      00000000 
- 558      00000000 
- 558      00000000 
- 558      00000000 
- 561              	ret1:
- 562 0028 00       		.space	1
- 563 0029 000000   		.space	3
- 566              	data_rx1:
- 567 002c 00000000 		.space	20
- 567      00000000 
- 567      00000000 
- 567      00000000 
- 567      00000000 
- 570              	ret2:
- 571 0040 00       		.space	1
- 572 0041 000000   		.space	3
- 575              	data_rx5:
- 576 0044 00000000 		.space	20
- 576      00000000 
- 576      00000000 
- 576      00000000 
- 576      00000000 
- 579              	data_rx4:
- 580 0058 00000000 		.space	20
- 580      00000000 
- 580      00000000 
- 580      00000000 
- 580      00000000 
- 581              		.text
- 582              	.Letext0:
- 583              		.file 2 "/opt/arm-gnu-toolchain-14.2/lib/gcc/arm-none-eabi/14.2.1/include/stddef.h"
- 584              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
- 585              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
- 586              		.file 5 "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h"
- 587              		.file 6 "Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
- 588              		.file 7 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
- 589              		.file 8 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
- 590              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
- 591              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
- 592              		.file 11 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
-ARM GAS  /tmp/ccAi9i2T.s 			page 14
-
-
- 593              		.file 12 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
- 594              		.file 13 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
- 595              		.file 14 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
- 596              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
- 597              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
- 598              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
- 599              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
- 600              		.file 19 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cstdlib"
- 601              		.file 20 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
- 602              		.file 21 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
- 603              		.file 22 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/stdlib.h"
- 604              		.file 23 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
- 605              		.file 24 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
- 606              		.file 25 "Lib/compute/ex_math.hpp"
- 607              		.file 26 "My_Top/System/bsp.hpp"
- 608              		.file 27 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/stdlib.h"
- 609              		.file 28 "Lib/compute/pid/pid.hpp"
- 610              		.file 29 "Lib/compute/pid/pll.hpp"
- 611              		.file 30 "Lib/compute/pid/foc_math.hpp"
- 612              		.file 31 "Lib/compute/pid/LQR.hpp"
- 613              		.file 32 "My_Top/System/current_read.hpp"
- 614              		.file 33 "My_Top/System/encoder.hpp"
- 615              		.file 34 "Lib/compute/wave/wave_generator.hpp"
- 616              		.file 35 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
- 617              		.file 36 "My_Top/EEPROM/My_FM24V02A.hpp"
- 618              		.file 37 "Core/Inc/tim.h"
- 619              		.file 38 "My_Top/System/rs422.hpp"
- 620              		.file 39 "My_Top/System/SinDac.hpp"
- 621              		.file 40 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h"
- 622              		.file 41 "Lib/serial/printf.h"
- 623              		.file 42 "Middlewares/Third_Party/FreeRTOS/Source/include/portable.h"
-ARM GAS  /tmp/ccAi9i2T.s 			page 15
+ 511      00000000 
+ 511      00000000 
+ 511      00000000 
+ 512              		.text
+ 513              	.Letext0:
+ 514              		.file 2 "/opt/arm-gnu-toolchain-14.2/lib/gcc/arm-none-eabi/14.2.1/include/stddef.h"
+ 515              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 516              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 517              		.file 5 "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h"
+ 518              		.file 6 "Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
+ 519              		.file 7 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 520              		.file 8 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
+ 521              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ 522              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
+ 523              		.file 11 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 524              		.file 12 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
+ 525              		.file 13 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
+ 526              		.file 14 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
+ 527              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+ 528              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
+ 529              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
+ 530              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
+ 531              		.file 19 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cstdlib"
+ 532              		.file 20 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
+ 533              		.file 21 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
+ 534              		.file 22 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/stdlib.h"
+ 535              		.file 23 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
+ 536              		.file 24 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
+ 537              		.file 25 "Lib/compute/ex_math.hpp"
+ 538              		.file 26 "My_Top/System/bsp.hpp"
+ 539              		.file 27 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/stdlib.h"
+ 540              		.file 28 "Lib/compute/pid/pid.hpp"
+ 541              		.file 29 "Lib/compute/pid/dynamic_pid.hpp"
+ 542              		.file 30 "Lib/compute/pid/pll.hpp"
+ 543              		.file 31 "Lib/compute/pid/foc_math.hpp"
+ 544              		.file 32 "Lib/compute/pid/LQR.hpp"
+ 545              		.file 33 "My_Top/System/current_read.hpp"
+ 546              		.file 34 "My_Top/System/encoder.hpp"
+ 547              		.file 35 "Lib/compute/wave/wave_generator.hpp"
+ 548              		.file 36 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
+ 549              		.file 37 "My_Top/EEPROM/My_FM24V02A.hpp"
+ 550              		.file 38 "Core/Inc/tim.h"
+ 551              		.file 39 "My_Top/System/rs422.hpp"
+ 552              		.file 40 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h"
+ 553              		.file 41 "Lib/serial/printf.h"
+ 554              		.file 42 "Middlewares/Third_Party/FreeRTOS/Source/include/portable.h"
+ARM GAS  /tmp/ccVioKW0.s 			page 13
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 Task_Test.cpp
-     /tmp/ccAi9i2T.s:21     .rodata.str1.4:00000000 $d
-     /tmp/ccAi9i2T.s:29     .text:00000000 $t
-     /tmp/ccAi9i2T.s:35     .text:00000000 _Z8look_memv
-     /tmp/ccAi9i2T.s:120    .text:00000074 $d
-     /tmp/ccAi9i2T.s:131    .text:00000094 $t
-     /tmp/ccAi9i2T.s:137    .text:00000094 _Z10test_laji1v
-     /tmp/ccAi9i2T.s:258    .text:00000150 $d
-     /tmp/ccAi9i2T.s:265    .text:00000160 $t
-     /tmp/ccAi9i2T.s:271    .text:00000160 _Z10test_laji2v
-     /tmp/ccAi9i2T.s:332    .text:000001a8 $d
-     /tmp/ccAi9i2T.s:348    .text:000001b8 $t
-     /tmp/ccAi9i2T.s:354    .text:000001b8 _Z9Task_TestPv
-     /tmp/ccAi9i2T.s:490    .text:00000248 $d
-     /tmp/ccAi9i2T.s:570    .bss:00000040 ret2
-     /tmp/ccAi9i2T.s:561    .bss:00000028 ret1
-     /tmp/ccAi9i2T.s:518    .data:00000000 ARR
-     /tmp/ccAi9i2T.s:530    .data:0000000c DR3
-     /tmp/ccAi9i2T.s:526    .data:00000008 DR2
-     /tmp/ccAi9i2T.s:522    .data:00000004 DR1
-     /tmp/ccAi9i2T.s:575    .bss:00000044 data_rx5
-     /tmp/ccAi9i2T.s:579    .bss:00000058 data_rx4
-     /tmp/ccAi9i2T.s:557    .bss:00000014 data_rx3
-     /tmp/ccAi9i2T.s:553    .bss:00000000 data_rx2
-     /tmp/ccAi9i2T.s:566    .bss:0000002c data_rx1
-     /tmp/ccAi9i2T.s:534    .data:00000010 len
-     /tmp/ccAi9i2T.s:539    .data:00000014 data_tx
-     /tmp/ccAi9i2T.s:545    .data:00000028 add
-     /tmp/ccAi9i2T.s:514    .data:00000000 $d
-     /tmp/ccAi9i2T.s:549    .bss:00000000 $d
+     /tmp/ccVioKW0.s:21     .rodata.str1.4:00000000 $d
+     /tmp/ccVioKW0.s:29     .text:00000000 $t
+     /tmp/ccVioKW0.s:35     .text:00000000 _Z8look_memv
+     /tmp/ccVioKW0.s:120    .text:00000074 $d
+     /tmp/ccVioKW0.s:131    .text:00000094 $t
+     /tmp/ccVioKW0.s:137    .text:00000094 _Z10test_laji1v
+     /tmp/ccVioKW0.s:258    .text:00000150 $d
+     /tmp/ccVioKW0.s:265    .text:00000160 $t
+     /tmp/ccVioKW0.s:271    .text:00000160 _Z10test_laji2v
+     /tmp/ccVioKW0.s:332    .text:000001a8 $d
+     /tmp/ccVioKW0.s:345    .text:000001b8 $t
+     /tmp/ccVioKW0.s:351    .text:000001b8 _Z9Task_TestPv
+     /tmp/ccVioKW0.s:422    .text:0000020c $d
+     /tmp/ccVioKW0.s:501    .bss:00000040 ret2
+     /tmp/ccVioKW0.s:492    .bss:00000028 ret1
+     /tmp/ccVioKW0.s:449    .data:00000000 ARR
+     /tmp/ccVioKW0.s:461    .data:0000000c DR3
+     /tmp/ccVioKW0.s:457    .data:00000008 DR2
+     /tmp/ccVioKW0.s:453    .data:00000004 DR1
+     /tmp/ccVioKW0.s:506    .bss:00000044 data_rx5
+     /tmp/ccVioKW0.s:510    .bss:00000058 data_rx4
+     /tmp/ccVioKW0.s:488    .bss:00000014 data_rx3
+     /tmp/ccVioKW0.s:484    .bss:00000000 data_rx2
+     /tmp/ccVioKW0.s:497    .bss:0000002c data_rx1
+     /tmp/ccVioKW0.s:465    .data:00000010 len
+     /tmp/ccVioKW0.s:470    .data:00000014 data_tx
+     /tmp/ccVioKW0.s:476    .data:00000028 add
+     /tmp/ccVioKW0.s:445    .data:00000000 $d
+     /tmp/ccVioKW0.s:480    .bss:00000000 $d
 
 UNDEFINED SYMBOLS
 uxTaskGetStackHighWaterMark
@@ -870,8 +765,4 @@ rs422_1
 rs422_2
 _ZN11My_FM24V02A5writeEtPht
 _ZN11My_FM24V02A4readEtPht
-_Z11SinDac_Initmm
 FM24V02A0
-ARM GAS  /tmp/ccAi9i2T.s 			page 16
-
-

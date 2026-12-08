@@ -24,9 +24,6 @@
 #define FOC_Open_Loop_FREQ_HZ (FOC_MAIN_LOOP_FREQ_HZ / FOC_Open_Loop_FREQ_DIV)
 #define CALIBRATION_FREQ_HZ (FOC_MAIN_LOOP_FREQ_HZ / Calibration_DIV)
 
-#define DAC_OUT1FREQ_HZ 1000
-#define DAC_OUT2FREQ_HZ 100
-
 
 #define closed_loop_htim (&htim1)   //闭环控制定时器
 #define System_htim (&htim5)    //系统计时定时器

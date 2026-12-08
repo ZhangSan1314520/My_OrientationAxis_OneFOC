@@ -12,10 +12,11 @@ build/debug/Task_MotorPublish.o: My_Top/Task/Task_MotorPublish.cpp \
  Middlewares/Third_Party/FreeRTOS/Source/include/queue.h \
  Middlewares/Third_Party/FreeRTOS/Source/include/task.h \
  My_Top/Task/task_topics.h My_Top/Motor_Control/FocMotor_ClosedLoop.hpp \
- Lib/compute/pid/pid.hpp Lib/compute/pid/pid_Increment.hpp \
- Lib/compute/pid/pll.hpp Lib/compute/ex_math.hpp Lib/compute/fast_sin.h \
- My_Top/System/bsp.hpp Core/Inc/usart.h Core/Inc/main.h \
- Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h \
+ Lib/compute/pid/pid.hpp My_Top/System/SetdPid.hpp \
+ Lib/compute/pid/dynamic_pid.hpp Lib/compute/ex_math.hpp \
+ Lib/compute/fast_sin.h Lib/compute/pid/pid_Increment.hpp \
+ Lib/compute/pid/pll.hpp My_Top/System/bsp.hpp Core/Inc/usart.h \
+ Core/Inc/main.h Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h \
  Core/Inc/stm32g4xx_hal_conf.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h \
  Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h \
@@ -69,10 +70,12 @@ Middlewares/Third_Party/FreeRTOS/Source/include/task.h:
 My_Top/Task/task_topics.h:
 My_Top/Motor_Control/FocMotor_ClosedLoop.hpp:
 Lib/compute/pid/pid.hpp:
-Lib/compute/pid/pid_Increment.hpp:
-Lib/compute/pid/pll.hpp:
+My_Top/System/SetdPid.hpp:
+Lib/compute/pid/dynamic_pid.hpp:
 Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:
+Lib/compute/pid/pid_Increment.hpp:
+Lib/compute/pid/pll.hpp:
 My_Top/System/bsp.hpp:
 Core/Inc/usart.h:
 Core/Inc/main.h:

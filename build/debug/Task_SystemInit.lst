@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccD2G9jW.s 			page 1
+ARM GAS  /tmp/cc7R4PC7.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -37,7 +37,7 @@ ARM GAS  /tmp/ccD2G9jW.s 			page 1
   30              		.thumb_func
   32              	_Z15Task_SystemInitPv:
   33              	.LVL0:
-  34              	.LFB1384:
+  34              	.LFB1403:
    1:My_Top/Task/Task_SystemInit.cpp **** 
    2:My_Top/Task/Task_SystemInit.cpp **** #include "FreeRTOS.h"
    3:My_Top/Task/Task_SystemInit.cpp **** #include "task.h"
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccD2G9jW.s 			page 1
   36              		.cfi_startproc
   37              		@ args = 0, pretend = 0, frame = 0
   38              		@ frame_needed = 0, uses_anonymous_args = 0
-ARM GAS  /tmp/ccD2G9jW.s 			page 2
+ARM GAS  /tmp/cc7R4PC7.s 			page 2
 
 
   39              		.loc 1 16 1 is_stmt 0 view .LVU1
@@ -85,40 +85,40 @@ ARM GAS  /tmp/ccD2G9jW.s 			page 1
   21:My_Top/Task/Task_SystemInit.cpp ****     Vofa_Init(Vofa_huart); //初始化Vofa 
   56              		.loc 1 21 5 is_stmt 1 view .LVU8
   57              		.loc 1 21 14 is_stmt 0 view .LVU9
-  58 000e 0F48     		ldr	r0, .L3
+  58 000e 1048     		ldr	r0, .L3
   59 0010 FFF7FEFF 		bl	_Z9Vofa_InitP20__UART_HandleTypeDef
   60              	.LVL4:
   22:My_Top/Task/Task_SystemInit.cpp ****     SinDac_Init(DAC_OUT1FREQ_HZ, DAC_OUT2FREQ_HZ); //初始化SinDac
   61              		.loc 1 22 5 is_stmt 1 view .LVU10
   62              		.loc 1 22 16 is_stmt 0 view .LVU11
-  63 0014 6421     		movs	r1, #100
-  64 0016 4FF47A70 		mov	r0, #1000
-  65 001a FFF7FEFF 		bl	_Z11SinDac_Initmm
+  63 0014 44F62061 		movw	r1, #20000
+  64 0018 43F69820 		movw	r0, #15000
+  65 001c FFF7FEFF 		bl	_Z11SinDac_Initmm
   66              	.LVL5:
   23:My_Top/Task/Task_SystemInit.cpp ****     rs422_1.rs422_init(); //初始化RS422_1
   67              		.loc 1 23 5 is_stmt 1 view .LVU12
   68              		.loc 1 23 23 is_stmt 0 view .LVU13
-  69 001e 0C48     		ldr	r0, .L3+4
-  70 0020 FFF7FEFF 		bl	_ZN5RS42210rs422_initEv
+  69 0020 0C48     		ldr	r0, .L3+4
+  70 0022 FFF7FEFF 		bl	_ZN5RS42210rs422_initEv
   71              	.LVL6:
   24:My_Top/Task/Task_SystemInit.cpp ****     rs422_2.rs422_init(); //初始化RS422_2
   72              		.loc 1 24 5 is_stmt 1 view .LVU14
   73              		.loc 1 24 23 is_stmt 0 view .LVU15
-  74 0024 0B48     		ldr	r0, .L3+8
-  75 0026 FFF7FEFF 		bl	_ZN5RS42210rs422_initEv
+  74 0026 0C48     		ldr	r0, .L3+8
+  75 0028 FFF7FEFF 		bl	_ZN5RS42210rs422_initEv
   76              	.LVL7:
   25:My_Top/Task/Task_SystemInit.cpp ****     M1_TIM.init(); //初始化定时器绑定中断
   77              		.loc 1 25 5 is_stmt 1 view .LVU16
   78              		.loc 1 25 16 is_stmt 0 view .LVU17
-  79 002a 0B48     		ldr	r0, .L3+12
-  80 002c FFF7FEFF 		bl	_ZN6My_Tim4initEv
+  79 002c 0B48     		ldr	r0, .L3+12
+  80 002e FFF7FEFF 		bl	_ZN6My_Tim4initEv
   81              	.LVL8:
   26:My_Top/Task/Task_SystemInit.cpp ****     M1.My_FOC_Motor_Init(); //初始化电机1
   82              		.loc 1 26 5 is_stmt 1 view .LVU18
   83              		.loc 1 26 25 is_stmt 0 view .LVU19
-  84 0030 0A48     		ldr	r0, .L3+16
-  85 0032 FFF7FEFF 		bl	_ZN9FOC_Motor17My_FOC_Motor_InitEv
-ARM GAS  /tmp/ccD2G9jW.s 			page 3
+  84 0032 0B48     		ldr	r0, .L3+16
+  85 0034 FFF7FEFF 		bl	_ZN9FOC_Motor17My_FOC_Motor_InitEv
+ARM GAS  /tmp/cc7R4PC7.s 			page 3
 
 
   86              	.LVL9:
@@ -128,34 +128,34 @@ ARM GAS  /tmp/ccD2G9jW.s 			page 1
   30:My_Top/Task/Task_SystemInit.cpp ****     printf("Sys_init栈剩余:%d\r\n", uxTaskGetStackHighWaterMark(NULL));
   87              		.loc 1 30 5 is_stmt 1 view .LVU20
   88              		.loc 1 30 11 is_stmt 0 view .LVU21
-  89 0036 0020     		movs	r0, #0
-  90 0038 FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
+  89 0038 0020     		movs	r0, #0
+  90 003a FFF7FEFF 		bl	uxTaskGetStackHighWaterMark
   91              	.LVL10:
-  92 003c 0146     		mov	r1, r0
+  92 003e 0146     		mov	r1, r0
   93              		.loc 1 30 11 discriminator 1 view .LVU22
-  94 003e 0848     		ldr	r0, .L3+20
-  95 0040 FFF7FEFF 		bl	printf_
+  94 0040 0848     		ldr	r0, .L3+20
+  95 0042 FFF7FEFF 		bl	printf_
   96              	.LVL11:
   31:My_Top/Task/Task_SystemInit.cpp ****     vTaskDelete(NULL); //删除任务
   97              		.loc 1 31 5 is_stmt 1 view .LVU23
   98              		.loc 1 31 16 is_stmt 0 view .LVU24
-  99 0044 0020     		movs	r0, #0
- 100 0046 FFF7FEFF 		bl	vTaskDelete
+  99 0046 0020     		movs	r0, #0
+ 100 0048 FFF7FEFF 		bl	vTaskDelete
  101              	.LVL12:
   32:My_Top/Task/Task_SystemInit.cpp **** }
  102              		.loc 1 32 1 view .LVU25
- 103 004a 08BD     		pop	{r3, pc}
+ 103 004c 08BD     		pop	{r3, pc}
  104              	.L4:
- 105              		.align	2
+ 105 004e 00BF     		.align	2
  106              	.L3:
- 107 004c 00000000 		.word	huart3
- 108 0050 00000000 		.word	rs422_1
- 109 0054 00000000 		.word	rs422_2
- 110 0058 00000000 		.word	M1_TIM
- 111 005c 00000000 		.word	M1
- 112 0060 00000000 		.word	.LC0
+ 107 0050 00000000 		.word	huart3
+ 108 0054 00000000 		.word	rs422_1
+ 109 0058 00000000 		.word	rs422_2
+ 110 005c 00000000 		.word	M1_TIM
+ 111 0060 00000000 		.word	M1
+ 112 0064 00000000 		.word	.LC0
  113              		.cfi_endproc
- 114              	.LFE1384:
+ 114              	.LFE1403:
  116              	.Letext0:
  117              		.file 2 "/opt/arm-gnu-toolchain-14.2/lib/gcc/arm-none-eabi/14.2.1/include/stddef.h"
  118              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccD2G9jW.s 			page 1
  135              		.file 20 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
  136              		.file 21 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
  137              		.file 22 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
-ARM GAS  /tmp/ccD2G9jW.s 			page 4
+ARM GAS  /tmp/cc7R4PC7.s 			page 4
 
 
  138              		.file 23 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
@@ -187,30 +187,31 @@ ARM GAS  /tmp/ccD2G9jW.s 			page 1
  141              		.file 26 "My_Top/System/HAL_System.hpp"
  142              		.file 27 "My_Top/MC/MC_Serial.hpp"
  143              		.file 28 "Lib/compute/pid/pid.hpp"
- 144              		.file 29 "Lib/compute/pid/pll.hpp"
- 145              		.file 30 "Lib/compute/pid/foc_math.hpp"
- 146              		.file 31 "Lib/compute/pid/LQR.hpp"
- 147              		.file 32 "My_Top/System/current_read.hpp"
- 148              		.file 33 "My_Top/System/encoder.hpp"
- 149              		.file 34 "Lib/compute/wave/wave_generator.hpp"
- 150              		.file 35 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
- 151              		.file 36 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/stdlib.h"
- 152              		.file 37 "My_Top/Motor_Control/my_tim.hpp"
- 153              		.file 38 "Core/Inc/usart.h"
- 154              		.file 39 "My_Top/System/rs422.hpp"
- 155              		.file 40 "Lib/serial/printf.h"
- 156              		.file 41 "My_Top/System/SinDac.hpp"
- 157              		.file 42 "My_Top/MC/My_Vofa.hpp"
- 158              		.file 43 "Lib/uorb/uorb.hpp"
-ARM GAS  /tmp/ccD2G9jW.s 			page 5
+ 144              		.file 29 "Lib/compute/pid/dynamic_pid.hpp"
+ 145              		.file 30 "Lib/compute/pid/pll.hpp"
+ 146              		.file 31 "Lib/compute/pid/foc_math.hpp"
+ 147              		.file 32 "Lib/compute/pid/LQR.hpp"
+ 148              		.file 33 "My_Top/System/current_read.hpp"
+ 149              		.file 34 "My_Top/System/encoder.hpp"
+ 150              		.file 35 "Lib/compute/wave/wave_generator.hpp"
+ 151              		.file 36 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
+ 152              		.file 37 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/stdlib.h"
+ 153              		.file 38 "My_Top/Motor_Control/my_tim.hpp"
+ 154              		.file 39 "Core/Inc/usart.h"
+ 155              		.file 40 "My_Top/System/rs422.hpp"
+ 156              		.file 41 "Lib/serial/printf.h"
+ 157              		.file 42 "My_Top/System/SinDac.hpp"
+ 158              		.file 43 "My_Top/MC/My_Vofa.hpp"
+ 159              		.file 44 "Lib/uorb/uorb.hpp"
+ARM GAS  /tmp/cc7R4PC7.s 			page 5
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 Task_SystemInit.cpp
-     /tmp/ccD2G9jW.s:21     .rodata.str1.4:00000000 $d
-     /tmp/ccD2G9jW.s:26     .text:00000000 $t
-     /tmp/ccD2G9jW.s:32     .text:00000000 _Z15Task_SystemInitPv
-     /tmp/ccD2G9jW.s:107    .text:0000004c $d
+     /tmp/cc7R4PC7.s:21     .rodata.str1.4:00000000 $d
+     /tmp/cc7R4PC7.s:26     .text:00000000 $t
+     /tmp/cc7R4PC7.s:32     .text:00000000 _Z15Task_SystemInitPv
+     /tmp/cc7R4PC7.s:107    .text:00000050 $d
 
 UNDEFINED SYMBOLS
 uorb_init

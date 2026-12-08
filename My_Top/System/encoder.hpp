@@ -2,7 +2,8 @@
 
 #include "bsp.hpp"
 
-#define ENCODER_PRECISION (1<<20) // 2^20，编码器分辨率
+#define ENCODER_PRECISION (1<<19) // 2^19，编码器分辨率
+// #define ENCODER_PRECISION (1<<20) // 2^20，编码器分辨率 大电机分辨率
 #define ENCODER_CMD_REQUEST_POS 0x02 // 请求位置命令
 
 

@@ -4,13 +4,14 @@
 Encoder encoder1(&M1_PWM); //编码器对象
 PhaseCurrent phaseCurrent1(&M1_PWM); //电流对象
 
-PID pid_iq_M1(1.1f,120.0f,0.0f,1.0f/FOC_CURRRENT_LOOP_FREQ_HZ,0.8,1.01,-1.01); //Iq环pid
-PID pid_id_M1(1.1f,120.0f,0.0f,1.0f/FOC_CURRRENT_LOOP_FREQ_HZ,0.8,1.01,-1.01); //Id环pid
-PID pid_spd_M1(0.16f,2.55f,0.0f,1.0f/FOC_VELOCITY_LOOP_FREQ_HZ,0.8,2.5,-2.5); //速度环pid
-PID pid_loc_M1(16.0f,0.0f,0.0f,1.0f/FOC_POSITION_LOOP_FREQ_HZ,0.8,10,-10); //位置环pid
+PID pid_iq_M1(0.7f,160.0f,0.0f,1.0f/FOC_CURRRENT_LOOP_FREQ_HZ,0.8,1.01,-1.01); //Iq环pid
+PID pid_id_M1(0.7f,160.0f,0.0f,1.0f/FOC_CURRRENT_LOOP_FREQ_HZ,0.8,1.01,-1.01); //Id环pid
+PID pid_spd_M1(1.2f,100.0f,0.0f,1.0f/FOC_VELOCITY_LOOP_FREQ_HZ,0.8,2.5,-2.5); //速度环pid
+PID pid_loc_M1(130.0f,0.0f,0.0f,1.0f/FOC_POSITION_LOOP_FREQ_HZ,0.8,30,-30); //位置环pid
 LQR lqr_M1(3.5f, 0.25f,2.5,-2.5); //位置环lqr
+// FOC_Motor M1(&M1_PWM, &encoder1,&phaseCurrent1,&pid_iq_M1,&pid_id_M1, &pid_spd_M1, &pid_loc_M1,nullptr,&lqr_M1); //电机1
+FOC_Motor M1(&M1_PWM, &encoder1,&phaseCurrent1,&pid_iq_M1,&pid_id_M1, &pid_spd_M1, &pid_loc_M1,&dpid_loc_M1,&lqr_M1); //电机1
 
-FOC_Motor M1(&M1_PWM, &encoder1,&phaseCurrent1,&pid_iq_M1,&pid_id_M1, &pid_spd_M1, &pid_loc_M1,&lqr_M1); //电机1
 
 
 
@@ -46,22 +47,27 @@ void FOC_Motor::My_FOC_Motor_Init()
     HAL_TIMEx_PWMN_Start(_motor_config->htim, _motor_config->ch_hin2);
     HAL_TIMEx_PWMN_Start(_motor_config->htim, _motor_config->ch_hin3);
     __HAL_TIM_ENABLE(_motor_config->htim); // 使能定时器外设
-
+    if (_dpid_loc) SetdPid_Setup(_dpid_loc, &loc_cfg_M1);
 
 
     // _phase_current->Zero_IA_avg = 8.385f;//ZGJ
     // _phase_current->Zero_IB_avg = 8.754f;
     // _phase_current->Zero_IC_avg = 8.774f;
 
-    _phase_current->Zero_IA_avg = 8.165f;//TP
-    _phase_current->Zero_IB_avg = 8.67f;
-    _phase_current->Zero_IC_avg = 8.471f;
+    // _phase_current->Zero_IA_avg = 8.165f;//TP
+    // _phase_current->Zero_IB_avg = 8.67f;
+    // _phase_current->Zero_IC_avg = 8.471f;
+
+
+    _phase_current->Zero_IA_avg = 7.9685f;//New_ZGJ
+    _phase_current->Zero_IB_avg = 7.948f;
+    _phase_current->Zero_IC_avg = 7.996f;
 
     
-    // theta_zero = 5.30f; //电机零点角度 ZGJ
-    theta_zero = 5.25f; //电机零点角度 TP
+    // theta_zero = 5.25f; //电机零点角度 ZGJ
+    theta_zero = 4.765f; //电机零点角度 New_ZGJ
 
-    speed_lpf.init(0.6); //速度低通滤波
+    speed_lpf.init(0.5); //速度低通滤波
     speed_avg.init(5); //速度均值滤波
 
     _encoder->encoder_init(); //编码器初始化
@@ -156,6 +162,7 @@ void FOC_Motor::My_FOC_Motor_Reset()
     _pid_spd->reset(); //复位pid
     _pid_loc->reset(); //复位pid
     _lqr->reset(); //复位lqr 
+    if (_dpid_loc) _dpid_loc->reset(); //复位dpid（空指针检查）
 }
 
 
@@ -284,8 +291,10 @@ void FOC_Motor::FOC_Current_Loop()// PID电流闭环
     {
         if (wave_mode_temp == 1 || wave_mode_temp == 2)
         {
-            set_wave_mode(wave_mode_temp, FOC_CURRRENT_LOOP_FREQ_HZ, 1.0f, 0.0f);
+            // set_wave_mode(wave_mode_temp, FOC_CURRRENT_LOOP_FREQ_HZ*4, 0.6f, 0.0f);//4s一个周期
             // _target_Iq = _wave_gen.next(1);
+
+            set_wave_mode(wave_mode_temp, FOC_CURRRENT_LOOP_FREQ_HZ*1, 2.0f, 0.0f);//1s一个周期
             _target_Id = _wave_gen.next(1);
         }
         else if (wave_mode_temp == 0 && (_last_wave_mode == 1 || _last_wave_mode == 2))
@@ -329,7 +338,7 @@ void FOC_Motor::FOC_Speed_Loop(void) //PID速度环
     
     if( (work_mode == speed_loop) && (wave_mode_temp==1 ||wave_mode_temp ==2) )
     {
-        set_wave_mode(wave_mode_temp, FOC_VELOCITY_LOOP_FREQ_HZ*4, 2.0f, 0.0f);//4s一个周期
+        set_wave_mode(wave_mode_temp, FOC_VELOCITY_LOOP_FREQ_HZ*4, 6.0f, 0.0f);//4s一个周期
         _target_speed = _wave_gen.next(1);//cnt计数每次加1
     }
 
@@ -345,7 +354,7 @@ void FOC_Motor::FOC_Location_Loop() //PID位置环
 
     if(work_mode == position_loop && (wave_mode_temp == 1 || wave_mode_temp == 2))
     {
-        set_wave_mode(wave_mode_temp, FOC_POSITION_LOOP_FREQ_HZ*4, 80.0f, 0.0f);
+        set_wave_mode(wave_mode_temp, FOC_POSITION_LOOP_FREQ_HZ*2, 20.0f, 0.0f);
         _target_location2 = _wave_gen.next(1);
     }
 
@@ -359,26 +368,16 @@ void FOC_Motor::FOC_Location_Loop() //PID位置环
         return;
     }
 
-    _target_speed = _pid_loc->update(error_loc); //PID位置环控制
-
-    //以下是位置环末段加增益
-    if(_pid_loc->_ki != 0.0f || _pid_loc->_kd != 0.0f) return; //只按纯 P 控制设计
-
-    const float near_range = deg2rad(0.5f); // 末段范围 小于0.5°开始加增益
-    const float near_gain_scale = 2.0f; // 最大增益倍数
-    float weight = constraint_value(1.0f - fabsf(error_loc) / near_range, 0.0f, 1.0f);
-    float scale = 1.0f + (near_gain_scale - 1.0f) * weight;
-
-    _target_speed = constraint_value(_target_speed * scale, _pid_loc->_min, _pid_loc->_max);
-    //以上是位置环末段加增益
+    if (_dpid_loc)
+        _target_speed = _dpid_loc->update(error_loc); //分段PID优先
+    else
+        _target_speed = _pid_loc->update(error_loc); //回退普通PID
 }
 
 
 
 
-
-
-void FOC_Motor::set_wave_mode(uint8_t mode, uint16_t period_ms, float gain, float offset)
+void FOC_Motor::set_wave_mode(uint8_t mode, uint32_t period_ms, float gain, float offset)
 {
     if (mode == wave_mode_last && (work_mode == work_mode_last)) 
     {

@@ -4,7 +4,7 @@
 #include "bsp.hpp"
 
 
-#define Motor_RPM (73) //电机最大转速 实测电机最高1.21圈/s =73rpm
+#define Motor_RPM (2880) //电机最大转速 实测电机最高1.21圈/s =73rpm
 
 #define Motor_PolesNub (21) //极对数
 #define Motor_Fe (Motor_RPM*Motor_PolesNub/60) //

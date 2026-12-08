@@ -1,5 +1,6 @@
 #pragma once
 #include "pid.hpp"
+#include "SetdPid.hpp"
 #include "pid_Increment.hpp"
 #include "pll.hpp"
 #include "foc_math.hpp"
@@ -24,8 +25,9 @@ enum Work_Mode
     speed_loop = 3,//速度环模式
     position_loop = 4,//位置环模式
 
-    EncoderCalibration = 90,//编码器校准模式
-    CurrentCalibration = 91,//电流零点校准模式
+    CurrentCalibration = 90,//电流零点校准模式
+    EncoderCalibration = 91,//编码器校准模式
+    
 };
 
 enum AngleEstimatorMode
@@ -42,9 +44,10 @@ class FOC_Motor
 {
 public:
     FOC_Motor(const MotorPWM_Config *motor_config, Encoder *encoder,PhaseCurrent *phase_current,
-            PID *pid_iq ,PID *pid_id,PID *pid_spd ,PID *pid_loc,LQR *lqr)
+            PID *pid_iq ,PID *pid_id,PID *pid_spd ,PID *pid_loc,DynamicPID *dpid_loc,LQR *lqr)
             : _motor_config(motor_config), _encoder(encoder), _phase_current(phase_current),
-            _pid_iq(pid_iq), _pid_id(pid_id), _pid_spd(pid_spd),_pid_loc(pid_loc), _lqr(lqr)
+            _pid_iq(pid_iq), _pid_id(pid_id), _pid_spd(pid_spd),
+            _pid_loc(pid_loc),_dpid_loc(dpid_loc),_lqr(lqr)
             {}//构造函数
     float u_d; // d轴电压 为0最大扭矩  
     float u_q; // q轴电压 
@@ -83,7 +86,7 @@ public:
     float wave_mode = 0;   // 0=关闭, 1=方波, 2=正弦波
     uint8_t _last_wave_mode = 0; // 上一次波形模式
     uint16_t Calibration_Cnt = 0; //校准计数
-    void set_wave_mode(uint8_t mode, uint16_t period_ms, float gain, float offset = 0.0f);
+    void set_wave_mode(uint8_t mode, uint32_t period_ms, float gain, float offset = 0.0f);
 
 
     Encoder   *_encoder; //编码器
@@ -93,6 +96,7 @@ public:
     PID * _pid_iq; //电流环PID
     PID * _pid_spd; //速度环
     PID * _pid_loc; //位置环
+    DynamicPID * _dpid_loc; //动态PID位置环
     LQR * _lqr; //LQR控制式
 
     void setPwm();//设置三相电机PWM 
@@ -123,7 +127,7 @@ private:
     
     WaveGenerator _wave_gen; // 波形发生器实例
 
-    AngleEstimatorMode Angle_Mode = PLL; //LPF 低通滤波  PLL是PLL锁相环 LPF_PLL是低通滤波+PLL锁相环
+    AngleEstimatorMode Angle_Mode = LPF; //LPF 低通滤波  PLL 是PLL锁相环 LPF_PLL 是低通滤波+PLL锁相环
     float theta_m_last; //电机上一次弧度
     float theta_m_offic;//角度差
     float theta_av_speed;// 电机平均速度

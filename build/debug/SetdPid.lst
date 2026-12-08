@@ -1,0 +1,614 @@
+ARM GAS  /tmp/cc0F1yv1.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"SetdPid.cpp"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "My_Top/System/SetdPid.cpp"
+  20              		.align	1
+  21              		.syntax unified
+  22              		.thumb
+  23              		.thumb_func
+  25              	_Z41__static_initialization_and_destruction_0v:
+  26              	.LFB1494:
+   1:My_Top/System/SetdPid.cpp **** #include "SetdPid.hpp"
+   2:My_Top/System/SetdPid.cpp **** #include "bsp.hpp"
+   3:My_Top/System/SetdPid.cpp **** 
+   4:My_Top/System/SetdPid.cpp **** DynamicPID dpid_loc_M1;
+   5:My_Top/System/SetdPid.cpp **** // [0-0.3] = 40ms  
+   6:My_Top/System/SetdPid.cpp **** // [0.3-1.0] = 45ms
+   7:My_Top/System/SetdPid.cpp **** // [1.0-5.0] = 30ms
+   8:My_Top/System/SetdPid.cpp **** // [5.0-15.0] = 45ms
+   9:My_Top/System/SetdPid.cpp **** //跑满330ms
+  10:My_Top/System/SetdPid.cpp **** SetdPid_Config loc_cfg_M1 = {
+  11:My_Top/System/SetdPid.cpp ****     .kp = {110, 110, 100, 35, 35},
+  12:My_Top/System/SetdPid.cpp ****     .ki = {0, 0, 0, 0, 0},
+  13:My_Top/System/SetdPid.cpp ****     .kd = {0, 0, 0, 0, 0},
+  14:My_Top/System/SetdPid.cpp ****     .breakpoints = {0, deg2rad(0.3f), deg2rad(1.0f), deg2rad(5.0f), deg2rad(15.0f)},
+  15:My_Top/System/SetdPid.cpp ****     .dt = 1.0f / FOC_POSITION_LOOP_FREQ_HZ,
+  16:My_Top/System/SetdPid.cpp ****     .max = 30, .min = -30, .i_max = 0.8,
+  17:My_Top/System/SetdPid.cpp ****     .segments = 4
+  18:My_Top/System/SetdPid.cpp **** };
+  19:My_Top/System/SetdPid.cpp **** 
+  20:My_Top/System/SetdPid.cpp **** void SetdPid_Setup(DynamicPID *dpid, const SetdPid_Config *cfg)
+  21:My_Top/System/SetdPid.cpp **** {
+  22:My_Top/System/SetdPid.cpp ****     dpid_step_config_t step = {};
+  23:My_Top/System/SetdPid.cpp ****     step.dt    = cfg->dt;
+  24:My_Top/System/SetdPid.cpp ****     step.max   = cfg->max;
+  25:My_Top/System/SetdPid.cpp ****     step.min   = cfg->min;
+  26:My_Top/System/SetdPid.cpp ****     step.i_max = cfg->i_max;
+  27:My_Top/System/SetdPid.cpp ****     step.param_num = cfg->segments;
+  28:My_Top/System/SetdPid.cpp **** 
+  29:My_Top/System/SetdPid.cpp ****     for (int i = 0; i < cfg->segments; i++) {
+  30:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+  31:My_Top/System/SetdPid.cpp ****         step.param[i].max_error = cfg->breakpoints[i + 1];
+  32:My_Top/System/SetdPid.cpp ****         step.param[i].kp = cfg->kp[i];
+ARM GAS  /tmp/cc0F1yv1.s 			page 2
+
+
+  33:My_Top/System/SetdPid.cpp ****         step.param[i].ki = cfg->ki[i];
+  34:My_Top/System/SetdPid.cpp ****         step.param[i].kd = cfg->kd[i];
+  35:My_Top/System/SetdPid.cpp ****     }
+  36:My_Top/System/SetdPid.cpp **** 
+  37:My_Top/System/SetdPid.cpp ****     // 兜底用最后一段的参数
+  38:My_Top/System/SetdPid.cpp ****     step.default_param.kp = cfg->kp[cfg->segments - 1];
+  39:My_Top/System/SetdPid.cpp ****     step.default_param.ki = cfg->ki[cfg->segments - 1];
+  40:My_Top/System/SetdPid.cpp ****     step.default_param.kd = cfg->kd[cfg->segments - 1];
+  41:My_Top/System/SetdPid.cpp **** 
+  42:My_Top/System/SetdPid.cpp ****     dpid->init(DPID_FuncType::STEP);
+  43:My_Top/System/SetdPid.cpp ****     dpid->config_step_func(&step, NULL, true);
+  44:My_Top/System/SetdPid.cpp **** }
+  27              		.loc 1 44 1 view -0
+  28              		.cfi_startproc
+  29              		@ args = 0, pretend = 0, frame = 0
+  30              		@ frame_needed = 0, uses_anonymous_args = 0
+  31              		@ link register save eliminated.
+  32              	.LVL0:
+  33              	.LBB36:
+  34              	.LBI36:
+  35              		.file 2 "Lib/compute/pid/dynamic_pid.hpp"
+   1:Lib/compute/pid/dynamic_pid.hpp **** #pragma once
+   2:Lib/compute/pid/dynamic_pid.hpp **** 
+   3:Lib/compute/pid/dynamic_pid.hpp **** #include "ex_math.hpp"
+   4:Lib/compute/pid/dynamic_pid.hpp **** 
+   5:Lib/compute/pid/dynamic_pid.hpp **** #include "pid.hpp"
+   6:Lib/compute/pid/dynamic_pid.hpp **** 
+   7:Lib/compute/pid/dynamic_pid.hpp **** // ── 各模式最大参数组数 ──
+   8:Lib/compute/pid/dynamic_pid.hpp **** #define DPID_STEP_MAX_NUM 5   // STEP 分段 PID 最多 5 段
+   9:Lib/compute/pid/dynamic_pid.hpp **** #define DPID_SLOPE_MAX_NUM 3  // SLOPE 斜坡模式最多 3 组
+  10:Lib/compute/pid/dynamic_pid.hpp **** #define DPID_POLY_MAX_NUM 5   // POLY 多项式最多 5 阶
+  11:Lib/compute/pid/dynamic_pid.hpp **** 
+  12:Lib/compute/pid/dynamic_pid.hpp **** // PID 参数更新模式
+  13:Lib/compute/pid/dynamic_pid.hpp **** enum class DPID_FuncType : uint8_t
+  14:Lib/compute/pid/dynamic_pid.hpp **** {
+  15:Lib/compute/pid/dynamic_pid.hpp ****     COMMON, // 普通 PID（固定 kp/ki/kd）
+  16:Lib/compute/pid/dynamic_pid.hpp ****     POLY,   // 多项式拟合 kp/ki/kd = f(error)
+  17:Lib/compute/pid/dynamic_pid.hpp ****     STEP,   // 分段 PID（按区间切换 kp/ki/kd）
+  18:Lib/compute/pid/dynamic_pid.hpp ****     SLOPE   // 斜坡函数渐变（未实现）
+  19:Lib/compute/pid/dynamic_pid.hpp **** };
+  20:Lib/compute/pid/dynamic_pid.hpp **** 
+  21:Lib/compute/pid/dynamic_pid.hpp **** // PID 运行时参数（每周期由 _update_params 填入）
+  22:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  23:Lib/compute/pid/dynamic_pid.hpp **** {
+  24:Lib/compute/pid/dynamic_pid.hpp ****     float kp;
+  25:Lib/compute/pid/dynamic_pid.hpp ****     float ki;
+  26:Lib/compute/pid/dynamic_pid.hpp ****     float kd;
+  27:Lib/compute/pid/dynamic_pid.hpp ****     float dt;     // 控制周期 (s)
+  28:Lib/compute/pid/dynamic_pid.hpp ****     float max;    // 输出上限
+  29:Lib/compute/pid/dynamic_pid.hpp ****     float min;    // 输出下限
+  30:Lib/compute/pid/dynamic_pid.hpp ****     float i_max;  // 积分限幅
+  31:Lib/compute/pid/dynamic_pid.hpp ****     float kff;    // 前馈系数
+  32:Lib/compute/pid/dynamic_pid.hpp **** } dpid_param_t;
+  33:Lib/compute/pid/dynamic_pid.hpp **** 
+  34:Lib/compute/pid/dynamic_pid.hpp **** // PID 运行状态（每次 update 更新）
+  35:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  36:Lib/compute/pid/dynamic_pid.hpp **** {
+ARM GAS  /tmp/cc0F1yv1.s 			page 3
+
+
+  37:Lib/compute/pid/dynamic_pid.hpp ****     float prev_error; // 上次误差（微分用）
+  38:Lib/compute/pid/dynamic_pid.hpp ****     float error;      // 当前误差
+  39:Lib/compute/pid/dynamic_pid.hpp ****     float nudge;      // 外部微调量
+  40:Lib/compute/pid/dynamic_pid.hpp ****     float output;     // 最终输出
+  41:Lib/compute/pid/dynamic_pid.hpp ****     float P;          // 比例项
+  42:Lib/compute/pid/dynamic_pid.hpp ****     float I;          // 积分项
+  43:Lib/compute/pid/dynamic_pid.hpp ****     float D;          // 微分项
+  44:Lib/compute/pid/dynamic_pid.hpp ****     float FF;         // 前馈项
+  45:Lib/compute/pid/dynamic_pid.hpp **** } dpid_info_t;
+  46:Lib/compute/pid/dynamic_pid.hpp **** 
+  47:Lib/compute/pid/dynamic_pid.hpp **** // ── COMMON 模式：固定参数 ──
+  48:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  49:Lib/compute/pid/dynamic_pid.hpp **** {
+  50:Lib/compute/pid/dynamic_pid.hpp ****     float kp;
+  51:Lib/compute/pid/dynamic_pid.hpp ****     float ki;
+  52:Lib/compute/pid/dynamic_pid.hpp ****     float kd;
+  53:Lib/compute/pid/dynamic_pid.hpp **** } dpid_common_param_t;
+  54:Lib/compute/pid/dynamic_pid.hpp **** 
+  55:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  56:Lib/compute/pid/dynamic_pid.hpp **** {
+  57:Lib/compute/pid/dynamic_pid.hpp ****     dpid_common_param_t param;
+  58:Lib/compute/pid/dynamic_pid.hpp ****     float dt;
+  59:Lib/compute/pid/dynamic_pid.hpp ****     float max;
+  60:Lib/compute/pid/dynamic_pid.hpp ****     float min;
+  61:Lib/compute/pid/dynamic_pid.hpp ****     float i_max;
+  62:Lib/compute/pid/dynamic_pid.hpp **** } dpid_common_config_t;
+  63:Lib/compute/pid/dynamic_pid.hpp **** 
+  64:Lib/compute/pid/dynamic_pid.hpp **** // ── STEP 模式：分段参数 ──
+  65:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  66:Lib/compute/pid/dynamic_pid.hpp **** {
+  67:Lib/compute/pid/dynamic_pid.hpp ****     float min_error; // 区间下限
+  68:Lib/compute/pid/dynamic_pid.hpp ****     float max_error; // 区间上限
+  69:Lib/compute/pid/dynamic_pid.hpp ****     float kp;
+  70:Lib/compute/pid/dynamic_pid.hpp ****     float ki;
+  71:Lib/compute/pid/dynamic_pid.hpp ****     float kd;
+  72:Lib/compute/pid/dynamic_pid.hpp **** } dpid_step_param_t;
+  73:Lib/compute/pid/dynamic_pid.hpp **** 
+  74:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  75:Lib/compute/pid/dynamic_pid.hpp **** {
+  76:Lib/compute/pid/dynamic_pid.hpp ****     dpid_step_param_t default_param;  // 所有区间都不匹配时的兜底参数
+  77:Lib/compute/pid/dynamic_pid.hpp ****     dpid_step_param_t param[DPID_STEP_MAX_NUM]; // 分段参数表
+  78:Lib/compute/pid/dynamic_pid.hpp ****     int param_num = DPID_STEP_MAX_NUM; // 实际分段数
+  79:Lib/compute/pid/dynamic_pid.hpp ****     float dt;
+  80:Lib/compute/pid/dynamic_pid.hpp ****     float min;
+  81:Lib/compute/pid/dynamic_pid.hpp ****     float max;
+  82:Lib/compute/pid/dynamic_pid.hpp ****     float i_max;
+  83:Lib/compute/pid/dynamic_pid.hpp **** } dpid_step_config_t;
+  84:Lib/compute/pid/dynamic_pid.hpp **** 
+  85:Lib/compute/pid/dynamic_pid.hpp **** // ── SLOPE 模式（预留，未实现）──
+  86:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  87:Lib/compute/pid/dynamic_pid.hpp **** {
+  88:Lib/compute/pid/dynamic_pid.hpp **** 
+  89:Lib/compute/pid/dynamic_pid.hpp **** } dpid_slope_config_t;
+  90:Lib/compute/pid/dynamic_pid.hpp **** 
+  91:Lib/compute/pid/dynamic_pid.hpp **** // ── POLY 模式：多项式系数 ──
+  92:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  93:Lib/compute/pid/dynamic_pid.hpp **** {
+ARM GAS  /tmp/cc0F1yv1.s 			page 4
+
+
+  94:Lib/compute/pid/dynamic_pid.hpp ****     float coef[DPID_POLY_MAX_NUM]; // 多项式系数（低阶到高阶）
+  95:Lib/compute/pid/dynamic_pid.hpp ****     uint8_t num = DPID_POLY_MAX_NUM;
+  96:Lib/compute/pid/dynamic_pid.hpp **** } dpid_poly_coef_t;
+  97:Lib/compute/pid/dynamic_pid.hpp **** 
+  98:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
+  99:Lib/compute/pid/dynamic_pid.hpp **** {
+ 100:Lib/compute/pid/dynamic_pid.hpp ****     dpid_poly_coef_t coef_kp; // kp = f(error) 的多项式系数
+ 101:Lib/compute/pid/dynamic_pid.hpp ****     dpid_poly_coef_t coef_ki; // ki = f(error) 的多项式系数
+ 102:Lib/compute/pid/dynamic_pid.hpp ****     dpid_poly_coef_t coef_kd; // kd = f(error) 的多项式系数
+ 103:Lib/compute/pid/dynamic_pid.hpp ****     float dt;
+ 104:Lib/compute/pid/dynamic_pid.hpp ****     float min;
+ 105:Lib/compute/pid/dynamic_pid.hpp ****     float max;
+ 106:Lib/compute/pid/dynamic_pid.hpp ****     float i_max;
+ 107:Lib/compute/pid/dynamic_pid.hpp **** } dpid_poly_config_t;
+ 108:Lib/compute/pid/dynamic_pid.hpp **** 
+ 109:Lib/compute/pid/dynamic_pid.hpp **** // ── DynamicPID 类 ──
+ 110:Lib/compute/pid/dynamic_pid.hpp **** // 支持 4 种模式的动态 PID 控制器，每周期调用 update() 获取输出
+ 111:Lib/compute/pid/dynamic_pid.hpp **** class DynamicPID
+  36              		.loc 2 111 7 view .LVU1
+  37              	.LBB37:
+  38 0000 074B     		ldr	r3, .L2
+  39 0002 0022     		movs	r2, #0
+  40 0004 1A70     		strb	r2, [r3]
+  41 0006 5A60     		str	r2, [r3, #4]
+  42 0008 0122     		movs	r2, #1
+  43 000a 1A72     		strb	r2, [r3, #8]
+  44              	.LVL1:
+  45              	.LBB38:
+  46              	.LBI38:
+  83:Lib/compute/pid/dynamic_pid.hpp **** 
+  47              		.loc 2 83 3 view .LVU2
+  48              	.LBB39:
+  49 000c 0522     		movs	r2, #5
+  50 000e C3F8A020 		str	r2, [r3, #160]
+  51              	.LVL2:
+  83:Lib/compute/pid/dynamic_pid.hpp **** 
+  52              		.loc 2 83 3 is_stmt 0 view .LVU3
+  53              	.LBE39:
+  54              	.LBE38:
+  55              	.LBB40:
+  56              	.LBI40:
+ 107:Lib/compute/pid/dynamic_pid.hpp **** 
+  57              		.loc 2 107 3 is_stmt 1 view .LVU4
+  58              	.LBB41:
+  59              	.LBI41:
+  96:Lib/compute/pid/dynamic_pid.hpp **** 
+  60              		.loc 2 96 3 view .LVU5
+  61              	.LBB42:
+  62 0012 83F8CC20 		strb	r2, [r3, #204]
+  63              	.LVL3:
+  96:Lib/compute/pid/dynamic_pid.hpp **** 
+  64              		.loc 2 96 3 is_stmt 0 view .LVU6
+  65              	.LBE42:
+  66              	.LBE41:
+  67              	.LBB43:
+  68              	.LBI43:
+  96:Lib/compute/pid/dynamic_pid.hpp **** 
+ARM GAS  /tmp/cc0F1yv1.s 			page 5
+
+
+  69              		.loc 2 96 3 is_stmt 1 view .LVU7
+  70              	.LBB44:
+  71 0016 83F8E420 		strb	r2, [r3, #228]
+  72              	.LVL4:
+  96:Lib/compute/pid/dynamic_pid.hpp **** 
+  73              		.loc 2 96 3 is_stmt 0 view .LVU8
+  74              	.LBE44:
+  75              	.LBE43:
+  76              	.LBB45:
+  77              	.LBI45:
+  96:Lib/compute/pid/dynamic_pid.hpp **** 
+  78              		.loc 2 96 3 is_stmt 1 view .LVU9
+  79              	.LBB46:
+  80 001a 83F8FC20 		strb	r2, [r3, #252]
+  81              	.LVL5:
+  96:Lib/compute/pid/dynamic_pid.hpp **** 
+  82              		.loc 2 96 3 is_stmt 0 view .LVU10
+  83              	.LBE46:
+  84              	.LBE45:
+  85              	.LBE40:
+  86              	.LBE37:
+  87              	.LBE36:
+  88              		.loc 1 44 1 view .LVU11
+  89 001e 7047     		bx	lr
+  90              	.L3:
+  91              		.align	2
+  92              	.L2:
+  93 0020 00000000 		.word	.LANCHOR0
+  94              		.cfi_endproc
+  95              	.LFE1494:
+  97              		.align	1
+  98              		.global	_Z13SetdPid_SetupP10DynamicPIDPK14SetdPid_Config
+  99              		.syntax unified
+ 100              		.thumb
+ 101              		.thumb_func
+ 103              	_Z13SetdPid_SetupP10DynamicPIDPK14SetdPid_Config:
+ 104              	.LVL6:
+ 105              	.LFB1343:
+  21:My_Top/System/SetdPid.cpp ****     dpid_step_config_t step = {};
+ 106              		.loc 1 21 1 is_stmt 1 view -0
+ 107              		.cfi_startproc
+ 108              		@ args = 0, pretend = 0, frame = 144
+ 109              		@ frame_needed = 0, uses_anonymous_args = 0
+  21:My_Top/System/SetdPid.cpp ****     dpid_step_config_t step = {};
+ 110              		.loc 1 21 1 is_stmt 0 view .LVU13
+ 111 0024 30B5     		push	{r4, r5, lr}
+ 112              		.cfi_def_cfa_offset 12
+ 113              		.cfi_offset 4, -12
+ 114              		.cfi_offset 5, -8
+ 115              		.cfi_offset 14, -4
+ 116 0026 A5B0     		sub	sp, sp, #148
+ 117              		.cfi_def_cfa_offset 160
+ 118 0028 0546     		mov	r5, r0
+ 119 002a 0C46     		mov	r4, r1
+  22:My_Top/System/SetdPid.cpp ****     step.dt    = cfg->dt;
+ 120              		.loc 1 22 5 is_stmt 1 view .LVU14
+  22:My_Top/System/SetdPid.cpp ****     step.dt    = cfg->dt;
+ARM GAS  /tmp/cc0F1yv1.s 			page 6
+
+
+ 121              		.loc 1 22 24 is_stmt 0 view .LVU15
+ 122 002c 8C22     		movs	r2, #140
+ 123 002e 0021     		movs	r1, #0
+ 124              	.LVL7:
+  22:My_Top/System/SetdPid.cpp ****     step.dt    = cfg->dt;
+ 125              		.loc 1 22 24 view .LVU16
+ 126 0030 01A8     		add	r0, sp, #4
+ 127              	.LVL8:
+  22:My_Top/System/SetdPid.cpp ****     step.dt    = cfg->dt;
+ 128              		.loc 1 22 24 view .LVU17
+ 129 0032 FFF7FEFF 		bl	memset
+ 130              	.LVL9:
+ 131 0036 0523     		movs	r3, #5
+ 132 0038 1F93     		str	r3, [sp, #124]
+  23:My_Top/System/SetdPid.cpp ****     step.max   = cfg->max;
+ 133              		.loc 1 23 5 is_stmt 1 view .LVU18
+  23:My_Top/System/SetdPid.cpp ****     step.max   = cfg->max;
+ 134              		.loc 1 23 23 is_stmt 0 view .LVU19
+ 135 003a 636D     		ldr	r3, [r4, #84]	@ float
+  23:My_Top/System/SetdPid.cpp ****     step.max   = cfg->max;
+ 136              		.loc 1 23 16 view .LVU20
+ 137 003c 2093     		str	r3, [sp, #128]	@ float
+  24:My_Top/System/SetdPid.cpp ****     step.min   = cfg->min;
+ 138              		.loc 1 24 5 is_stmt 1 view .LVU21
+  24:My_Top/System/SetdPid.cpp ****     step.min   = cfg->min;
+ 139              		.loc 1 24 23 is_stmt 0 view .LVU22
+ 140 003e A36D     		ldr	r3, [r4, #88]	@ float
+  24:My_Top/System/SetdPid.cpp ****     step.min   = cfg->min;
+ 141              		.loc 1 24 16 view .LVU23
+ 142 0040 2293     		str	r3, [sp, #136]	@ float
+  25:My_Top/System/SetdPid.cpp ****     step.i_max = cfg->i_max;
+ 143              		.loc 1 25 5 is_stmt 1 view .LVU24
+  25:My_Top/System/SetdPid.cpp ****     step.i_max = cfg->i_max;
+ 144              		.loc 1 25 23 is_stmt 0 view .LVU25
+ 145 0042 E36D     		ldr	r3, [r4, #92]	@ float
+  25:My_Top/System/SetdPid.cpp ****     step.i_max = cfg->i_max;
+ 146              		.loc 1 25 16 view .LVU26
+ 147 0044 2193     		str	r3, [sp, #132]	@ float
+  26:My_Top/System/SetdPid.cpp ****     step.param_num = cfg->segments;
+ 148              		.loc 1 26 5 is_stmt 1 view .LVU27
+  26:My_Top/System/SetdPid.cpp ****     step.param_num = cfg->segments;
+ 149              		.loc 1 26 23 is_stmt 0 view .LVU28
+ 150 0046 236E     		ldr	r3, [r4, #96]	@ float
+  26:My_Top/System/SetdPid.cpp ****     step.param_num = cfg->segments;
+ 151              		.loc 1 26 16 view .LVU29
+ 152 0048 2393     		str	r3, [sp, #140]	@ float
+  27:My_Top/System/SetdPid.cpp **** 
+ 153              		.loc 1 27 5 is_stmt 1 view .LVU30
+  27:My_Top/System/SetdPid.cpp **** 
+ 154              		.loc 1 27 27 is_stmt 0 view .LVU31
+ 155 004a 94F86430 		ldrb	r3, [r4, #100]	@ zero_extendqisi2
+  27:My_Top/System/SetdPid.cpp **** 
+ 156              		.loc 1 27 20 view .LVU32
+ 157 004e 1F93     		str	r3, [sp, #124]
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 158              		.loc 1 29 5 is_stmt 1 view .LVU33
+ 159              	.LVL10:
+ARM GAS  /tmp/cc0F1yv1.s 			page 7
+
+
+ 160              	.LBB47:
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 161              		.loc 1 29 14 is_stmt 0 view .LVU34
+ 162 0050 0023     		movs	r3, #0
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 163              		.loc 1 29 5 view .LVU35
+ 164 0052 29E0     		b	.L5
+ 165              	.LVL11:
+ 166              	.L6:
+  30:My_Top/System/SetdPid.cpp ****         step.param[i].max_error = cfg->breakpoints[i + 1];
+ 167              		.loc 1 30 9 is_stmt 1 view .LVU36
+  30:My_Top/System/SetdPid.cpp ****         step.param[i].max_error = cfg->breakpoints[i + 1];
+ 168              		.loc 1 30 53 is_stmt 0 view .LVU37
+ 169 0054 03F10E02 		add	r2, r3, #14
+ 170 0058 04EB8202 		add	r2, r4, r2, lsl #2
+ 171 005c 5168     		ldr	r1, [r2, #4]	@ float
+  30:My_Top/System/SetdPid.cpp ****         step.param[i].max_error = cfg->breakpoints[i + 1];
+ 172              		.loc 1 30 33 view .LVU38
+ 173 005e 03EB8302 		add	r2, r3, r3, lsl #2
+ 174 0062 24A8     		add	r0, sp, #144
+ 175 0064 00EB8202 		add	r2, r0, r2, lsl #2
+ 176 0068 42F8781C 		str	r1, [r2, #-120]	@ float
+  31:My_Top/System/SetdPid.cpp ****         step.param[i].kp = cfg->kp[i];
+ 177              		.loc 1 31 9 is_stmt 1 view .LVU39
+  31:My_Top/System/SetdPid.cpp ****         step.param[i].kp = cfg->kp[i];
+ 178              		.loc 1 31 57 is_stmt 0 view .LVU40
+ 179 006c 03F10F01 		add	r1, r3, #15
+ 180 0070 04EB8101 		add	r1, r4, r1, lsl #2
+ 181 0074 4968     		ldr	r1, [r1, #4]	@ float
+  31:My_Top/System/SetdPid.cpp ****         step.param[i].kp = cfg->kp[i];
+ 182              		.loc 1 31 33 view .LVU41
+ 183 0076 42F8741C 		str	r1, [r2, #-116]	@ float
+  32:My_Top/System/SetdPid.cpp ****         step.param[i].ki = cfg->ki[i];
+ 184              		.loc 1 32 9 is_stmt 1 view .LVU42
+  32:My_Top/System/SetdPid.cpp ****         step.param[i].ki = cfg->ki[i];
+ 185              		.loc 1 32 37 is_stmt 0 view .LVU43
+ 186 007a 04EB8301 		add	r1, r4, r3, lsl #2
+ 187 007e 0968     		ldr	r1, [r1]	@ float
+  32:My_Top/System/SetdPid.cpp ****         step.param[i].ki = cfg->ki[i];
+ 188              		.loc 1 32 26 view .LVU44
+ 189 0080 42F8701C 		str	r1, [r2, #-112]	@ float
+  33:My_Top/System/SetdPid.cpp ****         step.param[i].kd = cfg->kd[i];
+ 190              		.loc 1 33 9 is_stmt 1 view .LVU45
+  33:My_Top/System/SetdPid.cpp ****         step.param[i].kd = cfg->kd[i];
+ 191              		.loc 1 33 37 is_stmt 0 view .LVU46
+ 192 0084 191D     		adds	r1, r3, #4
+ 193 0086 04EB8101 		add	r1, r4, r1, lsl #2
+ 194 008a 4968     		ldr	r1, [r1, #4]	@ float
+  33:My_Top/System/SetdPid.cpp ****         step.param[i].kd = cfg->kd[i];
+ 195              		.loc 1 33 26 view .LVU47
+ 196 008c 42F86C1C 		str	r1, [r2, #-108]	@ float
+  34:My_Top/System/SetdPid.cpp ****     }
+ 197              		.loc 1 34 9 is_stmt 1 view .LVU48
+  34:My_Top/System/SetdPid.cpp ****     }
+ 198              		.loc 1 34 37 is_stmt 0 view .LVU49
+ 199 0090 03F10A02 		add	r2, r3, #10
+ 200 0094 04EB8202 		add	r2, r4, r2, lsl #2
+ARM GAS  /tmp/cc0F1yv1.s 			page 8
+
+
+ 201 0098 1168     		ldr	r1, [r2]	@ float
+  34:My_Top/System/SetdPid.cpp ****     }
+ 202              		.loc 1 34 26 view .LVU50
+ 203 009a 03EB8302 		add	r2, r3, r3, lsl #2
+ 204 009e 00EB8202 		add	r2, r0, r2, lsl #2
+ 205 00a2 42F8681C 		str	r1, [r2, #-104]	@ float
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 206              		.loc 1 29 5 is_stmt 1 discriminator 3 view .LVU51
+ 207              	.LVL12:
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 208              		.loc 1 29 5 is_stmt 0 discriminator 3 view .LVU52
+ 209 00a6 0133     		adds	r3, r3, #1
+ 210              	.LVL13:
+ 211              	.L5:
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 212              		.loc 1 29 23 is_stmt 1 discriminator 1 view .LVU53
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 213              		.loc 1 29 30 is_stmt 0 discriminator 1 view .LVU54
+ 214 00a8 94F86420 		ldrb	r2, [r4, #100]	@ zero_extendqisi2
+  29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
+ 215              		.loc 1 29 23 discriminator 1 view .LVU55
+ 216 00ac 9A42     		cmp	r2, r3
+ 217 00ae D1DC     		bgt	.L6
+ 218              	.LBE47:
+  38:My_Top/System/SetdPid.cpp ****     step.default_param.ki = cfg->ki[cfg->segments - 1];
+ 219              		.loc 1 38 5 is_stmt 1 view .LVU56
+  38:My_Top/System/SetdPid.cpp ****     step.default_param.ki = cfg->ki[cfg->segments - 1];
+ 220              		.loc 1 38 51 is_stmt 0 view .LVU57
+ 221 00b0 531E     		subs	r3, r2, #1
+ 222              	.LVL14:
+  38:My_Top/System/SetdPid.cpp ****     step.default_param.ki = cfg->ki[cfg->segments - 1];
+ 223              		.loc 1 38 54 view .LVU58
+ 224 00b2 04EB8303 		add	r3, r4, r3, lsl #2
+ 225 00b6 1B68     		ldr	r3, [r3]	@ float
+  38:My_Top/System/SetdPid.cpp ****     step.default_param.ki = cfg->ki[cfg->segments - 1];
+ 226              		.loc 1 38 27 view .LVU59
+ 227 00b8 0393     		str	r3, [sp, #12]	@ float
+  39:My_Top/System/SetdPid.cpp ****     step.default_param.kd = cfg->kd[cfg->segments - 1];
+ 228              		.loc 1 39 5 is_stmt 1 view .LVU60
+  39:My_Top/System/SetdPid.cpp ****     step.default_param.kd = cfg->kd[cfg->segments - 1];
+ 229              		.loc 1 39 54 is_stmt 0 view .LVU61
+ 230 00ba D31C     		adds	r3, r2, #3
+ 231 00bc 04EB8303 		add	r3, r4, r3, lsl #2
+ 232 00c0 5B68     		ldr	r3, [r3, #4]	@ float
+  39:My_Top/System/SetdPid.cpp ****     step.default_param.kd = cfg->kd[cfg->segments - 1];
+ 233              		.loc 1 39 27 view .LVU62
+ 234 00c2 0493     		str	r3, [sp, #16]	@ float
+  40:My_Top/System/SetdPid.cpp **** 
+ 235              		.loc 1 40 5 is_stmt 1 view .LVU63
+  40:My_Top/System/SetdPid.cpp **** 
+ 236              		.loc 1 40 54 is_stmt 0 view .LVU64
+ 237 00c4 0932     		adds	r2, r2, #9
+ 238 00c6 04EB8204 		add	r4, r4, r2, lsl #2
+ 239              	.LVL15:
+  40:My_Top/System/SetdPid.cpp **** 
+ 240              		.loc 1 40 54 view .LVU65
+ 241 00ca 2368     		ldr	r3, [r4]	@ float
+ARM GAS  /tmp/cc0F1yv1.s 			page 9
+
+
+  40:My_Top/System/SetdPid.cpp **** 
+ 242              		.loc 1 40 27 view .LVU66
+ 243 00cc 0593     		str	r3, [sp, #20]	@ float
+  42:My_Top/System/SetdPid.cpp ****     dpid->config_step_func(&step, NULL, true);
+ 244              		.loc 1 42 5 is_stmt 1 view .LVU67
+  42:My_Top/System/SetdPid.cpp ****     dpid->config_step_func(&step, NULL, true);
+ 245              		.loc 1 42 15 is_stmt 0 view .LVU68
+ 246 00ce 0221     		movs	r1, #2
+ 247 00d0 2846     		mov	r0, r5
+ 248 00d2 FFF7FEFF 		bl	_ZN10DynamicPID4initE13DPID_FuncType
+ 249              	.LVL16:
+  43:My_Top/System/SetdPid.cpp **** }
+ 250              		.loc 1 43 5 is_stmt 1 view .LVU69
+  43:My_Top/System/SetdPid.cpp **** }
+ 251              		.loc 1 43 27 is_stmt 0 view .LVU70
+ 252 00d6 0123     		movs	r3, #1
+ 253 00d8 0022     		movs	r2, #0
+ 254 00da 01A9     		add	r1, sp, #4
+ 255 00dc 2846     		mov	r0, r5
+ 256 00de FFF7FEFF 		bl	_ZN10DynamicPID16config_step_funcEPK18dpid_step_config_tPfb
+ 257              	.LVL17:
+ 258              		.loc 1 44 1 view .LVU71
+ 259 00e2 25B0     		add	sp, sp, #148
+ 260              		.cfi_def_cfa_offset 12
+ 261              		@ sp needed
+ 262 00e4 30BD     		pop	{r4, r5, pc}
+ 263              		.loc 1 44 1 view .LVU72
+ 264              		.cfi_endproc
+ 265              	.LFE1343:
+ 267              		.align	1
+ 268              		.syntax unified
+ 269              		.thumb
+ 270              		.thumb_func
+ 272              	_GLOBAL__sub_I_dpid_loc_M1:
+ 273              	.LFB1495:
+ 274              		.loc 1 44 1 is_stmt 1 view -0
+ 275              		.cfi_startproc
+ 276              		@ args = 0, pretend = 0, frame = 0
+ 277              		@ frame_needed = 0, uses_anonymous_args = 0
+ 278 00e6 08B5     		push	{r3, lr}
+ 279              		.cfi_def_cfa_offset 8
+ 280              		.cfi_offset 3, -8
+ 281              		.cfi_offset 14, -4
+ 282              		.loc 1 44 1 is_stmt 0 view .LVU74
+ 283 00e8 FFF78AFF 		bl	_Z41__static_initialization_and_destruction_0v
+ 284              	.LVL18:
+ 285 00ec 08BD     		pop	{r3, pc}
+ 286              		.cfi_endproc
+ 287              	.LFE1495:
+ 289              		.section	.init_array,"aw",%init_array
+ 290              		.align	2
+ 291 0000 00000000 		.word	_GLOBAL__sub_I_dpid_loc_M1(target1)
+ 292              		.global	loc_cfg_M1
+ 293              		.global	dpid_loc_M1
+ 294              		.data
+ 295              		.align	2
+ 298              	loc_cfg_M1:
+ARM GAS  /tmp/cc0F1yv1.s 			page 10
+
+
+ 299 0000 0000DC42 		.word	1121714176
+ 300 0004 0000DC42 		.word	1121714176
+ 301 0008 0000C842 		.word	1120403456
+ 302 000c 00000C42 		.word	1108082688
+ 303 0010 00000C42 		.word	1108082688
+ 304 0014 00000000 		.word	0
+ 305 0018 00000000 		.word	0
+ 306 001c 00000000 		.word	0
+ 307 0020 00000000 		.word	0
+ 308 0024 00000000 		.word	0
+ 309 0028 00000000 		.word	0
+ 310 002c 00000000 		.word	0
+ 311 0030 00000000 		.word	0
+ 312 0034 00000000 		.word	0
+ 313 0038 00000000 		.word	0
+ 314 003c 00000000 		.word	0
+ 315 0040 A792AB3B 		.word	1001099943
+ 316 0044 35FA8E3C 		.word	1016003125
+ 317 0048 C2B8B23D 		.word	1035122882
+ 318 004c 920A863E 		.word	1048971922
+ 319 0050 00000000 		.space	4
+ 320 0054 6F12833A 		.word	981668463
+ 321 0058 0000F041 		.word	1106247680
+ 322 005c 0000F0C1 		.word	-1041235968
+ 323 0060 CDCC4C3F 		.word	1061997773
+ 324 0064 04       		.byte	4
+ 325 0065 000000   		.space	3
+ 326              		.bss
+ 327              		.align	2
+ 328              		.set	.LANCHOR0,. + 0
+ 331              	dpid_loc_M1:
+ 332 0000 00000000 		.space	336
+ 332      00000000 
+ 332      00000000 
+ 332      00000000 
+ 332      00000000 
+ 333              		.text
+ 334              	.Letext0:
+ 335              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 336              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 337              		.file 5 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+ 338              		.file 6 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
+ 339              		.file 7 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
+ 340              		.file 8 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
+ 341              		.file 9 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
+ 342              		.file 10 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
+ 343              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
+ 344              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
+ 345              		.file 13 "My_Top/System/SetdPid.hpp"
+ 346              		.file 14 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
+ARM GAS  /tmp/cc0F1yv1.s 			page 11
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 SetdPid.cpp
+     /tmp/cc0F1yv1.s:20     .text:00000000 $t
+     /tmp/cc0F1yv1.s:25     .text:00000000 _Z41__static_initialization_and_destruction_0v
+     /tmp/cc0F1yv1.s:93     .text:00000020 $d
+     /tmp/cc0F1yv1.s:97     .text:00000024 $t
+     /tmp/cc0F1yv1.s:103    .text:00000024 _Z13SetdPid_SetupP10DynamicPIDPK14SetdPid_Config
+     /tmp/cc0F1yv1.s:272    .text:000000e6 _GLOBAL__sub_I_dpid_loc_M1
+     /tmp/cc0F1yv1.s:290    .init_array:00000000 $d
+     /tmp/cc0F1yv1.s:298    .data:00000000 loc_cfg_M1
+     /tmp/cc0F1yv1.s:331    .bss:00000000 dpid_loc_M1
+     /tmp/cc0F1yv1.s:295    .data:00000000 $d
+     /tmp/cc0F1yv1.s:327    .bss:00000000 $d
+
+UNDEFINED SYMBOLS
+memset
+_ZN10DynamicPID4initE13DPID_FuncType
+_ZN10DynamicPID16config_step_funcEPK18dpid_step_config_tPfb

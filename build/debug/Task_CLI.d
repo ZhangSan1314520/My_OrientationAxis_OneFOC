@@ -53,7 +53,8 @@ build/debug/Task_CLI.o: My_Top/Task/Task_CLI.cpp My_Top/System/My_CLI.hpp \
  Lib/serial/printf.h My_Top/System/bsp.hpp Core/Inc/tim.h Core/Inc/gpio.h \
  Core/Inc/i2c.h Core/Inc/adc.h Core/Inc/dac.h Lib/compute/ex_math.hpp \
  Lib/compute/fast_sin.h My_Top/Motor_Control/FocMotor_ClosedLoop.hpp \
- Lib/compute/pid/pid.hpp Lib/compute/pid/pid_Increment.hpp \
+ Lib/compute/pid/pid.hpp My_Top/System/SetdPid.hpp \
+ Lib/compute/pid/dynamic_pid.hpp Lib/compute/pid/pid_Increment.hpp \
  Lib/compute/pid/pll.hpp Lib/compute/pid/foc_math.hpp \
  Lib/compute/pid/LQR.hpp My_Top/System/current_read.hpp \
  My_Top/System/encoder.hpp Lib/compute/wave/wave_generator.hpp \
@@ -126,6 +127,8 @@ Lib/compute/ex_math.hpp:
 Lib/compute/fast_sin.h:
 My_Top/Motor_Control/FocMotor_ClosedLoop.hpp:
 Lib/compute/pid/pid.hpp:
+My_Top/System/SetdPid.hpp:
+Lib/compute/pid/dynamic_pid.hpp:
 Lib/compute/pid/pid_Increment.hpp:
 Lib/compute/pid/pll.hpp:
 Lib/compute/pid/foc_math.hpp:

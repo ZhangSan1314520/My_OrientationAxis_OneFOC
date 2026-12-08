@@ -105,7 +105,7 @@ void Task_Test(void *argument)
         
         M1.laji++;
         test_laji2();
-        printf("2:laji:%d %d\r\n", M1.laji);
+        // printf("2:laji:%d\r\n", M1.laji);
         vTaskDelay(pdMS_TO_TICKS(1000));
 
     }

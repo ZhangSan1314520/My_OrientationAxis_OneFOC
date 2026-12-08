@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc3m2Rcm.s 			page 1
+ARM GAS  /tmp/ccDsUffS.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
   26:My_Top/MC/My_Vofa.hpp **** struct vofa_param_t {            // 单个参数
   27:My_Top/MC/My_Vofa.hpp ****     char  name[VOFA_NAME_LEN];
   28:My_Top/MC/My_Vofa.hpp ****     float value;
-ARM GAS  /tmp/cc3m2Rcm.s 			page 2
+ARM GAS  /tmp/ccDsUffS.s 			page 2
 
 
   29:My_Top/MC/My_Vofa.hpp ****     bool  valid; //是否赋值
@@ -118,7 +118,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
   35              		.loc 2 78 11 is_stmt 0 view .LVU1
   36 0000 70B5     		push	{r4, r5, r6, lr}
   37              		.cfi_def_cfa_offset 16
-ARM GAS  /tmp/cc3m2Rcm.s 			page 3
+ARM GAS  /tmp/ccDsUffS.s 			page 3
 
 
   38              		.cfi_offset 4, -16
@@ -178,7 +178,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
   90              		.loc 2 80 67 discriminator 1 view .LVU15
   91 0042 002B     		cmp	r3, #0
   92 0044 E5D0     		beq	.L3
-ARM GAS  /tmp/cc3m2Rcm.s 			page 4
+ARM GAS  /tmp/ccDsUffS.s 			page 4
 
 
   81:My_Top/MC/My_Vofa.hpp ****                 return params[i].value;
@@ -238,7 +238,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  144 0004 0D46     		mov	r5, r1
  145 0006 1746     		mov	r7, r2
  146 0008 9A46     		mov	r10, r3
-ARM GAS  /tmp/cc3m2Rcm.s 			page 5
+ARM GAS  /tmp/ccDsUffS.s 			page 5
 
 
  147 000a 9DF828B0 		ldrb	fp, [sp, #40]	@ zero_extendqisi2
@@ -298,7 +298,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  194              		.loc 2 92 21 is_stmt 1 view .LVU39
  195              		.loc 2 92 44 is_stmt 0 view .LVU40
  196 0048 04EBC404 		add	r4, r4, r4, lsl #3
-ARM GAS  /tmp/cc3m2Rcm.s 			page 6
+ARM GAS  /tmp/ccDsUffS.s 			page 6
 
 
  197              	.LVL15:
@@ -358,7 +358,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
   95:My_Top/MC/My_Vofa.hpp ****             }
   96:My_Top/MC/My_Vofa.hpp ****         }
   97:My_Top/MC/My_Vofa.hpp ****     }
-ARM GAS  /tmp/cc3m2Rcm.s 			page 7
+ARM GAS  /tmp/ccDsUffS.s 			page 7
 
 
  239              		.loc 2 97 5 view .LVU55
@@ -418,7 +418,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  288 0012 A342     		cmp	r3, r4
  289 0014 12D9     		bls	.L23
  105:My_Top/MC/My_Vofa.hpp ****             if (strncmp(params[i].name, name, VOFA_NAME_LEN) == 0) return &params[i]; //比较当�
-ARM GAS  /tmp/cc3m2Rcm.s 			page 8
+ARM GAS  /tmp/ccDsUffS.s 			page 8
 
 
  290              		.loc 2 105 13 is_stmt 1 view .LVU67
@@ -478,7 +478,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  334              	.LVL28:
  109:My_Top/MC/My_Vofa.hpp ****         return &params[param_cnt++];  // 返回新槽地址
  335              		.loc 2 109 9 is_stmt 1 view .LVU79
-ARM GAS  /tmp/cc3m2Rcm.s 			page 9
+ARM GAS  /tmp/ccDsUffS.s 			page 9
 
 
  109:My_Top/MC/My_Vofa.hpp ****         return &params[param_cnt++];  // 返回新槽地址
@@ -538,7 +538,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  383              		.cfi_offset 6, -8
  384              		.cfi_offset 14, -4
  385 0002 8CB0     		sub	sp, sp, #48
-ARM GAS  /tmp/cc3m2Rcm.s 			page 10
+ARM GAS  /tmp/ccDsUffS.s 			page 10
 
 
  386              		.cfi_def_cfa_offset 64
@@ -598,7 +598,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  427              		.loc 2 62 42 discriminator 1 view .LVU101
  428 002c 6A44     		add	r2, sp, r2
  429 002e 02F81C0C 		strb	r0, [r2, #-28]
-ARM GAS  /tmp/cc3m2Rcm.s 			page 11
+ARM GAS  /tmp/ccDsUffS.s 			page 11
 
 
  430              	.LVL36:
@@ -658,7 +658,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  472              	.LVL41:
  473              	.L25:
   59:My_Top/MC/My_Vofa.hpp ****             char c = (char)rx_buf[i];
-ARM GAS  /tmp/cc3m2Rcm.s 			page 12
+ARM GAS  /tmp/ccDsUffS.s 			page 12
 
 
  474              		.loc 2 59 32 is_stmt 1 discriminator 1 view .LVU114
@@ -718,7 +718,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  514              		.loc 2 66 29 view .LVU128
  515 007e 0DEB0301 		add	r1, sp, r3
  516              	.LVL46:
-ARM GAS  /tmp/cc3m2Rcm.s 			page 13
+ARM GAS  /tmp/ccDsUffS.s 			page 13
 
 
   66:My_Top/MC/My_Vofa.hpp ****                     vofa_param_t *p = _find(name);       // 查表  p 指向 params
@@ -778,7 +778,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
   70:My_Top/MC/My_Vofa.hpp ****                 } else if (vi < 15) val[vi++] = c;        // 存值
  558              		.loc 2 70 21 is_stmt 1 view .LVU142
  559              	.LVL52:
-ARM GAS  /tmp/cc3m2Rcm.s 			page 14
+ARM GAS  /tmp/ccDsUffS.s 			page 14
 
 
   70:My_Top/MC/My_Vofa.hpp ****                 } else if (vi < 15) val[vi++] = c;        // 存值
@@ -817,7 +817,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  588              		.thumb_func
  590              	_Z14vofa_sync_lastP9Vafa_data:
  591              	.LVL54:
- 592              	.LFB1378:
+ 592              	.LFB1397:
    1:My_Top/Task/Task_Vofa.cpp **** 
    2:My_Top/Task/Task_Vofa.cpp **** #include "FreeRTOS.h"
    3:My_Top/Task/Task_Vofa.cpp **** #include "task.h"
@@ -838,7 +838,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
   18:My_Top/Task/Task_Vofa.cpp **** 
   19:My_Top/Task/Task_Vofa.cpp **** /* 同步 last_val = val，用于初始化或写入后 */
   20:My_Top/Task/Task_Vofa.cpp **** void vofa_sync_last(Vafa_data *d)
-ARM GAS  /tmp/cc3m2Rcm.s 			page 15
+ARM GAS  /tmp/ccDsUffS.s 			page 15
 
 
   21:My_Top/Task/Task_Vofa.cpp **** {
@@ -896,9 +896,9 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  633              		.loc 1 27 1 view .LVU163
  634 0026 7047     		bx	lr
  635              		.cfi_endproc
- 636              	.LFE1378:
+ 636              	.LFE1397:
  638              		.align	1
-ARM GAS  /tmp/cc3m2Rcm.s 			page 16
+ARM GAS  /tmp/ccDsUffS.s 			page 16
 
 
  639              		.global	_Z14vofa_data_initv
@@ -906,7 +906,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  641              		.thumb
  642              		.thumb_func
  644              	_Z14vofa_data_initv:
- 645              	.LFB1379:
+ 645              	.LFB1398:
   28:My_Top/Task/Task_Vofa.cpp **** 
   29:My_Top/Task/Task_Vofa.cpp **** const char *IA_Names[] = {"iq_p", "iq_i", "id_p", "id_i"};
   30:My_Top/Task/Task_Vofa.cpp **** const char *Speed_Names[] = {"speed_p", "speed_i", "speed_d"};
@@ -958,7 +958,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  675              		.loc 1 46 5 is_stmt 1 view .LVU171
  676              		.loc 1 46 23 is_stmt 0 view .LVU172
  677 0040 84F83C23 		strb	r2, [r4, #828]
-ARM GAS  /tmp/cc3m2Rcm.s 			page 17
+ARM GAS  /tmp/ccDsUffS.s 			page 17
 
 
   47:My_Top/Task/Task_Vofa.cpp ****     Vafa_Button.len = sizeof(Button_Names) / sizeof(Button_Names[0]);
@@ -1018,7 +1018,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  725              		.loc 1 53 5 is_stmt 1 view .LVU183
  726              		.loc 1 53 25 is_stmt 0 view .LVU184
  727 00a8 04F58A67 		add	r7, r4, #1104
-ARM GAS  /tmp/cc3m2Rcm.s 			page 18
+ARM GAS  /tmp/ccDsUffS.s 			page 18
 
 
  728 00ac 94F85034 		ldrb	r3, [r4, #1104]	@ zero_extendqisi2
@@ -1073,12 +1073,12 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  770 00ec 00000000 		.word	.LANCHOR1
  771 00f0 00000000 		.word	vofa1
  772              		.cfi_endproc
- 773              	.LFE1379:
+ 773              	.LFE1398:
  775              		.section	.rodata.str1.4,"aMS",%progbits,1
  776              		.align	2
  777              	.LC0:
  778 0000 776F726B 		.ascii	"work_mode\000"
-ARM GAS  /tmp/cc3m2Rcm.s 			page 19
+ARM GAS  /tmp/ccDsUffS.s 			page 19
 
 
  778      5F6D6F64 
@@ -1091,7 +1091,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  784              		.thumb_func
  786              	_Z16vofa_update_modeP9Work_ModeS_P9FOC_Motor:
  787              	.LVL68:
- 788              	.LFB1380:
+ 788              	.LFB1399:
   61:My_Top/Task/Task_Vofa.cpp **** 
   62:My_Top/Task/Task_Vofa.cpp **** /* 模式切换专用函数 */
   63:My_Top/Task/Task_Vofa.cpp **** void vofa_update_mode(Work_Mode *target, Work_Mode default_val , FOC_Motor* motor) // 只在值变�
@@ -1138,7 +1138,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  823              		.loc 1 69 5 is_stmt 1 view .LVU206
  824              		.loc 1 69 18 is_stmt 0 view .LVU207
  825 0118 0E4A     		ldr	r2, .L46+8
-ARM GAS  /tmp/cc3m2Rcm.s 			page 20
+ARM GAS  /tmp/ccDsUffS.s 			page 20
 
 
  826 011a 92F86425 		ldrb	r2, [r2, #1380]	@ zero_extendqisi2
@@ -1165,16 +1165,16 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  841 012c 0023     		movs	r3, #0
  842              	.LVL73:
  843              		.loc 1 75 33 view .LVU216
- 844 012e C4F89830 		str	r3, [r4, #152]	@ float
+ 844 012e C4F89C30 		str	r3, [r4, #156]	@ float
  845              	.LVL74:
   76:My_Top/Task/Task_Vofa.cpp ****             motor->motor_duty_b = 0.0f;
  846              		.loc 1 76 13 is_stmt 1 view .LVU217
  847              		.loc 1 76 33 is_stmt 0 view .LVU218
- 848 0132 C4F89C30 		str	r3, [r4, #156]	@ float
+ 848 0132 C4F8A030 		str	r3, [r4, #160]	@ float
   77:My_Top/Task/Task_Vofa.cpp ****             motor->motor_duty_c = 0.0f;
  849              		.loc 1 77 13 is_stmt 1 view .LVU219
  850              		.loc 1 77 33 is_stmt 0 view .LVU220
- 851 0136 C4F8A030 		str	r3, [r4, #160]	@ float
+ 851 0136 C4F8A430 		str	r3, [r4, #164]	@ float
   78:My_Top/Task/Task_Vofa.cpp ****             motor->setPwm(); // 设置占空比
  852              		.loc 1 78 13 is_stmt 1 view .LVU221
  853              		.loc 1 78 26 is_stmt 0 view .LVU222
@@ -1198,7 +1198,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  867 0148 30BD     		pop	{r4, r5, pc}
  868              	.LVL77:
  869              	.L47:
-ARM GAS  /tmp/cc3m2Rcm.s 			page 21
+ARM GAS  /tmp/ccDsUffS.s 			page 21
 
 
  870              		.loc 1 82 1 view .LVU226
@@ -1208,7 +1208,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  874 0150 00000000 		.word	vofa1
  875 0154 00000000 		.word	.LANCHOR0
  876              		.cfi_endproc
- 877              	.LFE1380:
+ 877              	.LFE1399:
  879              		.align	1
  880              		.global	_Z22vofa_update_if_changedP9Vafa_datahPfP9FOC_Motor
  881              		.syntax unified
@@ -1216,7 +1216,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  883              		.thumb_func
  885              	_Z22vofa_update_if_changedP9Vafa_datahPfP9FOC_Motor:
  886              	.LVL78:
- 887              	.LFB1381:
+ 887              	.LFB1400:
   83:My_Top/Task/Task_Vofa.cpp **** 
   84:My_Top/Task/Task_Vofa.cpp **** 
   85:My_Top/Task/Task_Vofa.cpp **** 
@@ -1258,7 +1258,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  916 0174 01F11E03 		add	r3, r1, #30
  917 0178 0CEB8303 		add	r3, ip, r3, lsl #2
  918 017c C3F804E0 		str	lr, [r3, #4]	@ float
-ARM GAS  /tmp/cc3m2Rcm.s 			page 22
+ARM GAS  /tmp/ccDsUffS.s 			page 22
 
 
   93:My_Top/Task/Task_Vofa.cpp ****     d->changed[idx] = false; // 标记无变化
@@ -1284,7 +1284,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  933              		.loc 1 98 1 view .LVU244
  934 018e 08BD     		pop	{r3, pc}
  935              		.cfi_endproc
- 936              	.LFE1381:
+ 936              	.LFE1400:
  938              		.align	1
  939              		.global	_Z19vofa_detect_changesP9Vafa_data
  940              		.syntax unified
@@ -1292,7 +1292,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  942              		.thumb_func
  944              	_Z19vofa_detect_changesP9Vafa_data:
  945              	.LVL83:
- 946              	.LFB1382:
+ 946              	.LFB1401:
   99:My_Top/Task/Task_Vofa.cpp **** 
  100:My_Top/Task/Task_Vofa.cpp **** 
  101:My_Top/Task/Task_Vofa.cpp **** 
@@ -1318,7 +1318,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  960              		.loc 1 107 9 is_stmt 1 view .LVU249
  961              		.loc 1 107 34 is_stmt 0 view .LVU250
  962 0194 00EB8302 		add	r2, r0, r3, lsl #2
-ARM GAS  /tmp/cc3m2Rcm.s 			page 23
+ARM GAS  /tmp/ccDsUffS.s 			page 23
 
 
  963 0198 92ED017A 		vldr.32	s14, [r2, #4]
@@ -1359,7 +1359,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  991              		.loc 1 109 1 view .LVU259
  992 01c6 7047     		bx	lr
  993              		.cfi_endproc
- 994              	.LFE1382:
+ 994              	.LFE1401:
  996              		.align	1
  997              		.global	_Z11Task_VofaRxPv
  998              		.syntax unified
@@ -1367,7 +1367,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1000              		.thumb_func
  1002              	_Z11Task_VofaRxPv:
  1003              	.LVL87:
- 1004              	.LFB1383:
+ 1004              	.LFB1402:
  110:My_Top/Task/Task_Vofa.cpp **** 
  111:My_Top/Task/Task_Vofa.cpp **** void Task_VofaRx(void *argument)
  112:My_Top/Task/Task_Vofa.cpp **** { 
@@ -1378,7 +1378,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1009              		.loc 1 112 1 is_stmt 0 view .LVU261
  1010 01c8 2DE9F047 		push	{r4, r5, r6, r7, r8, r9, r10, lr}
  1011              		.cfi_def_cfa_offset 32
-ARM GAS  /tmp/cc3m2Rcm.s 			page 24
+ARM GAS  /tmp/ccDsUffS.s 			page 24
 
 
  1012              		.cfi_offset 4, -32
@@ -1438,7 +1438,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  145:My_Top/Task/Task_Vofa.cpp ****             vofa_sync_last(&Vafa_IA);  //同步last_val = val且标记无变化 
  146:My_Top/Task/Task_Vofa.cpp ****             vofa_sync_last(&Vafa_Speed); 
  147:My_Top/Task/Task_Vofa.cpp ****             vofa_sync_last(&Vafa_Target);
-ARM GAS  /tmp/cc3m2Rcm.s 			page 25
+ARM GAS  /tmp/ccDsUffS.s 			page 25
 
 
  148:My_Top/Task/Task_Vofa.cpp ****             vofa_sync_last(&Vafa_Location); 
@@ -1498,7 +1498,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1070              		.loc 1 125 20 is_stmt 0 view .LVU282
  1071 0204 2846     		mov	r0, r5
  1072 0206 FFF7FEFF 		bl	_ZN7VoFA_Rx5parseEv
-ARM GAS  /tmp/cc3m2Rcm.s 			page 26
+ARM GAS  /tmp/ccDsUffS.s 			page 26
 
 
  1073              	.LVL93:
@@ -1558,7 +1558,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  131:My_Top/Task/Task_Vofa.cpp **** 
  1119              		.loc 1 131 9 is_stmt 1 view .LVU291
  131:My_Top/Task/Task_Vofa.cpp **** 
-ARM GAS  /tmp/cc3m2Rcm.s 			page 27
+ARM GAS  /tmp/ccDsUffS.s 			page 27
 
 
  1120              		.loc 1 131 29 is_stmt 0 view .LVU292
@@ -1618,7 +1618,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1162 02b2 FFF7FEFF 		bl	_Z22vofa_update_if_changedP9Vafa_datahPfP9FOC_Motor
  1163              	.LVL104:
  142:My_Top/Task/Task_Vofa.cpp ****         if (idx != last_idx) //电机切换后           
-ARM GAS  /tmp/cc3m2Rcm.s 			page 28
+ARM GAS  /tmp/ccDsUffS.s 			page 28
 
 
  1164              		.loc 1 142 9 is_stmt 1 view .LVU305
@@ -1678,7 +1678,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  150:My_Top/Task/Task_Vofa.cpp ****         }
  1203              		.loc 1 150 13 is_stmt 1 view .LVU321
  150:My_Top/Task/Task_Vofa.cpp ****         }
-ARM GAS  /tmp/cc3m2Rcm.s 			page 29
+ARM GAS  /tmp/ccDsUffS.s 			page 29
 
 
  1204              		.loc 1 150 22 is_stmt 0 view .LVU322
@@ -1738,7 +1738,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1245 031e 0121     		movs	r1, #1
  1246 0320 2846     		mov	r0, r5
  1247 0322 FFF7FEFF 		bl	_Z22vofa_update_if_changedP9Vafa_datahPfP9FOC_Motor
-ARM GAS  /tmp/cc3m2Rcm.s 			page 30
+ARM GAS  /tmp/ccDsUffS.s 			page 30
 
 
  1248              	.LVL114:
@@ -1798,7 +1798,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  185:My_Top/Task/Task_Vofa.cpp ****                 }else
  186:My_Top/Task/Task_Vofa.cpp ****                 {
  187:My_Top/Task/Task_Vofa.cpp ****                     vofa_update_if_changed(&Vafa_Location, 0, &m->_pid_loc->_kp, NULL);//位置PID
-ARM GAS  /tmp/cc3m2Rcm.s 			page 31
+ARM GAS  /tmp/ccDsUffS.s 			page 31
 
 
  188:My_Top/Task/Task_Vofa.cpp ****                     vofa_update_if_changed(&Vafa_Location, 1, &m->_pid_loc->_ki, NULL);
@@ -1858,7 +1858,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1322 0398 D4F88820 		ldr	r2, [r4, #136]
  176:My_Top/Task/Task_Vofa.cpp ****                 vofa_update_if_changed(&Vafa_Speed,  2, &m->_pid_spd->_kd, NULL);
  1323              		.loc 1 176 39 view .LVU360
-ARM GAS  /tmp/cc3m2Rcm.s 			page 32
+ARM GAS  /tmp/ccDsUffS.s 			page 32
 
 
  1324 039c 0023     		movs	r3, #0
@@ -1916,9 +1916,9 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1363              		.loc 1 183 43 view .LVU373
  1364 03d4 274C     		ldr	r4, .L65+8
  1365 03d6 0023     		movs	r3, #0
- 1366 03d8 D5F89020 		ldr	r2, [r5, #144]
+ 1366 03d8 D5F89420 		ldr	r2, [r5, #148]
  1367 03dc 1946     		mov	r1, r3
-ARM GAS  /tmp/cc3m2Rcm.s 			page 33
+ARM GAS  /tmp/ccDsUffS.s 			page 33
 
 
  1368 03de 2046     		mov	r0, r4
@@ -1928,7 +1928,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1371              		.loc 1 184 21 is_stmt 1 view .LVU374
  184:My_Top/Task/Task_Vofa.cpp ****                 }else
  1372              		.loc 1 184 61 is_stmt 0 view .LVU375
- 1373 03e4 D5F89020 		ldr	r2, [r5, #144]
+ 1373 03e4 D5F89420 		ldr	r2, [r5, #148]
  184:My_Top/Task/Task_Vofa.cpp ****                 }else
  1374              		.loc 1 184 43 view .LVU376
  1375 03e8 0023     		movs	r3, #0
@@ -1978,7 +1978,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1410 0418 D4F88C20 		ldr	r2, [r4, #140]
  188:My_Top/Task/Task_Vofa.cpp ****                     vofa_update_if_changed(&Vafa_Location, 2, &m->_pid_loc->_kd, NULL);
  1411              		.loc 1 188 43 view .LVU386
-ARM GAS  /tmp/cc3m2Rcm.s 			page 34
+ARM GAS  /tmp/ccDsUffS.s 			page 34
 
 
  1412 041c 0023     		movs	r3, #0
@@ -2038,7 +2038,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1455 0466 FFF7FEFF 		bl	_Z22vofa_update_if_changedP9Vafa_datahPfP9FOC_Motor
  1456              	.LVL139:
  1457 046a C3E7     		b	.L63
-ARM GAS  /tmp/cc3m2Rcm.s 			page 35
+ARM GAS  /tmp/ccDsUffS.s 			page 35
 
 
  1458              	.L66:
@@ -2054,7 +2054,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1468 0488 28020000 		.word	.LANCHOR0+552
  1469              	.LBE24:
  1470              		.cfi_endproc
- 1471              	.LFE1383:
+ 1471              	.LFE1402:
  1473              		.section	.rodata.str1.4
  1474 000a 0000     		.align	2
  1475              	.LC1:
@@ -2069,7 +2069,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1482              		.thumb_func
  1484              	_Z11Task_VofaTxPv:
  1485              	.LVL140:
- 1486              	.LFB1384:
+ 1486              	.LFB1403:
  199:My_Top/Task/Task_Vofa.cpp ****     }
  200:My_Top/Task/Task_Vofa.cpp **** }
  201:My_Top/Task/Task_Vofa.cpp **** 
@@ -2098,7 +2098,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1502              		.cfi_offset 14, -4
  1503 0490 2DED0C9B 		vpush.64	{d9, d10, d11, d12, d13, d14}
  1504              		.cfi_def_cfa_offset 84
-ARM GAS  /tmp/cc3m2Rcm.s 			page 36
+ARM GAS  /tmp/ccDsUffS.s 			page 36
 
 
  1505              		.cfi_offset 82, -84
@@ -2158,7 +2158,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  230:My_Top/Task/Task_Vofa.cpp ****         // );
  231:My_Top/Task/Task_Vofa.cpp **** 
  232:My_Top/Task/Task_Vofa.cpp ****         Vofa_SendFireWater_VA(Vofa_huart,25,
-ARM GAS  /tmp/cc3m2Rcm.s 			page 37
+ARM GAS  /tmp/ccDsUffS.s 			page 37
 
 
  1538              		.loc 1 232 9 is_stmt 1 discriminator 1 view .LVU407
@@ -2218,7 +2218,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  253:My_Top/Task/Task_Vofa.cpp ****             3.14f,
  254:My_Top/Task/Task_Vofa.cpp ****             buf[0].theta_zero,
  1571              		.loc 1 254 20 view .LVU422
-ARM GAS  /tmp/cc3m2Rcm.s 			page 38
+ARM GAS  /tmp/ccDsUffS.s 			page 38
 
 
  1572 04e6 D4ED01DA 		vldr.32	s27, [r4, #4]
@@ -2278,7 +2278,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1622              	.LVL155:
  1623 057a CDE91601 		strd	r0, [sp, #88]
  1624 057e CDE91445 		strd	r4, [sp, #80]
-ARM GAS  /tmp/cc3m2Rcm.s 			page 39
+ARM GAS  /tmp/ccDsUffS.s 			page 39
 
 
  1625 0582 1AEE100A 		vmov	r0, s20
@@ -2325,7 +2325,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1665 05e8 0C000000 		.word	.LC1
  1666 05ec 00000000 		.word	huart3
  1667              		.cfi_endproc
- 1668              	.LFE1384:
+ 1668              	.LFE1403:
  1670              		.global	Vafa_Button
  1671              		.global	Vafa_Location
  1672              		.global	Vafa_Target
@@ -2338,7 +2338,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1679 0018 6D6F746F 		.ascii	"motor_selection\000"
  1679      725F7365 
  1679      6C656374 
-ARM GAS  /tmp/cc3m2Rcm.s 			page 40
+ARM GAS  /tmp/ccDsUffS.s 			page 40
 
 
  1679      696F6E00 
@@ -2398,7 +2398,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1711      696F6E31 
  1711      00
  1712 00a9 000000   		.align	2
-ARM GAS  /tmp/cc3m2Rcm.s 			page 41
+ARM GAS  /tmp/ccDsUffS.s 			page 41
 
 
  1713              	.LC13:
@@ -2458,7 +2458,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1764              	Location_Names:
  1765 0030 4C000000 		.word	.LC6
  1766 0034 58000000 		.word	.LC7
-ARM GAS  /tmp/cc3m2Rcm.s 			page 42
+ARM GAS  /tmp/ccDsUffS.s 			page 42
 
 
  1767 0038 64000000 		.word	.LC8
@@ -2518,7 +2518,7 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1819              		.file 9 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
  1820              		.file 10 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
  1821              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
-ARM GAS  /tmp/cc3m2Rcm.s 			page 43
+ARM GAS  /tmp/ccDsUffS.s 			page 43
 
 
  1822              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
@@ -2539,61 +2539,62 @@ ARM GAS  /tmp/cc3m2Rcm.s 			page 1
  1837              		.file 27 "My_Top/System/bsp.hpp"
  1838              		.file 28 "Core/Inc/usart.h"
  1839              		.file 29 "Lib/compute/pid/pid.hpp"
- 1840              		.file 30 "Lib/compute/pid/pll.hpp"
- 1841              		.file 31 "Lib/compute/pid/foc_math.hpp"
- 1842              		.file 32 "Lib/compute/pid/LQR.hpp"
- 1843              		.file 33 "My_Top/System/current_read.hpp"
- 1844              		.file 34 "My_Top/System/encoder.hpp"
- 1845              		.file 35 "Lib/compute/wave/wave_generator.hpp"
- 1846              		.file 36 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
- 1847              		.file 37 "Lib/uorb/uorb.hpp"
- 1848              		.file 38 "My_Top/Task/task_topics.h"
- 1849              		.file 39 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/string.h"
- 1850              		.file 40 "Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
-ARM GAS  /tmp/cc3m2Rcm.s 			page 44
+ 1840              		.file 30 "Lib/compute/pid/dynamic_pid.hpp"
+ 1841              		.file 31 "Lib/compute/pid/pll.hpp"
+ 1842              		.file 32 "Lib/compute/pid/foc_math.hpp"
+ 1843              		.file 33 "Lib/compute/pid/LQR.hpp"
+ 1844              		.file 34 "My_Top/System/current_read.hpp"
+ 1845              		.file 35 "My_Top/System/encoder.hpp"
+ 1846              		.file 36 "Lib/compute/wave/wave_generator.hpp"
+ 1847              		.file 37 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
+ 1848              		.file 38 "Lib/uorb/uorb.hpp"
+ 1849              		.file 39 "My_Top/Task/task_topics.h"
+ 1850              		.file 40 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/string.h"
+ 1851              		.file 41 "Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
+ARM GAS  /tmp/ccDsUffS.s 			page 44
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 Task_Vofa.cpp
-     /tmp/cc3m2Rcm.s:21     .text._ZN7VoFA_Rx3getEPKcf:00000000 $t
-     /tmp/cc3m2Rcm.s:27     .text._ZN7VoFA_Rx3getEPKcf:00000000 _ZN7VoFA_Rx3getEPKcf
-     /tmp/cc3m2Rcm.s:118    .text._ZN7VoFA_Rx14vofa_get_batchEPS_PPKcPfh:00000000 $t
-     /tmp/cc3m2Rcm.s:124    .text._ZN7VoFA_Rx14vofa_get_batchEPS_PPKcPfh:00000000 _ZN7VoFA_Rx14vofa_get_batchEPS_PPKcPfh
-     /tmp/cc3m2Rcm.s:246    .text._ZN7VoFA_Rx5_findEPKc:00000000 $t
-     /tmp/cc3m2Rcm.s:252    .text._ZN7VoFA_Rx5_findEPKc:00000000 _ZN7VoFA_Rx5_findEPKc
-     /tmp/cc3m2Rcm.s:365    .text._ZN7VoFA_Rx5parseEv:00000000 $t
-     /tmp/cc3m2Rcm.s:371    .text._ZN7VoFA_Rx5parseEv:00000000 _ZN7VoFA_Rx5parseEv
-     /tmp/cc3m2Rcm.s:584    .text:00000000 $t
-     /tmp/cc3m2Rcm.s:590    .text:00000000 _Z14vofa_sync_lastP9Vafa_data
-     /tmp/cc3m2Rcm.s:644    .text:00000028 _Z14vofa_data_initv
-     /tmp/cc3m2Rcm.s:769    .text:000000e8 $d
-     /tmp/cc3m2Rcm.s:776    .rodata.str1.4:00000000 $d
-     /tmp/cc3m2Rcm.s:780    .text:000000f4 $t
-     /tmp/cc3m2Rcm.s:786    .text:000000f4 _Z16vofa_update_modeP9Work_ModeS_P9FOC_Motor
-     /tmp/cc3m2Rcm.s:873    .text:0000014c $d
-     /tmp/cc3m2Rcm.s:879    .text:00000158 $t
-     /tmp/cc3m2Rcm.s:885    .text:00000158 _Z22vofa_update_if_changedP9Vafa_datahPfP9FOC_Motor
-     /tmp/cc3m2Rcm.s:944    .text:00000190 _Z19vofa_detect_changesP9Vafa_data
-     /tmp/cc3m2Rcm.s:1002   .text:000001c8 _Z11Task_VofaRxPv
-     /tmp/cc3m2Rcm.s:1461   .text:0000046c $d
-     /tmp/cc3m2Rcm.s:1478   .text:0000048c $t
-     /tmp/cc3m2Rcm.s:1484   .text:0000048c _Z11Task_VofaTxPv
-     /tmp/cc3m2Rcm.s:1663   .text:000005e0 $d
-     /tmp/cc3m2Rcm.s:1796   .bss:00000450 Vafa_Button
-     /tmp/cc3m2Rcm.s:1792   .bss:0000033c Vafa_Location
-     /tmp/cc3m2Rcm.s:1788   .bss:00000228 Vafa_Target
-     /tmp/cc3m2Rcm.s:1784   .bss:00000114 Vafa_Speed
-     /tmp/cc3m2Rcm.s:1780   .bss:00000000 Vafa_IA
-     /tmp/cc3m2Rcm.s:1770   .data:0000003c Button_Names
-     /tmp/cc3m2Rcm.s:1764   .data:00000030 Location_Names
-     /tmp/cc3m2Rcm.s:1756   .data:0000001c Target_Names
-     /tmp/cc3m2Rcm.s:1750   .data:00000010 Speed_Names
-     /tmp/cc3m2Rcm.s:1743   .data:00000000 IA_Names
-     /tmp/cc3m2Rcm.s:1739   .data:00000000 $d
-     /tmp/cc3m2Rcm.s:1776   .bss:00000000 $d
-     /tmp/cc3m2Rcm.s:1800   .bss:00000564 _ZZ16vofa_update_modeP9Work_ModeS_P9FOC_MotorE9last_mode
-     /tmp/cc3m2Rcm.s:1805   .bss:00000568 _ZZ11Task_VofaRxPvE12Motor_Select
-     /tmp/cc3m2Rcm.s:1809   .bss:0000056c _ZZ11Task_VofaRxPvE8last_idx
+     /tmp/ccDsUffS.s:21     .text._ZN7VoFA_Rx3getEPKcf:00000000 $t
+     /tmp/ccDsUffS.s:27     .text._ZN7VoFA_Rx3getEPKcf:00000000 _ZN7VoFA_Rx3getEPKcf
+     /tmp/ccDsUffS.s:118    .text._ZN7VoFA_Rx14vofa_get_batchEPS_PPKcPfh:00000000 $t
+     /tmp/ccDsUffS.s:124    .text._ZN7VoFA_Rx14vofa_get_batchEPS_PPKcPfh:00000000 _ZN7VoFA_Rx14vofa_get_batchEPS_PPKcPfh
+     /tmp/ccDsUffS.s:246    .text._ZN7VoFA_Rx5_findEPKc:00000000 $t
+     /tmp/ccDsUffS.s:252    .text._ZN7VoFA_Rx5_findEPKc:00000000 _ZN7VoFA_Rx5_findEPKc
+     /tmp/ccDsUffS.s:365    .text._ZN7VoFA_Rx5parseEv:00000000 $t
+     /tmp/ccDsUffS.s:371    .text._ZN7VoFA_Rx5parseEv:00000000 _ZN7VoFA_Rx5parseEv
+     /tmp/ccDsUffS.s:584    .text:00000000 $t
+     /tmp/ccDsUffS.s:590    .text:00000000 _Z14vofa_sync_lastP9Vafa_data
+     /tmp/ccDsUffS.s:644    .text:00000028 _Z14vofa_data_initv
+     /tmp/ccDsUffS.s:769    .text:000000e8 $d
+     /tmp/ccDsUffS.s:776    .rodata.str1.4:00000000 $d
+     /tmp/ccDsUffS.s:780    .text:000000f4 $t
+     /tmp/ccDsUffS.s:786    .text:000000f4 _Z16vofa_update_modeP9Work_ModeS_P9FOC_Motor
+     /tmp/ccDsUffS.s:873    .text:0000014c $d
+     /tmp/ccDsUffS.s:879    .text:00000158 $t
+     /tmp/ccDsUffS.s:885    .text:00000158 _Z22vofa_update_if_changedP9Vafa_datahPfP9FOC_Motor
+     /tmp/ccDsUffS.s:944    .text:00000190 _Z19vofa_detect_changesP9Vafa_data
+     /tmp/ccDsUffS.s:1002   .text:000001c8 _Z11Task_VofaRxPv
+     /tmp/ccDsUffS.s:1461   .text:0000046c $d
+     /tmp/ccDsUffS.s:1478   .text:0000048c $t
+     /tmp/ccDsUffS.s:1484   .text:0000048c _Z11Task_VofaTxPv
+     /tmp/ccDsUffS.s:1663   .text:000005e0 $d
+     /tmp/ccDsUffS.s:1796   .bss:00000450 Vafa_Button
+     /tmp/ccDsUffS.s:1792   .bss:0000033c Vafa_Location
+     /tmp/ccDsUffS.s:1788   .bss:00000228 Vafa_Target
+     /tmp/ccDsUffS.s:1784   .bss:00000114 Vafa_Speed
+     /tmp/ccDsUffS.s:1780   .bss:00000000 Vafa_IA
+     /tmp/ccDsUffS.s:1770   .data:0000003c Button_Names
+     /tmp/ccDsUffS.s:1764   .data:00000030 Location_Names
+     /tmp/ccDsUffS.s:1756   .data:0000001c Target_Names
+     /tmp/ccDsUffS.s:1750   .data:00000010 Speed_Names
+     /tmp/ccDsUffS.s:1743   .data:00000000 IA_Names
+     /tmp/ccDsUffS.s:1739   .data:00000000 $d
+     /tmp/ccDsUffS.s:1776   .bss:00000000 $d
+     /tmp/ccDsUffS.s:1800   .bss:00000564 _ZZ16vofa_update_modeP9Work_ModeS_P9FOC_MotorE9last_mode
+     /tmp/ccDsUffS.s:1805   .bss:00000568 _ZZ11Task_VofaRxPvE12Motor_Select
+     /tmp/ccDsUffS.s:1809   .bss:0000056c _ZZ11Task_VofaRxPvE8last_idx
 
 UNDEFINED SYMBOLS
 strncmp
@@ -2610,7 +2611,7 @@ vofaRxQueue
 M1
 uorb_subscribe
 uorb_copy
-ARM GAS  /tmp/cc3m2Rcm.s 			page 45
+ARM GAS  /tmp/ccDsUffS.s 			page 45
 
 
 __aeabi_f2d

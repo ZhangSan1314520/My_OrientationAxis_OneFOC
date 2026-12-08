@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc08Skv2.s 			page 1
+ARM GAS  /tmp/ccZ2CijC.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -26,7 +26,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
   23              		.thumb_func
   25              	_ZL10fill_telemP13motor_telem_tP9FOC_Motor:
   26              	.LVL0:
-  27              	.LFB1365:
+  27              	.LFB1384:
    1:My_Top/Task/Task_MotorPublish.cpp **** #include "FreeRTOS.h"
    2:My_Top/Task/Task_MotorPublish.cpp **** #include "task.h"
    3:My_Top/Task/Task_MotorPublish.cpp **** #include "uorb.hpp"
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
   43              		.loc 1 13 5 is_stmt 1 view .LVU7
   44              		.loc 1 13 30 is_stmt 0 view .LVU8
   45 0008 0B6B     		ldr	r3, [r1, #48]	@ float
-ARM GAS  /tmp/cc08Skv2.s 			page 2
+ARM GAS  /tmp/ccZ2CijC.s 			page 2
 
 
   46              		.loc 1 13 25 view .LVU9
@@ -118,7 +118,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
   91              		.loc 1 22 14 view .LVU36
   92 002e C362     		str	r3, [r0, #44]	@ float
   23:My_Top/Task/Task_MotorPublish.cpp ****     dst->u_q = m->u_q; //输出q轴电压
-ARM GAS  /tmp/cc08Skv2.s 			page 3
+ARM GAS  /tmp/ccZ2CijC.s 			page 3
 
 
   93              		.loc 1 23 5 is_stmt 1 view .LVU37
@@ -157,19 +157,19 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
   32:My_Top/Task/Task_MotorPublish.cpp ****     dst->motor_duty_a = m->motor_duty_a;       //电机占空比
  118              		.loc 1 32 5 is_stmt 1 view .LVU52
  119              		.loc 1 32 28 is_stmt 0 view .LVU53
- 120 0044 D1F89830 		ldr	r3, [r1, #152]	@ float
+ 120 0044 D1F89C30 		ldr	r3, [r1, #156]	@ float
  121              		.loc 1 32 23 view .LVU54
  122 0048 4364     		str	r3, [r0, #68]	@ float
   33:My_Top/Task/Task_MotorPublish.cpp ****     dst->motor_duty_b = m->motor_duty_b;
  123              		.loc 1 33 5 is_stmt 1 view .LVU55
  124              		.loc 1 33 28 is_stmt 0 view .LVU56
- 125 004a D1F89C30 		ldr	r3, [r1, #156]	@ float
+ 125 004a D1F8A030 		ldr	r3, [r1, #160]	@ float
  126              		.loc 1 33 23 view .LVU57
  127 004e 8364     		str	r3, [r0, #72]	@ float
   34:My_Top/Task/Task_MotorPublish.cpp ****     dst->motor_duty_c = m->motor_duty_c;
  128              		.loc 1 34 5 is_stmt 1 view .LVU58
  129              		.loc 1 34 28 is_stmt 0 view .LVU59
- 130 0050 D1F8A030 		ldr	r3, [r1, #160]	@ float
+ 130 0050 D1F8A430 		ldr	r3, [r1, #164]	@ float
  131              		.loc 1 34 23 view .LVU60
  132 0054 C364     		str	r3, [r0, #76]	@ float
   35:My_Top/Task/Task_MotorPublish.cpp **** 
@@ -178,7 +178,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
  134              		.loc 1 36 19 is_stmt 0 view .LVU62
  135 0056 0B69     		ldr	r3, [r1, #16]	@ float
  136              		.loc 1 36 14 view .LVU63
-ARM GAS  /tmp/cc08Skv2.s 			page 4
+ARM GAS  /tmp/ccZ2CijC.s 			page 4
 
 
  137 0058 0365     		str	r3, [r0, #80]	@ float
@@ -238,7 +238,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
  182 007e C366     		str	r3, [r0, #108]	@ float
   46:My_Top/Task/Task_MotorPublish.cpp ****     dst->Zero_IC_avg = m->_phase_current->Zero_IC_avg;
  183              		.loc 1 46 5 is_stmt 1 view .LVU90
-ARM GAS  /tmp/cc08Skv2.s 			page 5
+ARM GAS  /tmp/ccZ2CijC.s 			page 5
 
 
  184              		.loc 1 46 27 is_stmt 0 view .LVU91
@@ -253,7 +253,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
  190              		.loc 1 49 1 view .LVU94
  191 0086 7047     		bx	lr
  192              		.cfi_endproc
- 193              	.LFE1365:
+ 193              	.LFE1384:
  195              		.section	.rodata.str1.4,"aMS",%progbits,1
  196              		.align	2
  197              	.LC0:
@@ -268,7 +268,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
  204              		.thumb_func
  206              	_Z17Task_MotorPublishPv:
  207              	.LVL1:
- 208              	.LFB1366:
+ 208              	.LFB1385:
   50:My_Top/Task/Task_MotorPublish.cpp **** 
   51:My_Top/Task/Task_MotorPublish.cpp **** void Task_MotorPublish(void *argument)
   52:My_Top/Task/Task_MotorPublish.cpp **** {
@@ -298,7 +298,7 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
   54:My_Top/Task/Task_MotorPublish.cpp ****     motor_telem_t buf[4] = {0}; // 发布数据缓冲区
  231              		.loc 1 54 5 is_stmt 1 view .LVU100
  232              		.loc 1 54 19 is_stmt 0 view .LVU101
-ARM GAS  /tmp/cc08Skv2.s 			page 6
+ARM GAS  /tmp/ccZ2CijC.s 			page 6
 
 
  233 0098 4FF4F072 		mov	r2, #480
@@ -352,13 +352,13 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
  272 00c8 00000000 		.word	.LC0
  273 00cc 00000000 		.word	M1
  274              		.cfi_endproc
- 275              	.LFE1366:
+ 275              	.LFE1385:
  277              	.Letext0:
  278              		.file 2 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
  279              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
  280              		.file 4 "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h"
  281              		.file 5 "Lib/uorb/uorb.hpp"
-ARM GAS  /tmp/cc08Skv2.s 			page 7
+ARM GAS  /tmp/ccZ2CijC.s 			page 7
 
 
  282              		.file 6 "My_Top/Task/task_topics.h"
@@ -372,32 +372,33 @@ ARM GAS  /tmp/cc08Skv2.s 			page 1
  290              		.file 14 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
  291              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
  292              		.file 16 "Lib/compute/ex_math.hpp"
- 293              		.file 17 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
- 294              		.file 18 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
- 295              		.file 19 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
- 296              		.file 20 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
- 297              		.file 21 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
- 298              		.file 22 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
- 299              		.file 23 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
- 300              		.file 24 "My_Top/System/bsp.hpp"
- 301              		.file 25 "Lib/compute/pid/pll.hpp"
- 302              		.file 26 "Lib/compute/pid/foc_math.hpp"
- 303              		.file 27 "Lib/compute/pid/LQR.hpp"
- 304              		.file 28 "My_Top/System/current_read.hpp"
- 305              		.file 29 "My_Top/System/encoder.hpp"
- 306              		.file 30 "Lib/compute/wave/wave_generator.hpp"
- 307              		.file 31 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
- 308              		.file 32 "Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
-ARM GAS  /tmp/cc08Skv2.s 			page 8
+ 293              		.file 17 "Lib/compute/pid/dynamic_pid.hpp"
+ 294              		.file 18 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 295              		.file 19 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
+ 296              		.file 20 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ 297              		.file 21 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 298              		.file 22 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
+ 299              		.file 23 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
+ 300              		.file 24 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
+ 301              		.file 25 "My_Top/System/bsp.hpp"
+ 302              		.file 26 "Lib/compute/pid/pll.hpp"
+ 303              		.file 27 "Lib/compute/pid/foc_math.hpp"
+ 304              		.file 28 "Lib/compute/pid/LQR.hpp"
+ 305              		.file 29 "My_Top/System/current_read.hpp"
+ 306              		.file 30 "My_Top/System/encoder.hpp"
+ 307              		.file 31 "Lib/compute/wave/wave_generator.hpp"
+ 308              		.file 32 "My_Top/Motor_Control/FocMotor_ClosedLoop.hpp"
+ 309              		.file 33 "Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
+ARM GAS  /tmp/ccZ2CijC.s 			page 8
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 Task_MotorPublish.cpp
-     /tmp/cc08Skv2.s:20     .text:00000000 $t
-     /tmp/cc08Skv2.s:25     .text:00000000 _ZL10fill_telemP13motor_telem_tP9FOC_Motor
-     /tmp/cc08Skv2.s:196    .rodata.str1.4:00000000 $d
-     /tmp/cc08Skv2.s:206    .text:00000088 _Z17Task_MotorPublishPv
-     /tmp/cc08Skv2.s:272    .text:000000c8 $d
+     /tmp/ccZ2CijC.s:20     .text:00000000 $t
+     /tmp/ccZ2CijC.s:25     .text:00000000 _ZL10fill_telemP13motor_telem_tP9FOC_Motor
+     /tmp/ccZ2CijC.s:196    .rodata.str1.4:00000000 $d
+     /tmp/ccZ2CijC.s:206    .text:00000088 _Z17Task_MotorPublishPv
+     /tmp/ccZ2CijC.s:272    .text:000000c8 $d
 
 UNDEFINED SYMBOLS
 uorb_advertise
