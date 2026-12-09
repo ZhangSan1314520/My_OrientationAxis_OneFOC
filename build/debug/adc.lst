@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccrLVo2w.s 			page 1
+ARM GAS  /tmp/ccGGwffs.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
   28:Core/Src/adc.c **** ADC_HandleTypeDef hadc2;
   29:Core/Src/adc.c **** 
   30:Core/Src/adc.c **** /* ADC1 init function */
-ARM GAS  /tmp/ccrLVo2w.s 			page 2
+ARM GAS  /tmp/ccGGwffs.s 			page 2
 
 
   31:Core/Src/adc.c **** void MX_ADC1_Init(void)
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
   50:Core/Src/adc.c ****   hadc1.Init.DataAlign = ADC_DATAALIGN_RIGHT;
   64              		.loc 1 50 3 is_stmt 1 view .LVU11
   65              		.loc 1 50 24 is_stmt 0 view .LVU12
-ARM GAS  /tmp/ccrLVo2w.s 			page 3
+ARM GAS  /tmp/ccGGwffs.s 			page 3
 
 
   66 0026 C460     		str	r4, [r0, #12]
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
   64:Core/Src/adc.c ****   }
   65:Core/Src/adc.c **** 
   66:Core/Src/adc.c ****   /** Configure the ADC multi-mode
-ARM GAS  /tmp/ccrLVo2w.s 			page 4
+ARM GAS  /tmp/ccGGwffs.s 			page 4
 
 
   67:Core/Src/adc.c ****   */
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  145              		.loc 1 82 3 is_stmt 1 view .LVU53
  146              		.loc 1 82 43 is_stmt 0 view .LVU54
  147 0076 0322     		movs	r2, #3
-ARM GAS  /tmp/ccrLVo2w.s 			page 5
+ARM GAS  /tmp/ccGGwffs.s 			page 5
 
 
  148 0078 0892     		str	r2, [sp, #32]
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  186              		.loc 1 98 3 is_stmt 1 view .LVU74
  187              		.loc 1 98 7 is_stmt 0 view .LVU75
  188 00a6 6946     		mov	r1, sp
-ARM GAS  /tmp/ccrLVo2w.s 			page 6
+ARM GAS  /tmp/ccGGwffs.s 			page 6
 
 
  189 00a8 0F48     		ldr	r0, .L13
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
   71:Core/Src/adc.c ****   }
  225              		.loc 1 71 5 view .LVU86
  226 00ce FFF7FEFF 		bl	Error_Handler
-ARM GAS  /tmp/ccrLVo2w.s 			page 7
+ARM GAS  /tmp/ccGGwffs.s 			page 7
 
 
  227              	.LVL7:
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  123:Core/Src/adc.c **** 
  124:Core/Src/adc.c ****   ADC_ChannelConfTypeDef sConfig = {0};
  273              		.loc 1 124 3 view .LVU92
-ARM GAS  /tmp/ccrLVo2w.s 			page 8
+ARM GAS  /tmp/ccGGwffs.s 			page 8
 
 
  274              		.loc 1 124 26 is_stmt 0 view .LVU93
@@ -478,7 +478,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  312 002c 4377     		strb	r3, [r0, #29]
  141:Core/Src/adc.c ****   hadc2.Init.NbrOfConversion = 4;
  313              		.loc 1 141 3 is_stmt 1 view .LVU112
-ARM GAS  /tmp/ccrLVo2w.s 			page 9
+ARM GAS  /tmp/ccGGwffs.s 			page 9
 
 
  314              		.loc 1 141 30 is_stmt 0 view .LVU113
@@ -538,7 +538,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  352 0052 0523     		movs	r3, #5
  353 0054 0293     		str	r3, [sp, #8]
  158:Core/Src/adc.c ****   sConfig.SingleDiff = ADC_SINGLE_ENDED;
-ARM GAS  /tmp/ccrLVo2w.s 			page 10
+ARM GAS  /tmp/ccGGwffs.s 			page 10
 
 
  354              		.loc 1 158 3 is_stmt 1 view .LVU135
@@ -598,7 +598,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  175:Core/Src/adc.c ****   /** Configure Regular Channel
  176:Core/Src/adc.c ****   */
  177:Core/Src/adc.c ****   sConfig.Channel = ADC_CHANNEL_12;
-ARM GAS  /tmp/ccrLVo2w.s 			page 11
+ARM GAS  /tmp/ccGGwffs.s 			page 11
 
 
  392              		.loc 1 177 3 is_stmt 1 view .LVU151
@@ -658,7 +658,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  427 00a2 09B0     		add	sp, sp, #36
  428              		.cfi_remember_state
  429              		.cfi_def_cfa_offset 4
-ARM GAS  /tmp/ccrLVo2w.s 			page 12
+ARM GAS  /tmp/ccGGwffs.s 			page 12
 
 
  430              		@ sp needed
@@ -718,7 +718,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  197:Core/Src/adc.c **** 
  198:Core/Src/adc.c **** static uint32_t HAL_RCC_ADC12_CLK_ENABLED=0;
  199:Core/Src/adc.c **** 
-ARM GAS  /tmp/ccrLVo2w.s 			page 13
+ARM GAS  /tmp/ccGGwffs.s 			page 13
 
 
  200:Core/Src/adc.c **** void HAL_ADC_MspInit(ADC_HandleTypeDef* adcHandle)
@@ -778,7 +778,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  218:Core/Src/adc.c ****     }
  219:Core/Src/adc.c **** 
  220:Core/Src/adc.c ****     /* ADC1 clock enable */
-ARM GAS  /tmp/ccrLVo2w.s 			page 14
+ARM GAS  /tmp/ccGGwffs.s 			page 14
 
 
  221:Core/Src/adc.c ****     HAL_RCC_ADC12_CLK_ENABLED++;
@@ -838,7 +838,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  268:Core/Src/adc.c ****     PB2     ------> ADC2_IN12
  269:Core/Src/adc.c ****     */
  270:Core/Src/adc.c ****     GPIO_InitStruct.Pin = GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5;
-ARM GAS  /tmp/ccrLVo2w.s 			page 15
+ARM GAS  /tmp/ccGGwffs.s 			page 15
 
 
  271:Core/Src/adc.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
@@ -898,7 +898,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  222:Core/Src/adc.c ****       __HAL_RCC_ADC12_CLK_ENABLE();
  555              		.loc 1 222 5 is_stmt 1 view .LVU194
  222:Core/Src/adc.c ****       __HAL_RCC_ADC12_CLK_ENABLE();
-ARM GAS  /tmp/ccrLVo2w.s 			page 16
+ARM GAS  /tmp/ccGGwffs.s 			page 16
 
 
  556              		.loc 1 222 7 is_stmt 0 view .LVU195
@@ -958,7 +958,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  217:Core/Src/adc.c ****     }
  596              		.loc 1 217 7 view .LVU210
  597 0078 FFF7FEFF 		bl	Error_Handler
-ARM GAS  /tmp/ccrLVo2w.s 			page 17
+ARM GAS  /tmp/ccGGwffs.s 			page 17
 
 
  598              	.LVL29:
@@ -1018,7 +1018,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  638 00ac 1368     		ldr	r3, [r2]
  639 00ae 0133     		adds	r3, r3, #1
  640 00b0 1360     		str	r3, [r2]
-ARM GAS  /tmp/ccrLVo2w.s 			page 18
+ARM GAS  /tmp/ccGGwffs.s 			page 18
 
 
  258:Core/Src/adc.c ****       __HAL_RCC_ADC12_CLK_ENABLE();
@@ -1078,7 +1078,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  270:Core/Src/adc.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
  679              		.loc 1 270 25 is_stmt 0 view .LVU241
  680 00dc 3823     		movs	r3, #56
-ARM GAS  /tmp/ccrLVo2w.s 			page 19
+ARM GAS  /tmp/ccGGwffs.s 			page 19
 
 
  681 00de 1B93     		str	r3, [sp, #108]
@@ -1138,7 +1138,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  721              	.L42:
  259:Core/Src/adc.c ****     }
  722              		.loc 1 259 7 view .LVU257
-ARM GAS  /tmp/ccrLVo2w.s 			page 20
+ARM GAS  /tmp/ccGGwffs.s 			page 20
 
 
  723              	.LBB6:
@@ -1198,7 +1198,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  770 0002 0368     		ldr	r3, [r0]
  771              		.loc 1 289 5 view .LVU266
  772 0004 B3F1A04F 		cmp	r3, #1342177280
-ARM GAS  /tmp/ccrLVo2w.s 			page 21
+ARM GAS  /tmp/ccGGwffs.s 			page 21
 
 
  773 0008 03D0     		beq	.L51
@@ -1258,7 +1258,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  336:Core/Src/adc.c **** }
  781              		.loc 1 336 1 view .LVU269
  782 0010 08BD     		pop	{r3, pc}
-ARM GAS  /tmp/ccrLVo2w.s 			page 22
+ARM GAS  /tmp/ccGGwffs.s 			page 22
 
 
  783              	.LVL38:
@@ -1318,7 +1318,7 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  328:Core/Src/adc.c **** 
  825              		.loc 1 328 5 view .LVU282
  826 0046 3821     		movs	r1, #56
-ARM GAS  /tmp/ccrLVo2w.s 			page 23
+ARM GAS  /tmp/ccGGwffs.s 			page 23
 
 
  827 0048 0648     		ldr	r0, .L53+12
@@ -1378,36 +1378,36 @@ ARM GAS  /tmp/ccrLVo2w.s 			page 1
  878              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
  879              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
  880              		.file 10 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
-ARM GAS  /tmp/ccrLVo2w.s 			page 24
+ARM GAS  /tmp/ccGGwffs.s 			page 24
 
 
  881              		.file 11 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc_ex.h"
  882              		.file 12 "Core/Inc/adc.h"
  883              		.file 13 "Core/Inc/main.h"
  884              		.file 14 "<built-in>"
-ARM GAS  /tmp/ccrLVo2w.s 			page 25
+ARM GAS  /tmp/ccGGwffs.s 			page 25
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 adc.c
-     /tmp/ccrLVo2w.s:21     .text.MX_ADC1_Init:00000000 $t
-     /tmp/ccrLVo2w.s:27     .text.MX_ADC1_Init:00000000 MX_ADC1_Init
-     /tmp/ccrLVo2w.s:248    .text.MX_ADC1_Init:000000e8 $d
-     /tmp/ccrLVo2w.s:868    .bss.hadc1:00000000 hadc1
-     /tmp/ccrLVo2w.s:256    .text.MX_ADC2_Init:00000000 $t
-     /tmp/ccrLVo2w.s:262    .text.MX_ADC2_Init:00000000 MX_ADC2_Init
-     /tmp/ccrLVo2w.s:462    .text.MX_ADC2_Init:000000c8 $d
-     /tmp/ccrLVo2w.s:861    .bss.hadc2:00000000 hadc2
-     /tmp/ccrLVo2w.s:472    .text.HAL_ADC_MspInit:00000000 $t
-     /tmp/ccrLVo2w.s:478    .text.HAL_ADC_MspInit:00000000 HAL_ADC_MspInit
-     /tmp/ccrLVo2w.s:740    .text.HAL_ADC_MspInit:00000120 $d
-     /tmp/ccrLVo2w.s:854    .bss.HAL_RCC_ADC12_CLK_ENABLED:00000000 HAL_RCC_ADC12_CLK_ENABLED
-     /tmp/ccrLVo2w.s:750    .text.HAL_ADC_MspDeInit:00000000 $t
-     /tmp/ccrLVo2w.s:756    .text.HAL_ADC_MspDeInit:00000000 HAL_ADC_MspDeInit
-     /tmp/ccrLVo2w.s:842    .text.HAL_ADC_MspDeInit:00000058 $d
-     /tmp/ccrLVo2w.s:851    .bss.HAL_RCC_ADC12_CLK_ENABLED:00000000 $d
-     /tmp/ccrLVo2w.s:858    .bss.hadc2:00000000 $d
-     /tmp/ccrLVo2w.s:865    .bss.hadc1:00000000 $d
+     /tmp/ccGGwffs.s:21     .text.MX_ADC1_Init:00000000 $t
+     /tmp/ccGGwffs.s:27     .text.MX_ADC1_Init:00000000 MX_ADC1_Init
+     /tmp/ccGGwffs.s:248    .text.MX_ADC1_Init:000000e8 $d
+     /tmp/ccGGwffs.s:868    .bss.hadc1:00000000 hadc1
+     /tmp/ccGGwffs.s:256    .text.MX_ADC2_Init:00000000 $t
+     /tmp/ccGGwffs.s:262    .text.MX_ADC2_Init:00000000 MX_ADC2_Init
+     /tmp/ccGGwffs.s:462    .text.MX_ADC2_Init:000000c8 $d
+     /tmp/ccGGwffs.s:861    .bss.hadc2:00000000 hadc2
+     /tmp/ccGGwffs.s:472    .text.HAL_ADC_MspInit:00000000 $t
+     /tmp/ccGGwffs.s:478    .text.HAL_ADC_MspInit:00000000 HAL_ADC_MspInit
+     /tmp/ccGGwffs.s:740    .text.HAL_ADC_MspInit:00000120 $d
+     /tmp/ccGGwffs.s:854    .bss.HAL_RCC_ADC12_CLK_ENABLED:00000000 HAL_RCC_ADC12_CLK_ENABLED
+     /tmp/ccGGwffs.s:750    .text.HAL_ADC_MspDeInit:00000000 $t
+     /tmp/ccGGwffs.s:756    .text.HAL_ADC_MspDeInit:00000000 HAL_ADC_MspDeInit
+     /tmp/ccGGwffs.s:842    .text.HAL_ADC_MspDeInit:00000058 $d
+     /tmp/ccGGwffs.s:851    .bss.HAL_RCC_ADC12_CLK_ENABLED:00000000 $d
+     /tmp/ccGGwffs.s:858    .bss.hadc2:00000000 $d
+     /tmp/ccGGwffs.s:865    .bss.hadc1:00000000 $d
 
 UNDEFINED SYMBOLS
 memset

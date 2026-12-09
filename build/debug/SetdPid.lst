@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc0F1yv1.s 			page 1
+ARM GAS  /tmp/ccqsJtH5.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -34,9 +34,9 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
    6:My_Top/System/SetdPid.cpp **** // [0.3-1.0] = 45ms
    7:My_Top/System/SetdPid.cpp **** // [1.0-5.0] = 30ms
    8:My_Top/System/SetdPid.cpp **** // [5.0-15.0] = 45ms
-   9:My_Top/System/SetdPid.cpp **** //跑满330ms
+   9:My_Top/System/SetdPid.cpp **** //35时跑满330ms 20时550ms
   10:My_Top/System/SetdPid.cpp **** SetdPid_Config loc_cfg_M1 = {
-  11:My_Top/System/SetdPid.cpp ****     .kp = {110, 110, 100, 35, 35},
+  11:My_Top/System/SetdPid.cpp ****     .kp = {110, 110, 100, 20, 35},
   12:My_Top/System/SetdPid.cpp ****     .ki = {0, 0, 0, 0, 0},
   13:My_Top/System/SetdPid.cpp ****     .kd = {0, 0, 0, 0, 0},
   14:My_Top/System/SetdPid.cpp ****     .breakpoints = {0, deg2rad(0.3f), deg2rad(1.0f), deg2rad(5.0f), deg2rad(15.0f)},
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
   30:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
   31:My_Top/System/SetdPid.cpp ****         step.param[i].max_error = cfg->breakpoints[i + 1];
   32:My_Top/System/SetdPid.cpp ****         step.param[i].kp = cfg->kp[i];
-ARM GAS  /tmp/cc0F1yv1.s 			page 2
+ARM GAS  /tmp/ccqsJtH5.s 			page 2
 
 
   33:My_Top/System/SetdPid.cpp ****         step.param[i].ki = cfg->ki[i];
@@ -118,7 +118,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
   34:Lib/compute/pid/dynamic_pid.hpp **** // PID 运行状态（每次 update 更新）
   35:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
   36:Lib/compute/pid/dynamic_pid.hpp **** {
-ARM GAS  /tmp/cc0F1yv1.s 			page 3
+ARM GAS  /tmp/ccqsJtH5.s 			page 3
 
 
   37:Lib/compute/pid/dynamic_pid.hpp ****     float prev_error; // 上次误差（微分用）
@@ -178,7 +178,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
   91:Lib/compute/pid/dynamic_pid.hpp **** // ── POLY 模式：多项式系数 ──
   92:Lib/compute/pid/dynamic_pid.hpp **** typedef struct
   93:Lib/compute/pid/dynamic_pid.hpp **** {
-ARM GAS  /tmp/cc0F1yv1.s 			page 4
+ARM GAS  /tmp/ccqsJtH5.s 			page 4
 
 
   94:Lib/compute/pid/dynamic_pid.hpp ****     float coef[DPID_POLY_MAX_NUM]; // 多项式系数（低阶到高阶）
@@ -238,7 +238,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
   67              	.LBB43:
   68              	.LBI43:
   96:Lib/compute/pid/dynamic_pid.hpp **** 
-ARM GAS  /tmp/cc0F1yv1.s 			page 5
+ARM GAS  /tmp/ccqsJtH5.s 			page 5
 
 
   69              		.loc 2 96 3 is_stmt 1 view .LVU7
@@ -298,7 +298,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
   22:My_Top/System/SetdPid.cpp ****     step.dt    = cfg->dt;
  120              		.loc 1 22 5 is_stmt 1 view .LVU14
   22:My_Top/System/SetdPid.cpp ****     step.dt    = cfg->dt;
-ARM GAS  /tmp/cc0F1yv1.s 			page 6
+ARM GAS  /tmp/ccqsJtH5.s 			page 6
 
 
  121              		.loc 1 22 24 is_stmt 0 view .LVU15
@@ -358,7 +358,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
   29:My_Top/System/SetdPid.cpp ****         step.param[i].min_error = cfg->breakpoints[i];
  158              		.loc 1 29 5 is_stmt 1 view .LVU33
  159              	.LVL10:
-ARM GAS  /tmp/cc0F1yv1.s 			page 7
+ARM GAS  /tmp/ccqsJtH5.s 			page 7
 
 
  160              	.LBB47:
@@ -418,7 +418,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
  198              		.loc 1 34 37 is_stmt 0 view .LVU49
  199 0090 03F10A02 		add	r2, r3, #10
  200 0094 04EB8202 		add	r2, r4, r2, lsl #2
-ARM GAS  /tmp/cc0F1yv1.s 			page 8
+ARM GAS  /tmp/ccqsJtH5.s 			page 8
 
 
  201 0098 1168     		ldr	r1, [r2]	@ float
@@ -478,7 +478,7 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
   40:My_Top/System/SetdPid.cpp **** 
  240              		.loc 1 40 54 view .LVU65
  241 00ca 2368     		ldr	r3, [r4]	@ float
-ARM GAS  /tmp/cc0F1yv1.s 			page 9
+ARM GAS  /tmp/ccqsJtH5.s 			page 9
 
 
   40:My_Top/System/SetdPid.cpp **** 
@@ -538,13 +538,13 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
  294              		.data
  295              		.align	2
  298              	loc_cfg_M1:
-ARM GAS  /tmp/cc0F1yv1.s 			page 10
+ARM GAS  /tmp/ccqsJtH5.s 			page 10
 
 
  299 0000 0000DC42 		.word	1121714176
  300 0004 0000DC42 		.word	1121714176
  301 0008 0000C842 		.word	1120403456
- 302 000c 00000C42 		.word	1108082688
+ 302 000c 0000A041 		.word	1101004800
  303 0010 00000C42 		.word	1108082688
  304 0014 00000000 		.word	0
  305 0018 00000000 		.word	0
@@ -591,22 +591,22 @@ ARM GAS  /tmp/cc0F1yv1.s 			page 1
  344              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
  345              		.file 13 "My_Top/System/SetdPid.hpp"
  346              		.file 14 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
-ARM GAS  /tmp/cc0F1yv1.s 			page 11
+ARM GAS  /tmp/ccqsJtH5.s 			page 11
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 SetdPid.cpp
-     /tmp/cc0F1yv1.s:20     .text:00000000 $t
-     /tmp/cc0F1yv1.s:25     .text:00000000 _Z41__static_initialization_and_destruction_0v
-     /tmp/cc0F1yv1.s:93     .text:00000020 $d
-     /tmp/cc0F1yv1.s:97     .text:00000024 $t
-     /tmp/cc0F1yv1.s:103    .text:00000024 _Z13SetdPid_SetupP10DynamicPIDPK14SetdPid_Config
-     /tmp/cc0F1yv1.s:272    .text:000000e6 _GLOBAL__sub_I_dpid_loc_M1
-     /tmp/cc0F1yv1.s:290    .init_array:00000000 $d
-     /tmp/cc0F1yv1.s:298    .data:00000000 loc_cfg_M1
-     /tmp/cc0F1yv1.s:331    .bss:00000000 dpid_loc_M1
-     /tmp/cc0F1yv1.s:295    .data:00000000 $d
-     /tmp/cc0F1yv1.s:327    .bss:00000000 $d
+     /tmp/ccqsJtH5.s:20     .text:00000000 $t
+     /tmp/ccqsJtH5.s:25     .text:00000000 _Z41__static_initialization_and_destruction_0v
+     /tmp/ccqsJtH5.s:93     .text:00000020 $d
+     /tmp/ccqsJtH5.s:97     .text:00000024 $t
+     /tmp/ccqsJtH5.s:103    .text:00000024 _Z13SetdPid_SetupP10DynamicPIDPK14SetdPid_Config
+     /tmp/ccqsJtH5.s:272    .text:000000e6 _GLOBAL__sub_I_dpid_loc_M1
+     /tmp/ccqsJtH5.s:290    .init_array:00000000 $d
+     /tmp/ccqsJtH5.s:298    .data:00000000 loc_cfg_M1
+     /tmp/ccqsJtH5.s:331    .bss:00000000 dpid_loc_M1
+     /tmp/ccqsJtH5.s:295    .data:00000000 $d
+     /tmp/ccqsJtH5.s:327    .bss:00000000 $d
 
 UNDEFINED SYMBOLS
 memset

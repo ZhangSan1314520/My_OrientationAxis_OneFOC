@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccEau9dA.s 			page 1
+ARM GAS  /tmp/ccW07mM4.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccEau9dA.s 			page 1
   56 002c 00000000 		.word	0
   57              		.global	_xl_rx_buffer
   58              		.section	.bss._xl_rx_buffer,"aw",%nobits
-ARM GAS  /tmp/ccEau9dA.s 			page 2
+ARM GAS  /tmp/ccW07mM4.s 			page 2
 
 
   59              		.align	2
@@ -74,16 +74,16 @@ ARM GAS  /tmp/ccEau9dA.s 			page 1
   67              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
   68              		.file 4 "Lib/protocol/xlink/xlink_define.h"
   69              		.file 5 "Lib/protocol/xlink/xlink_common.h"
-ARM GAS  /tmp/ccEau9dA.s 			page 3
+ARM GAS  /tmp/ccW07mM4.s 			page 3
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 xlink_common.c
-     /tmp/ccEau9dA.s:25     .bss._xl_chan_write_func:00000000 _xl_chan_write_func
-     /tmp/ccEau9dA.s:22     .bss._xl_chan_write_func:00000000 $d
-     /tmp/ccEau9dA.s:32     .data._xl_chan_status:00000000 _xl_chan_status
-     /tmp/ccEau9dA.s:29     .data._xl_chan_status:00000000 $d
-     /tmp/ccEau9dA.s:62     .bss._xl_rx_buffer:00000000 _xl_rx_buffer
-     /tmp/ccEau9dA.s:59     .bss._xl_rx_buffer:00000000 $d
+     /tmp/ccW07mM4.s:25     .bss._xl_chan_write_func:00000000 _xl_chan_write_func
+     /tmp/ccW07mM4.s:22     .bss._xl_chan_write_func:00000000 $d
+     /tmp/ccW07mM4.s:32     .data._xl_chan_status:00000000 _xl_chan_status
+     /tmp/ccW07mM4.s:29     .data._xl_chan_status:00000000 $d
+     /tmp/ccW07mM4.s:62     .bss._xl_rx_buffer:00000000 _xl_rx_buffer
+     /tmp/ccW07mM4.s:59     .bss._xl_rx_buffer:00000000 $d
 
 NO UNDEFINED SYMBOLS

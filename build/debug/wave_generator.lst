@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccDH5FH2.s 			page 1
+ARM GAS  /tmp/ccBMxmon.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
   34              		.loc 2 22 5 view .LVU1
   23:Lib/compute/fast_sin.h ****     u = u * x + -2.4703144e-08f;
   35              		.loc 2 23 5 view .LVU2
-ARM GAS  /tmp/ccDH5FH2.s 			page 2
+ARM GAS  /tmp/ccBMxmon.s 			page 2
 
 
   36              		.loc 2 23 11 is_stmt 0 view .LVU3
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
   85              	.L2:
   86 0044 7ABF142F 		.word	789888890
   87 0048 CA32D432 		.word	852767434
-ARM GAS  /tmp/ccDH5FH2.s 			page 3
+ARM GAS  /tmp/ccBMxmon.s 			page 3
 
 
   88 004c 35C53836 		.word	909690165
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  125 006e B8EEE77A 		vcvt.f32.s32	s14, s15
  126              		.loc 2 47 23 view .LVU28
  127 0072 DFED136A 		vldr.32	s13, .L11+4
-ARM GAS  /tmp/ccDH5FH2.s 			page 4
+ARM GAS  /tmp/ccBMxmon.s 			page 4
 
 
  128 0076 27EE267A 		vmul.f32	s14, s14, s13
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  174              	.L12:
  175 00ba 00BF     		.align	2
  176              	.L11:
-ARM GAS  /tmp/ccDH5FH2.s 			page 5
+ARM GAS  /tmp/ccBMxmon.s 			page 5
 
 
  177 00bc 83F9A23E 		.word	1050868099
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
   12:Lib/compute/wave/wave_generator.cpp ****     }
   13:Lib/compute/wave/wave_generator.cpp **** 
   14:Lib/compute/wave/wave_generator.cpp ****     // 更新当前计数，超过周期后重新开始
-ARM GAS  /tmp/ccDH5FH2.s 			page 6
+ARM GAS  /tmp/ccBMxmon.s 			page 6
 
 
   15:Lib/compute/wave/wave_generator.cpp ****     _current_tick = (_current_tick < _period_tick) ? ((_current_tick + delta_tick) % _period_tick) 
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  271 00f6 0446     		mov	r4, r0
   20:Lib/compute/wave/wave_generator.cpp ****     // 正弦波公式：y = A*sin(wt)+offset
   21:Lib/compute/wave/wave_generator.cpp ****     float ret_val = _gain * fast_sin(_current_tick * M_2PI / _period_tick) + _offset;
-ARM GAS  /tmp/ccDH5FH2.s 			page 7
+ARM GAS  /tmp/ccBMxmon.s 			page 7
 
 
  272              		.loc 1 21 5 is_stmt 1 view .LVU70
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  322              		@ frame_needed = 0, uses_anonymous_args = 0
  323              		@ link register save eliminated.
   28:Lib/compute/wave/wave_generator.cpp ****     float ret_val;
-ARM GAS  /tmp/ccDH5FH2.s 			page 8
+ARM GAS  /tmp/ccBMxmon.s 			page 8
 
 
  324              		.loc 1 28 5 view .LVU81
@@ -478,7 +478,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  367              	.LFB998:
   42:Lib/compute/wave/wave_generator.cpp **** 
   43:Lib/compute/wave/wave_generator.cpp **** float WaveGenerator::_generate_triangle_wave(void) // 三角波计算
-ARM GAS  /tmp/ccDH5FH2.s 			page 9
+ARM GAS  /tmp/ccBMxmon.s 			page 9
 
 
   44:Lib/compute/wave/wave_generator.cpp **** {
@@ -538,7 +538,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  411              		.loc 1 54 49 view .LVU114
  412 019e D31A     		subs	r3, r2, r3
  413 01a0 07EE903A 		vmov	s15, r3	@ int
-ARM GAS  /tmp/ccDH5FH2.s 			page 10
+ARM GAS  /tmp/ccBMxmon.s 			page 10
 
 
  414              		.loc 1 54 33 view .LVU115
@@ -598,7 +598,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  461 01e6 F8EE476A 		vcvt.f32.u32	s13, s14
  462 01ea 87EEA67A 		vdiv.f32	s14, s15, s13
  463              		.loc 1 63 66 view .LVU128
-ARM GAS  /tmp/ccDH5FH2.s 			page 11
+ARM GAS  /tmp/ccBMxmon.s 			page 11
 
 
  464 01ee F7EE007A 		vmov.f32	s15, #1.0e+0
@@ -658,7 +658,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
   76:Lib/compute/wave/wave_generator.cpp ****     // 根据当前周期位置计算查表索引
   77:Lib/compute/wave/wave_generator.cpp ****     int index = _current_tick / (_period_tick / _step_table_size);
  507              		.loc 1 77 5 is_stmt 1 view .LVU141
-ARM GAS  /tmp/ccDH5FH2.s 			page 12
+ARM GAS  /tmp/ccBMxmon.s 			page 12
 
 
  508              		.loc 1 77 17 is_stmt 0 view .LVU142
@@ -718,7 +718,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  557              		.loc 1 83 1 is_stmt 1 view -0
  558              		.cfi_startproc
  559              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  /tmp/ccDH5FH2.s 			page 13
+ARM GAS  /tmp/ccBMxmon.s 			page 13
 
 
  560              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -778,7 +778,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  605 0264 0B       		.byte	(.L45-.L42)/2
  606 0265 0F       		.byte	(.L44-.L42)/2
  607 0266 13       		.byte	(.L43-.L42)/2
-ARM GAS  /tmp/ccDH5FH2.s 			page 14
+ARM GAS  /tmp/ccBMxmon.s 			page 14
 
 
  608 0267 17       		.byte	(.L41-.L42)/2
@@ -838,7 +838,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  624              		.loc 1 105 9 view .LVU170
  105:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_square_wave();  // 方波
  625              		.loc 1 105 40 is_stmt 0 view .LVU171
-ARM GAS  /tmp/ccDH5FH2.s 			page 15
+ARM GAS  /tmp/ccBMxmon.s 			page 15
 
 
  626 0270 2046     		mov	r0, r4
@@ -898,7 +898,7 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  121:Lib/compute/wave/wave_generator.cpp ****         ret_val = _generate_const_wave();  // 恒定值
  665              		.loc 1 121 39 is_stmt 0 view .LVU187
  666 0290 2046     		mov	r0, r4
-ARM GAS  /tmp/ccDH5FH2.s 			page 16
+ARM GAS  /tmp/ccBMxmon.s 			page 16
 
 
  667 0292 FFF7FEFF 		bl	_ZN13WaveGenerator20_generate_const_waveEv
@@ -934,32 +934,32 @@ ARM GAS  /tmp/ccDH5FH2.s 			page 1
  694              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
  695              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
  696              		.file 13 "Lib/compute/wave/wave_generator.hpp"
-ARM GAS  /tmp/ccDH5FH2.s 			page 17
+ARM GAS  /tmp/ccBMxmon.s 			page 17
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 wave_generator.cpp
-     /tmp/ccDH5FH2.s:20     .text:00000000 $t
-     /tmp/ccDH5FH2.s:25     .text:00000000 f1
-     /tmp/ccDH5FH2.s:86     .text:00000044 $d
-     /tmp/ccDH5FH2.s:95     .text:0000005c $t
-     /tmp/ccDH5FH2.s:100    .text:0000005c fast_sin
-     /tmp/ccDH5FH2.s:177    .text:000000bc $d
-     /tmp/ccDH5FH2.s:182    .text:000000c4 $t
-     /tmp/ccDH5FH2.s:188    .text:000000c4 _ZN13WaveGenerator14_update_statusEm
-     /tmp/ccDH5FH2.s:255    .text:000000f0 _ZN13WaveGenerator19_generate_sine_waveEv
-     /tmp/ccDH5FH2.s:306    .text:00000130 $d
-     /tmp/ccDH5FH2.s:310    .text:00000134 $t
-     /tmp/ccDH5FH2.s:316    .text:00000134 _ZN13WaveGenerator21_generate_square_waveEv
-     /tmp/ccDH5FH2.s:365    .text:0000015a _ZN13WaveGenerator23_generate_triangle_waveEv
-     /tmp/ccDH5FH2.s:444    .text:000001d2 _ZN13WaveGenerator23_generate_sawtooth_waveEv
-     /tmp/ccDH5FH2.s:486    .text:00000204 _ZN13WaveGenerator19_generate_step_waveEv
-     /tmp/ccDH5FH2.s:544    .text:00000244 $d
-     /tmp/ccDH5FH2.s:548    .text:00000248 $t
-     /tmp/ccDH5FH2.s:554    .text:00000248 _ZN13WaveGenerator20_generate_const_waveEv
-     /tmp/ccDH5FH2.s:575    .text:0000024e _ZN13WaveGenerator4nextEm
-     /tmp/ccDH5FH2.s:603    .text:00000262 $d
-     /tmp/ccDH5FH2.s:609    .text:00000268 $t
-     /tmp/ccDH5FH2.s:681    .text:000002a0 $d
+     /tmp/ccBMxmon.s:20     .text:00000000 $t
+     /tmp/ccBMxmon.s:25     .text:00000000 f1
+     /tmp/ccBMxmon.s:86     .text:00000044 $d
+     /tmp/ccBMxmon.s:95     .text:0000005c $t
+     /tmp/ccBMxmon.s:100    .text:0000005c fast_sin
+     /tmp/ccBMxmon.s:177    .text:000000bc $d
+     /tmp/ccBMxmon.s:182    .text:000000c4 $t
+     /tmp/ccBMxmon.s:188    .text:000000c4 _ZN13WaveGenerator14_update_statusEm
+     /tmp/ccBMxmon.s:255    .text:000000f0 _ZN13WaveGenerator19_generate_sine_waveEv
+     /tmp/ccBMxmon.s:306    .text:00000130 $d
+     /tmp/ccBMxmon.s:310    .text:00000134 $t
+     /tmp/ccBMxmon.s:316    .text:00000134 _ZN13WaveGenerator21_generate_square_waveEv
+     /tmp/ccBMxmon.s:365    .text:0000015a _ZN13WaveGenerator23_generate_triangle_waveEv
+     /tmp/ccBMxmon.s:444    .text:000001d2 _ZN13WaveGenerator23_generate_sawtooth_waveEv
+     /tmp/ccBMxmon.s:486    .text:00000204 _ZN13WaveGenerator19_generate_step_waveEv
+     /tmp/ccBMxmon.s:544    .text:00000244 $d
+     /tmp/ccBMxmon.s:548    .text:00000248 $t
+     /tmp/ccBMxmon.s:554    .text:00000248 _ZN13WaveGenerator20_generate_const_waveEv
+     /tmp/ccBMxmon.s:575    .text:0000024e _ZN13WaveGenerator4nextEm
+     /tmp/ccBMxmon.s:603    .text:00000262 $d
+     /tmp/ccBMxmon.s:609    .text:00000268 $t
+     /tmp/ccBMxmon.s:681    .text:000002a0 $d
 
 NO UNDEFINED SYMBOLS

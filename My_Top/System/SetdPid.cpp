@@ -2,13 +2,13 @@
 #include "bsp.hpp"
 
 DynamicPID dpid_loc_M1;
-// [0-0.3] = 40ms  
+// [0-0.3] = 45ms  
 // [0.3-1.0] = 45ms
 // [1.0-5.0] = 30ms
 // [5.0-15.0] = 45ms
-//跑满330ms
+//35时跑满330ms 20时550ms
 SetdPid_Config loc_cfg_M1 = {
-    .kp = {110, 110, 100, 35, 35},
+    .kp = {110, 110, 100, 20, 35},
     .ki = {0, 0, 0, 0, 0},
     .kd = {0, 0, 0, 0, 0},
     .breakpoints = {0, deg2rad(0.3f), deg2rad(1.0f), deg2rad(5.0f), deg2rad(15.0f)},

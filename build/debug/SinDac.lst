@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc8kL5tv.s 			page 1
+ARM GAS  /tmp/ccZi31x1.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc8kL5tv.s 			page 1
   34              		.loc 2 22 5 view .LVU1
   23:Lib/compute/fast_sin.h ****     u = u * x + -2.4703144e-08f;
   35              		.loc 2 23 5 view .LVU2
-ARM GAS  /tmp/cc8kL5tv.s 			page 2
+ARM GAS  /tmp/ccZi31x1.s 			page 2
 
 
   36              		.loc 2 23 11 is_stmt 0 view .LVU3
@@ -118,7 +118,7 @@ ARM GAS  /tmp/cc8kL5tv.s 			page 1
   85              	.L2:
   86 0044 7ABF142F 		.word	789888890
   87 0048 CA32D432 		.word	852767434
-ARM GAS  /tmp/cc8kL5tv.s 			page 3
+ARM GAS  /tmp/ccZi31x1.s 			page 3
 
 
   88 004c 35C53836 		.word	909690165
@@ -178,7 +178,7 @@ ARM GAS  /tmp/cc8kL5tv.s 			page 1
  125 006e B8EEE77A 		vcvt.f32.s32	s14, s15
  126              		.loc 2 47 23 view .LVU28
  127 0072 DFED136A 		vldr.32	s13, .L11+4
-ARM GAS  /tmp/cc8kL5tv.s 			page 4
+ARM GAS  /tmp/ccZi31x1.s 			page 4
 
 
  128 0076 27EE267A 		vmul.f32	s14, s14, s13
@@ -238,7 +238,7 @@ ARM GAS  /tmp/cc8kL5tv.s 			page 1
  174              	.L12:
  175 00ba 00BF     		.align	2
  176              	.L11:
-ARM GAS  /tmp/cc8kL5tv.s 			page 5
+ARM GAS  /tmp/ccZi31x1.s 			page 5
 
 
  177 00bc 83F9A23E 		.word	1050868099
@@ -271,608 +271,634 @@ ARM GAS  /tmp/cc8kL5tv.s 			page 1
  198              		.cfi_def_cfa_offset 40
    9:My_Top/System/SinDac.cpp ****     WaveParam p;
  199              		.loc 1 9 5 is_stmt 1 view .LVU45
-  10:My_Top/System/SinDac.cpp ****     //根据上下限反推最大幅度和偏移量
-  11:My_Top/System/SinDac.cpp ****     p.amplitude = ((max_val - min_val) / 2.0f) * DAC_VDD_VAL;
- 200              		.loc 1 11 5 view .LVU46
- 201              		.loc 1 11 29 is_stmt 0 view .LVU47
- 202 00c6 70EEC07A 		vsub.f32	s15, s1, s0
- 203              		.loc 1 11 40 view .LVU48
- 204 00ca F6EE006A 		vmov.f32	s13, #5.0e-1
- 205 00ce 67EEA67A 		vmul.f32	s15, s15, s13
- 206              		.loc 1 11 48 view .LVU49
- 207 00d2 9FED0F7A 		vldr.32	s14, .L15
- 208 00d6 67EE877A 		vmul.f32	s15, s15, s14
- 209              		.loc 1 11 17 view .LVU50
- 210 00da CDED047A 		vstr.32	s15, [sp, #16]
-  12:My_Top/System/SinDac.cpp ****     p.offset    = ((max_val + min_val) / 2.0f) * DAC_VDD_VAL;
- 211              		.loc 1 12 5 is_stmt 1 view .LVU51
- 212              		.loc 1 12 29 is_stmt 0 view .LVU52
- 213 00de 70EE800A 		vadd.f32	s1, s1, s0
- 214              	.LVL22:
- 215              		.loc 1 12 40 view .LVU53
- 216 00e2 60EEA60A 		vmul.f32	s1, s1, s13
- 217              		.loc 1 12 48 view .LVU54
- 218 00e6 60EE870A 		vmul.f32	s1, s1, s14
- 219              		.loc 1 12 17 view .LVU55
- 220 00ea CDED060A 		vstr.32	s1, [sp, #24]
-  13:My_Top/System/SinDac.cpp ****     p.phase     = phase;
- 221              		.loc 1 13 5 is_stmt 1 view .LVU56
- 222              		.loc 1 13 17 is_stmt 0 view .LVU57
-ARM GAS  /tmp/cc8kL5tv.s 			page 6
+  10:My_Top/System/SinDac.cpp ****     if (min_val <= 0.0f) min_val = 0.0f;
+ 200              		.loc 1 10 5 view .LVU46
+ 201 00c6 B5EEC00A 		vcmpe.f32	s0, #0
+ 202 00ca F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 203 00ce 2CD9     		bls	.L19
+ 204              	.LVL22:
+ 205              	.L14:
+  11:My_Top/System/SinDac.cpp ****     if (max_val >= 3.3f) max_val = 3.3;
+ 206              		.loc 1 11 5 view .LVU47
+ 207 00d0 DFED177A 		vldr.32	s15, .L20
+ 208 00d4 F4EEE70A 		vcmpe.f32	s1, s15
+ 209 00d8 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 210 00dc 01DB     		blt	.L15
+ 211              		.loc 1 11 34 is_stmt 0 discriminator 1 view .LVU48
+ 212 00de F0EE670A 		vmov.f32	s1, s15
+ 213              	.LVL23:
+ 214              	.L15:
+  12:My_Top/System/SinDac.cpp ****     //根据上下限反推最大幅度和偏移量
+  13:My_Top/System/SinDac.cpp ****     p.amplitude = ((max_val - min_val) / 2.0f) * DAC_VDD_VAL;
+ 215              		.loc 1 13 5 is_stmt 1 view .LVU49
+ 216              		.loc 1 13 29 is_stmt 0 view .LVU50
+ 217 00e2 70EEC07A 		vsub.f32	s15, s1, s0
+ 218              		.loc 1 13 40 view .LVU51
+ 219 00e6 F6EE006A 		vmov.f32	s13, #5.0e-1
+ 220 00ea 67EEA67A 		vmul.f32	s15, s15, s13
+ 221              		.loc 1 13 48 view .LVU52
+ 222 00ee 9FED117A 		vldr.32	s14, .L20+4
+ARM GAS  /tmp/ccZi31x1.s 			page 6
 
 
- 223 00ee 8DED051A 		vstr.32	s2, [sp, #20]
-  14:My_Top/System/SinDac.cpp ****     return p;
- 224              		.loc 1 14 5 is_stmt 1 view .LVU58
- 225              		.loc 1 14 12 is_stmt 0 view .LVU59
- 226 00f2 04AB     		add	r3, sp, #16
- 227 00f4 93E80700 		ldm	r3, {r0, r1, r2}
- 228 00f8 0AAB     		add	r3, sp, #40
- 229 00fa 03E90700 		stmdb	r3, {r0, r1, r2}
-  15:My_Top/System/SinDac.cpp **** }
- 230              		.loc 1 15 1 view .LVU60
- 231 00fe 9DED070A 		vldr.32	s0, [sp, #28]
- 232              	.LVL23:
- 233              		.loc 1 15 1 view .LVU61
- 234 0102 DDED080A 		vldr.32	s1, [sp, #32]
- 235 0106 9DED091A 		vldr.32	s2, [sp, #36]
- 236              	.LVL24:
- 237              		.loc 1 15 1 view .LVU62
- 238 010a 0AB0     		add	sp, sp, #40
- 239              		.cfi_def_cfa_offset 0
- 240              		@ sp needed
- 241 010c 7047     		bx	lr
- 242              	.L16:
- 243 010e 00BF     		.align	2
- 244              	.L15:
- 245 0110 171D9B44 		.word	1151016215
- 246              		.cfi_endproc
- 247              	.LFE1317:
- 249              		.align	1
- 250              		.global	_Z10Set_SinDacP9WaveParamPtt
- 251              		.syntax unified
- 252              		.thumb
- 253              		.thumb_func
- 255              	_Z10Set_SinDacP9WaveParamPtt:
- 256              	.LVL25:
- 257              	.LFB1318:
-  16:My_Top/System/SinDac.cpp **** 
-  17:My_Top/System/SinDac.cpp **** 
+ 223 00f2 67EE877A 		vmul.f32	s15, s15, s14
+ 224              		.loc 1 13 17 view .LVU53
+ 225 00f6 CDED047A 		vstr.32	s15, [sp, #16]
+  14:My_Top/System/SinDac.cpp ****     p.offset    = ((max_val + min_val) / 2.0f) * DAC_VDD_VAL;
+ 226              		.loc 1 14 5 is_stmt 1 view .LVU54
+ 227              		.loc 1 14 29 is_stmt 0 view .LVU55
+ 228 00fa 30EE200A 		vadd.f32	s0, s0, s1
+ 229              	.LVL24:
+ 230              		.loc 1 14 40 view .LVU56
+ 231 00fe 20EE260A 		vmul.f32	s0, s0, s13
+ 232              		.loc 1 14 48 view .LVU57
+ 233 0102 20EE070A 		vmul.f32	s0, s0, s14
+ 234              		.loc 1 14 17 view .LVU58
+ 235 0106 8DED060A 		vstr.32	s0, [sp, #24]
+  15:My_Top/System/SinDac.cpp ****     p.phase     = phase;
+ 236              		.loc 1 15 5 is_stmt 1 view .LVU59
+ 237              		.loc 1 15 17 is_stmt 0 view .LVU60
+ 238 010a 8DED051A 		vstr.32	s2, [sp, #20]
+  16:My_Top/System/SinDac.cpp ****     return p;
+ 239              		.loc 1 16 5 is_stmt 1 view .LVU61
+ 240              		.loc 1 16 12 is_stmt 0 view .LVU62
+ 241 010e 04AB     		add	r3, sp, #16
+ 242 0110 93E80700 		ldm	r3, {r0, r1, r2}
+ 243 0114 0AAB     		add	r3, sp, #40
+ 244 0116 03E90700 		stmdb	r3, {r0, r1, r2}
+  17:My_Top/System/SinDac.cpp **** }
+ 245              		.loc 1 17 1 view .LVU63
+ 246 011a 9DED070A 		vldr.32	s0, [sp, #28]
+ 247 011e DDED080A 		vldr.32	s1, [sp, #32]
+ 248              	.LVL25:
+ 249              		.loc 1 17 1 view .LVU64
+ 250 0122 9DED091A 		vldr.32	s2, [sp, #36]
+ 251              	.LVL26:
+ 252              		.loc 1 17 1 view .LVU65
+ 253 0126 0AB0     		add	sp, sp, #40
+ 254              		.cfi_remember_state
+ 255              		.cfi_def_cfa_offset 0
+ 256              		@ sp needed
+ 257 0128 7047     		bx	lr
+ 258              	.LVL27:
+ 259              	.L19:
+ 260              		.cfi_restore_state
+  10:My_Top/System/SinDac.cpp ****     if (max_val >= 3.3f) max_val = 3.3;
+ 261              		.loc 1 10 34 discriminator 1 view .LVU66
+ 262 012a 9FED030A 		vldr.32	s0, .L20+8
+ 263              	.LVL28:
+  10:My_Top/System/SinDac.cpp ****     if (max_val >= 3.3f) max_val = 3.3;
+ 264              		.loc 1 10 34 discriminator 1 view .LVU67
+ 265 012e CFE7     		b	.L14
+ 266              	.L21:
+ 267              		.align	2
+ 268              	.L20:
+ 269 0130 33335340 		.word	1079194419
+ 270 0134 171D9B44 		.word	1151016215
+ 271 0138 00000000 		.word	0
+ 272              		.cfi_endproc
+ 273              	.LFE1317:
+ARM GAS  /tmp/ccZi31x1.s 			page 7
+
+
+ 275              		.align	1
+ 276              		.global	_Z10Set_SinDacP9WaveParamPtt
+ 277              		.syntax unified
+ 278              		.thumb
+ 279              		.thumb_func
+ 281              	_Z10Set_SinDacP9WaveParamPtt:
+ 282              	.LVL29:
+ 283              	.LFB1318:
   18:My_Top/System/SinDac.cpp **** 
-  19:My_Top/System/SinDac.cpp **** void Set_SinDac(WaveParam *param, uint16_t *buf, uint16_t points)
-  20:My_Top/System/SinDac.cpp **** {
- 258              		.loc 1 20 1 is_stmt 1 view -0
- 259              		.cfi_startproc
- 260              		@ args = 0, pretend = 0, frame = 0
- 261              		@ frame_needed = 0, uses_anonymous_args = 0
- 262              		.loc 1 20 1 is_stmt 0 view .LVU64
- 263 0114 F8B5     		push	{r3, r4, r5, r6, r7, lr}
- 264              		.cfi_def_cfa_offset 24
- 265              		.cfi_offset 3, -24
- 266              		.cfi_offset 4, -20
- 267              		.cfi_offset 5, -16
- 268              		.cfi_offset 6, -12
- 269              		.cfi_offset 7, -8
- 270              		.cfi_offset 14, -4
- 271 0116 2DED048B 		vpush.64	{d8, d9}
- 272              		.cfi_def_cfa_offset 40
- 273              		.cfi_offset 80, -40
- 274              		.cfi_offset 81, -36
-ARM GAS  /tmp/cc8kL5tv.s 			page 7
+  19:My_Top/System/SinDac.cpp **** 
+  20:My_Top/System/SinDac.cpp **** 
+  21:My_Top/System/SinDac.cpp **** void Set_SinDac(WaveParam *param, uint16_t *buf, uint16_t points)
+  22:My_Top/System/SinDac.cpp **** {
+ 284              		.loc 1 22 1 is_stmt 1 view -0
+ 285              		.cfi_startproc
+ 286              		@ args = 0, pretend = 0, frame = 0
+ 287              		@ frame_needed = 0, uses_anonymous_args = 0
+ 288              		.loc 1 22 1 is_stmt 0 view .LVU69
+ 289 013c F8B5     		push	{r3, r4, r5, r6, r7, lr}
+ 290              		.cfi_def_cfa_offset 24
+ 291              		.cfi_offset 3, -24
+ 292              		.cfi_offset 4, -20
+ 293              		.cfi_offset 5, -16
+ 294              		.cfi_offset 6, -12
+ 295              		.cfi_offset 7, -8
+ 296              		.cfi_offset 14, -4
+ 297 013e 2DED048B 		vpush.64	{d8, d9}
+ 298              		.cfi_def_cfa_offset 40
+ 299              		.cfi_offset 80, -40
+ 300              		.cfi_offset 81, -36
+ 301              		.cfi_offset 82, -32
+ 302              		.cfi_offset 83, -28
+ 303 0142 0546     		mov	r5, r0
+ 304 0144 0F46     		mov	r7, r1
+ 305 0146 1646     		mov	r6, r2
+  23:My_Top/System/SinDac.cpp ****     float step = M_2PI / (float)points;
+ 306              		.loc 1 23 5 is_stmt 1 view .LVU70
+ 307              		.loc 1 23 26 is_stmt 0 view .LVU71
+ 308 0148 07EE902A 		vmov	s15, r2	@ int
+ 309 014c F8EE677A 		vcvt.f32.u32	s15, s15
+ 310              		.loc 1 23 11 view .LVU72
+ 311 0150 9FED1B7A 		vldr.32	s14, .L30
+ 312 0154 87EE279A 		vdiv.f32	s18, s14, s15
+ 313              	.LVL30:
+  24:My_Top/System/SinDac.cpp ****     float angle = param->phase; //ϕ  
+ 314              		.loc 1 24 5 is_stmt 1 view .LVU73
+ 315              		.loc 1 24 11 is_stmt 0 view .LVU74
+ 316 0158 D0ED018A 		vldr.32	s17, [r0, #4]
+ 317              	.LVL31:
+  25:My_Top/System/SinDac.cpp ****     
+  26:My_Top/System/SinDac.cpp ****     for (uint16_t i = 0; i < points; i++)
+ 318              		.loc 1 26 5 is_stmt 1 view .LVU75
+ 319              	.LBB2:
+ 320              		.loc 1 26 19 is_stmt 0 view .LVU76
+ 321 015c 0024     		movs	r4, #0
+ 322              		.loc 1 26 5 view .LVU77
+ 323 015e 0FE0     		b	.L23
+ARM GAS  /tmp/ccZi31x1.s 			page 8
 
 
- 275              		.cfi_offset 82, -32
- 276              		.cfi_offset 83, -28
- 277 011a 0546     		mov	r5, r0
- 278 011c 0F46     		mov	r7, r1
- 279 011e 1646     		mov	r6, r2
-  21:My_Top/System/SinDac.cpp ****     float step = M_2PI / (float)points;
- 280              		.loc 1 21 5 is_stmt 1 view .LVU65
- 281              		.loc 1 21 26 is_stmt 0 view .LVU66
- 282 0120 07EE902A 		vmov	s15, r2	@ int
- 283 0124 F8EE677A 		vcvt.f32.u32	s15, s15
- 284              		.loc 1 21 11 view .LVU67
- 285 0128 9FED1B7A 		vldr.32	s14, .L25
- 286 012c 87EE279A 		vdiv.f32	s18, s14, s15
- 287              	.LVL26:
-  22:My_Top/System/SinDac.cpp ****     float angle = param->phase; //ϕ  
- 288              		.loc 1 22 5 is_stmt 1 view .LVU68
- 289              		.loc 1 22 11 is_stmt 0 view .LVU69
- 290 0130 D0ED018A 		vldr.32	s17, [r0, #4]
- 291              	.LVL27:
-  23:My_Top/System/SinDac.cpp ****     
-  24:My_Top/System/SinDac.cpp ****     for (uint16_t i = 0; i < points; i++)
- 292              		.loc 1 24 5 is_stmt 1 view .LVU70
- 293              	.LBB2:
- 294              		.loc 1 24 19 is_stmt 0 view .LVU71
- 295 0134 0024     		movs	r4, #0
- 296              		.loc 1 24 5 view .LVU72
- 297 0136 0FE0     		b	.L18
- 298              	.LVL28:
- 299              	.L21:
- 300              	.LBB3:
-  25:My_Top/System/SinDac.cpp ****     {
-  26:My_Top/System/SinDac.cpp ****         // y = A·sin(θ+ϕ) + offset   
-  27:My_Top/System/SinDac.cpp ****         float y = param->amplitude * fast_sin(angle) + param->offset;
-  28:My_Top/System/SinDac.cpp **** 
-  29:My_Top/System/SinDac.cpp ****         if (y < 0.0f)    y = 0.0f;
- 301              		.loc 1 29 28 discriminator 1 view .LVU73
- 302 0138 9FED180A 		vldr.32	s0, .L25+4
- 303              	.LVL29:
- 304              	.L19:
-  30:My_Top/System/SinDac.cpp ****         if (y > 4090.0f) y = 4090.0f;
-  31:My_Top/System/SinDac.cpp ****         
-  32:My_Top/System/SinDac.cpp ****         buf[i] = (uint16_t)(y + 0.5f);
- 305              		.loc 1 32 9 is_stmt 1 view .LVU74
- 306              		.loc 1 32 31 is_stmt 0 view .LVU75
- 307 013c F6EE007A 		vmov.f32	s15, #5.0e-1
- 308 0140 30EE270A 		vadd.f32	s0, s0, s15
- 309              	.LVL30:
- 310              		.loc 1 32 18 view .LVU76
- 311 0144 BCEEC00A 		vcvt.u32.f32	s0, s0
- 312              		.loc 1 32 16 view .LVU77
- 313 0148 10EE103A 		vmov	r3, s0	@ int
- 314 014c 27F81430 		strh	r3, [r7, r4, lsl #1]	@ movhi
+ 324              	.LVL32:
+ 325              	.L26:
+ 326              	.LBB3:
+  27:My_Top/System/SinDac.cpp ****     {
+  28:My_Top/System/SinDac.cpp ****         // y = A·sin(θ+ϕ) + offset   
+  29:My_Top/System/SinDac.cpp ****         float y = param->amplitude * fast_sin(angle) + param->offset;
+  30:My_Top/System/SinDac.cpp **** 
+  31:My_Top/System/SinDac.cpp ****         if (y < 0.0f)    y = 0.0f;
+ 327              		.loc 1 31 28 discriminator 1 view .LVU78
+ 328 0160 9FED180A 		vldr.32	s0, .L30+4
+ 329              	.LVL33:
+ 330              	.L24:
+  32:My_Top/System/SinDac.cpp ****         if (y > 4090.0f) y = 4090.0f;
   33:My_Top/System/SinDac.cpp ****         
-  34:My_Top/System/SinDac.cpp ****         angle += step;
- 315              		.loc 1 34 9 is_stmt 1 view .LVU78
- 316              		.loc 1 34 15 is_stmt 0 view .LVU79
- 317 0150 78EE898A 		vadd.f32	s17, s17, s18
-ARM GAS  /tmp/cc8kL5tv.s 			page 8
-
-
- 318              	.LVL31:
- 319              		.loc 1 34 15 view .LVU80
- 320              	.LBE3:
-  24:My_Top/System/SinDac.cpp ****     {
- 321              		.loc 1 24 5 is_stmt 1 discriminator 2 view .LVU81
- 322 0154 0134     		adds	r4, r4, #1
- 323              	.LVL32:
-  24:My_Top/System/SinDac.cpp ****     {
- 324              		.loc 1 24 5 is_stmt 0 discriminator 2 view .LVU82
- 325 0156 A4B2     		uxth	r4, r4
- 326              	.LVL33:
- 327              	.L18:
-  24:My_Top/System/SinDac.cpp ****     {
- 328              		.loc 1 24 28 is_stmt 1 discriminator 1 view .LVU83
- 329 0158 B442     		cmp	r4, r6
- 330 015a 1AD2     		bcs	.L24
- 331              	.LBB4:
-  27:My_Top/System/SinDac.cpp **** 
- 332              		.loc 1 27 9 view .LVU84
-  27:My_Top/System/SinDac.cpp **** 
- 333              		.loc 1 27 26 is_stmt 0 view .LVU85
- 334 015c 95ED008A 		vldr.32	s16, [r5]
-  27:My_Top/System/SinDac.cpp **** 
- 335              		.loc 1 27 46 view .LVU86
- 336 0160 B0EE680A 		vmov.f32	s0, s17
- 337 0164 FFF77AFF 		bl	fast_sin
- 338              	.LVL34:
-  27:My_Top/System/SinDac.cpp **** 
- 339              		.loc 1 27 36 discriminator 1 view .LVU87
- 340 0168 28EE000A 		vmul.f32	s0, s16, s0
-  27:My_Top/System/SinDac.cpp **** 
- 341              		.loc 1 27 63 discriminator 1 view .LVU88
- 342 016c D5ED027A 		vldr.32	s15, [r5, #8]
- 343 0170 30EE270A 		vadd.f32	s0, s0, s15
+  34:My_Top/System/SinDac.cpp ****         buf[i] = (uint16_t)(y + 0.5f);
+ 331              		.loc 1 34 9 is_stmt 1 view .LVU79
+ 332              		.loc 1 34 31 is_stmt 0 view .LVU80
+ 333 0164 F6EE007A 		vmov.f32	s15, #5.0e-1
+ 334 0168 30EE270A 		vadd.f32	s0, s0, s15
+ 335              	.LVL34:
+ 336              		.loc 1 34 18 view .LVU81
+ 337 016c BCEEC00A 		vcvt.u32.f32	s0, s0
+ 338              		.loc 1 34 16 view .LVU82
+ 339 0170 10EE103A 		vmov	r3, s0	@ int
+ 340 0174 27F81430 		strh	r3, [r7, r4, lsl #1]	@ movhi
+  35:My_Top/System/SinDac.cpp ****         
+  36:My_Top/System/SinDac.cpp ****         angle += step;
+ 341              		.loc 1 36 9 is_stmt 1 view .LVU83
+ 342              		.loc 1 36 15 is_stmt 0 view .LVU84
+ 343 0178 78EE898A 		vadd.f32	s17, s17, s18
  344              	.LVL35:
-  29:My_Top/System/SinDac.cpp ****         if (y > 4090.0f) y = 4090.0f;
- 345              		.loc 1 29 9 is_stmt 1 view .LVU89
- 346 0174 B5EEC00A 		vcmpe.f32	s0, #0
- 347 0178 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 348 017c DCD4     		bmi	.L21
-  30:My_Top/System/SinDac.cpp ****         
- 349              		.loc 1 30 9 view .LVU90
- 350 017e DFED087A 		vldr.32	s15, .L25+8
- 351 0182 B4EEE70A 		vcmpe.f32	s0, s15
- 352 0186 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 353 018a D7DD     		ble	.L19
-  30:My_Top/System/SinDac.cpp ****         
- 354              		.loc 1 30 28 is_stmt 0 discriminator 1 view .LVU91
- 355 018c 9FED040A 		vldr.32	s0, .L25+8
- 356              	.LVL36:
-  30:My_Top/System/SinDac.cpp ****         
- 357              		.loc 1 30 28 discriminator 1 view .LVU92
- 358 0190 D4E7     		b	.L19
- 359              	.LVL37:
- 360              	.L24:
-  30:My_Top/System/SinDac.cpp ****         
- 361              		.loc 1 30 28 discriminator 1 view .LVU93
-ARM GAS  /tmp/cc8kL5tv.s 			page 9
+ 345              		.loc 1 36 15 view .LVU85
+ 346              	.LBE3:
+  26:My_Top/System/SinDac.cpp ****     {
+ 347              		.loc 1 26 5 is_stmt 1 discriminator 2 view .LVU86
+ 348 017c 0134     		adds	r4, r4, #1
+ 349              	.LVL36:
+  26:My_Top/System/SinDac.cpp ****     {
+ 350              		.loc 1 26 5 is_stmt 0 discriminator 2 view .LVU87
+ 351 017e A4B2     		uxth	r4, r4
+ 352              	.LVL37:
+ 353              	.L23:
+  26:My_Top/System/SinDac.cpp ****     {
+ 354              		.loc 1 26 28 is_stmt 1 discriminator 1 view .LVU88
+ 355 0180 B442     		cmp	r4, r6
+ 356 0182 1AD2     		bcs	.L29
+ 357              	.LBB4:
+  29:My_Top/System/SinDac.cpp **** 
+ 358              		.loc 1 29 9 view .LVU89
+  29:My_Top/System/SinDac.cpp **** 
+ 359              		.loc 1 29 26 is_stmt 0 view .LVU90
+ 360 0184 95ED008A 		vldr.32	s16, [r5]
+  29:My_Top/System/SinDac.cpp **** 
+ 361              		.loc 1 29 46 view .LVU91
+ 362 0188 B0EE680A 		vmov.f32	s0, s17
+ 363 018c FFF766FF 		bl	fast_sin
+ 364              	.LVL38:
+ARM GAS  /tmp/ccZi31x1.s 			page 9
 
 
- 362              	.LBE4:
- 363              	.LBE2:
-  35:My_Top/System/SinDac.cpp ****     }
-  36:My_Top/System/SinDac.cpp **** }
- 364              		.loc 1 36 1 view .LVU94
- 365 0192 BDEC048B 		vldm	sp!, {d8-d9}
- 366              		.cfi_restore 82
- 367              		.cfi_restore 83
- 368              		.cfi_restore 80
- 369              		.cfi_restore 81
- 370              		.cfi_def_cfa_offset 24
- 371              	.LVL38:
- 372              		.loc 1 36 1 view .LVU95
- 373 0196 F8BD     		pop	{r3, r4, r5, r6, r7, pc}
- 374              	.LVL39:
- 375              	.L26:
- 376              		.loc 1 36 1 view .LVU96
- 377              		.align	2
- 378              	.L25:
- 379 0198 DB0FC940 		.word	1086918619
- 380 019c 00000000 		.word	0
- 381 01a0 00A07F45 		.word	1165991936
- 382              		.cfi_endproc
- 383              	.LFE1318:
- 385              		.align	1
- 386              		.global	_Z11SinDac_Initmm
- 387              		.syntax unified
- 388              		.thumb
- 389              		.thumb_func
- 391              	_Z11SinDac_Initmm:
- 392              	.LVL40:
- 393              	.LFB1319:
-  37:My_Top/System/SinDac.cpp **** 
-  38:My_Top/System/SinDac.cpp **** 
+  29:My_Top/System/SinDac.cpp **** 
+ 365              		.loc 1 29 36 discriminator 1 view .LVU92
+ 366 0190 28EE000A 		vmul.f32	s0, s16, s0
+  29:My_Top/System/SinDac.cpp **** 
+ 367              		.loc 1 29 63 discriminator 1 view .LVU93
+ 368 0194 D5ED027A 		vldr.32	s15, [r5, #8]
+ 369 0198 30EE270A 		vadd.f32	s0, s0, s15
+ 370              	.LVL39:
+  31:My_Top/System/SinDac.cpp ****         if (y > 4090.0f) y = 4090.0f;
+ 371              		.loc 1 31 9 is_stmt 1 view .LVU94
+ 372 019c B5EEC00A 		vcmpe.f32	s0, #0
+ 373 01a0 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 374 01a4 DCD4     		bmi	.L26
+  32:My_Top/System/SinDac.cpp ****         
+ 375              		.loc 1 32 9 view .LVU95
+ 376 01a6 DFED087A 		vldr.32	s15, .L30+8
+ 377 01aa B4EEE70A 		vcmpe.f32	s0, s15
+ 378 01ae F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 379 01b2 D7DD     		ble	.L24
+  32:My_Top/System/SinDac.cpp ****         
+ 380              		.loc 1 32 28 is_stmt 0 discriminator 1 view .LVU96
+ 381 01b4 9FED040A 		vldr.32	s0, .L30+8
+ 382              	.LVL40:
+  32:My_Top/System/SinDac.cpp ****         
+ 383              		.loc 1 32 28 discriminator 1 view .LVU97
+ 384 01b8 D4E7     		b	.L24
+ 385              	.LVL41:
+ 386              	.L29:
+  32:My_Top/System/SinDac.cpp ****         
+ 387              		.loc 1 32 28 discriminator 1 view .LVU98
+ 388              	.LBE4:
+ 389              	.LBE2:
+  37:My_Top/System/SinDac.cpp ****     }
+  38:My_Top/System/SinDac.cpp **** }
+ 390              		.loc 1 38 1 view .LVU99
+ 391 01ba BDEC048B 		vldm	sp!, {d8-d9}
+ 392              		.cfi_restore 82
+ 393              		.cfi_restore 83
+ 394              		.cfi_restore 80
+ 395              		.cfi_restore 81
+ 396              		.cfi_def_cfa_offset 24
+ 397              	.LVL42:
+ 398              		.loc 1 38 1 view .LVU100
+ 399 01be F8BD     		pop	{r3, r4, r5, r6, r7, pc}
+ 400              	.LVL43:
+ 401              	.L31:
+ 402              		.loc 1 38 1 view .LVU101
+ 403              		.align	2
+ 404              	.L30:
+ 405 01c0 DB0FC940 		.word	1086918619
+ 406 01c4 00000000 		.word	0
+ 407 01c8 00A07F45 		.word	1165991936
+ 408              		.cfi_endproc
+ 409              	.LFE1318:
+ 411              		.align	1
+ 412              		.global	_Z11SinDac_Initmm
+ 413              		.syntax unified
+ARM GAS  /tmp/ccZi31x1.s 			page 10
+
+
+ 414              		.thumb
+ 415              		.thumb_func
+ 417              	_Z11SinDac_Initmm:
+ 418              	.LVL44:
+ 419              	.LFB1319:
   39:My_Top/System/SinDac.cpp **** 
   40:My_Top/System/SinDac.cpp **** 
   41:My_Top/System/SinDac.cpp **** 
-  42:My_Top/System/SinDac.cpp **** 
-  43:My_Top/System/SinDac.cpp **** 
-  44:My_Top/System/SinDac.cpp **** void SinDac_Init(uint32_t freq1, uint32_t freq2)
-  45:My_Top/System/SinDac.cpp **** {   
- 394              		.loc 1 45 1 is_stmt 1 view -0
- 395              		.cfi_startproc
- 396              		@ args = 0, pretend = 0, frame = 24
- 397              		@ frame_needed = 0, uses_anonymous_args = 0
- 398              		.loc 1 45 1 is_stmt 0 view .LVU98
- 399 01a4 2DE9F043 		push	{r4, r5, r6, r7, r8, r9, lr}
- 400              		.cfi_def_cfa_offset 28
- 401              		.cfi_offset 4, -28
- 402              		.cfi_offset 5, -24
- 403              		.cfi_offset 6, -20
- 404              		.cfi_offset 7, -16
- 405              		.cfi_offset 8, -12
- 406              		.cfi_offset 9, -8
- 407              		.cfi_offset 14, -4
- 408 01a8 2DED028B 		vpush.64	{d8}
- 409              		.cfi_def_cfa_offset 36
-ARM GAS  /tmp/cc8kL5tv.s 			page 10
+  42:My_Top/System/SinDac.cpp **** void SinDac_Init(uint32_t freq1, uint32_t freq2)
+  43:My_Top/System/SinDac.cpp **** {   
+ 420              		.loc 1 43 1 is_stmt 1 view -0
+ 421              		.cfi_startproc
+ 422              		@ args = 0, pretend = 0, frame = 24
+ 423              		@ frame_needed = 0, uses_anonymous_args = 0
+ 424              		.loc 1 43 1 is_stmt 0 view .LVU103
+ 425 01cc 2DE9F043 		push	{r4, r5, r6, r7, r8, r9, lr}
+ 426              		.cfi_def_cfa_offset 28
+ 427              		.cfi_offset 4, -28
+ 428              		.cfi_offset 5, -24
+ 429              		.cfi_offset 6, -20
+ 430              		.cfi_offset 7, -16
+ 431              		.cfi_offset 8, -12
+ 432              		.cfi_offset 9, -8
+ 433              		.cfi_offset 14, -4
+ 434 01d0 2DED028B 		vpush.64	{d8}
+ 435              		.cfi_def_cfa_offset 36
+ 436              		.cfi_offset 80, -36
+ 437              		.cfi_offset 81, -32
+ 438 01d4 89B0     		sub	sp, sp, #36
+ 439              		.cfi_def_cfa_offset 72
+ 440 01d6 0446     		mov	r4, r0
+ 441 01d8 0D46     		mov	r5, r1
+  44:My_Top/System/SinDac.cpp ****     uint32_t sysclk = HAL_RCC_GetSysClockFreq(); // 获取系统时钟频率
+ 442              		.loc 1 44 5 is_stmt 1 view .LVU104
+ 443              		.loc 1 44 46 is_stmt 0 view .LVU105
+ 444 01da FFF7FEFF 		bl	HAL_RCC_GetSysClockFreq
+ 445              	.LVL45:
+ 446              		.loc 1 44 46 view .LVU106
+ 447 01de 0646     		mov	r6, r0
+ 448              	.LVL46:
+  45:My_Top/System/SinDac.cpp ****     uint32_t arr_value1 = (uint32_t)((uint64_t)sysclk / ((uint64_t)freq1 * WAVE_POINTS1)); //计算
+ 449              		.loc 1 45 5 is_stmt 1 view .LVU107
+ 450              		.loc 1 45 38 is_stmt 0 view .LVU108
+ 451 01e0 0027     		movs	r7, #0
+ 452              		.loc 1 45 55 view .LVU109
+ 453 01e2 6202     		lsls	r2, r4, #9
+ 454 01e4 E30D     		lsrs	r3, r4, #23
+ 455 01e6 3946     		mov	r1, r7
+ 456 01e8 FFF7FEFF 		bl	__aeabi_uldivmod
+ 457              	.LVL47:
+ 458              		.loc 1 45 55 view .LVU110
+ 459 01ec 0446     		mov	r4, r0
+ 460              	.LVL48:
+ 461              		.loc 1 45 14 view .LVU111
+ 462 01ee 8046     		mov	r8, r0
+ 463              	.LVL49:
+  46:My_Top/System/SinDac.cpp ****     uint32_t arr_value2 = (uint32_t)((uint64_t)sysclk / ((uint64_t)freq2 * WAVE_POINTS2)); //计算
+ARM GAS  /tmp/ccZi31x1.s 			page 11
 
 
- 410              		.cfi_offset 80, -36
- 411              		.cfi_offset 81, -32
- 412 01ac 89B0     		sub	sp, sp, #36
- 413              		.cfi_def_cfa_offset 72
- 414 01ae 0446     		mov	r4, r0
- 415 01b0 0D46     		mov	r5, r1
-  46:My_Top/System/SinDac.cpp ****     uint32_t sysclk = HAL_RCC_GetSysClockFreq(); // 获取系统时钟频率
- 416              		.loc 1 46 5 is_stmt 1 view .LVU99
- 417              		.loc 1 46 46 is_stmt 0 view .LVU100
- 418 01b2 FFF7FEFF 		bl	HAL_RCC_GetSysClockFreq
- 419              	.LVL41:
- 420              		.loc 1 46 46 view .LVU101
- 421 01b6 0646     		mov	r6, r0
- 422              	.LVL42:
-  47:My_Top/System/SinDac.cpp ****     uint32_t arr_value1 = (uint32_t)((uint64_t)sysclk / ((uint64_t)freq1 * WAVE_POINTS1)); //计算
- 423              		.loc 1 47 5 is_stmt 1 view .LVU102
- 424              		.loc 1 47 38 is_stmt 0 view .LVU103
- 425 01b8 0027     		movs	r7, #0
- 426              		.loc 1 47 55 view .LVU104
- 427 01ba 6202     		lsls	r2, r4, #9
- 428 01bc E30D     		lsrs	r3, r4, #23
- 429 01be 3946     		mov	r1, r7
- 430 01c0 FFF7FEFF 		bl	__aeabi_uldivmod
- 431              	.LVL43:
- 432              		.loc 1 47 55 view .LVU105
- 433 01c4 0446     		mov	r4, r0
- 434              	.LVL44:
- 435              		.loc 1 47 14 view .LVU106
- 436 01c6 8046     		mov	r8, r0
- 437              	.LVL45:
-  48:My_Top/System/SinDac.cpp ****     uint32_t arr_value2 = (uint32_t)((uint64_t)sysclk / ((uint64_t)freq2 * WAVE_POINTS2)); //计算
- 438              		.loc 1 48 5 is_stmt 1 view .LVU107
- 439              		.loc 1 48 55 is_stmt 0 view .LVU108
- 440 01c8 2A02     		lsls	r2, r5, #8
- 441 01ca 2B0E     		lsrs	r3, r5, #24
- 442 01cc 3046     		mov	r0, r6
- 443              	.LVL46:
- 444              		.loc 1 48 55 view .LVU109
- 445 01ce 3946     		mov	r1, r7
- 446 01d0 FFF7FEFF 		bl	__aeabi_uldivmod
- 447              	.LVL47:
- 448              		.loc 1 48 14 view .LVU110
- 449 01d4 0746     		mov	r7, r0
- 450              	.LVL48:
-  49:My_Top/System/SinDac.cpp ****     if(arr_value1 >= 65535) arr_value1 = 65535;//最低168,000,000/65535/512 = 20Hz
- 451              		.loc 1 49 5 is_stmt 1 view .LVU111
- 452 01d6 4FF6FE73 		movw	r3, #65534
- 453 01da 9C42     		cmp	r4, r3
- 454 01dc 04D8     		bhi	.L30
-  50:My_Top/System/SinDac.cpp ****     else if(arr_value1 <= 1) arr_value1 = 1;//最高168,000,000/1/512 = 328,125Hz
- 455              		.loc 1 50 10 view .LVU112
- 456 01de 012C     		cmp	r4, #1
- 457 01e0 04D8     		bhi	.L28
- 458              		.loc 1 50 41 is_stmt 0 discriminator 1 view .LVU113
- 459 01e2 4FF00108 		mov	r8, #1
- 460 01e6 01E0     		b	.L28
- 461              	.L30:
-ARM GAS  /tmp/cc8kL5tv.s 			page 11
-
-
-  49:My_Top/System/SinDac.cpp ****     if(arr_value1 >= 65535) arr_value1 = 65535;//最低168,000,000/65535/512 = 20Hz
- 462              		.loc 1 49 40 discriminator 1 view .LVU114
- 463 01e8 4FF6FF78 		movw	r8, #65535
- 464              	.L28:
- 465              	.LVL49:
-  51:My_Top/System/SinDac.cpp ****     if(arr_value2 >= 65535) arr_value2 = 65535;//最低168,000,000/65535/128 = 20Hz
- 466              		.loc 1 51 5 is_stmt 1 view .LVU115
- 467 01ec 4FF6FE73 		movw	r3, #65534
- 468 01f0 9842     		cmp	r0, r3
- 469 01f2 03D8     		bhi	.L32
-  52:My_Top/System/SinDac.cpp ****     else if(arr_value2 <= 1) arr_value2 = 1;//最高168,000,000/1/128 = 1,312,500Hz
- 470              		.loc 1 52 10 view .LVU116
- 471 01f4 0128     		cmp	r0, #1
- 472 01f6 03D8     		bhi	.L29
- 473              		.loc 1 52 41 is_stmt 0 discriminator 1 view .LVU117
- 474 01f8 0127     		movs	r7, #1
- 475 01fa 01E0     		b	.L29
- 476              	.L32:
-  51:My_Top/System/SinDac.cpp ****     if(arr_value2 >= 65535) arr_value2 = 65535;//最低168,000,000/65535/128 = 20Hz
- 477              		.loc 1 51 40 discriminator 1 view .LVU118
- 478 01fc 4FF6FF77 		movw	r7, #65535
- 479              	.L29:
- 480              	.LVL50:
+ 464              		.loc 1 46 5 is_stmt 1 view .LVU112
+ 465              		.loc 1 46 55 is_stmt 0 view .LVU113
+ 466 01f0 2A02     		lsls	r2, r5, #8
+ 467 01f2 2B0E     		lsrs	r3, r5, #24
+ 468 01f4 3046     		mov	r0, r6
+ 469              	.LVL50:
+ 470              		.loc 1 46 55 view .LVU114
+ 471 01f6 3946     		mov	r1, r7
+ 472 01f8 FFF7FEFF 		bl	__aeabi_uldivmod
+ 473              	.LVL51:
+ 474              		.loc 1 46 14 view .LVU115
+ 475 01fc 0746     		mov	r7, r0
+ 476              	.LVL52:
+  47:My_Top/System/SinDac.cpp ****     if(arr_value1 >= 65535) arr_value1 = 65535;//最低168,000,000/65535/512 = 20Hz
+ 477              		.loc 1 47 5 is_stmt 1 view .LVU116
+ 478 01fe 4FF6FE73 		movw	r3, #65534
+ 479 0202 9C42     		cmp	r4, r3
+ 480 0204 04D8     		bhi	.L35
+  48:My_Top/System/SinDac.cpp ****     else if(arr_value1 <= 1) arr_value1 = 1;//最高168,000,000/1/512 = 328,125Hz
+ 481              		.loc 1 48 10 view .LVU117
+ 482 0206 012C     		cmp	r4, #1
+ 483 0208 04D8     		bhi	.L33
+ 484              		.loc 1 48 41 is_stmt 0 discriminator 1 view .LVU118
+ 485 020a 4FF00108 		mov	r8, #1
+ 486 020e 01E0     		b	.L33
+ 487              	.L35:
+  47:My_Top/System/SinDac.cpp ****     if(arr_value1 >= 65535) arr_value1 = 65535;//最低168,000,000/65535/512 = 20Hz
+ 488              		.loc 1 47 40 discriminator 1 view .LVU119
+ 489 0210 4FF6FF78 		movw	r8, #65535
+ 490              	.L33:
+ 491              	.LVL53:
+  49:My_Top/System/SinDac.cpp ****     if(arr_value2 >= 65535) arr_value2 = 65535;//最低168,000,000/65535/128 = 20Hz
+ 492              		.loc 1 49 5 is_stmt 1 view .LVU120
+ 493 0214 4FF6FE73 		movw	r3, #65534
+ 494 0218 9842     		cmp	r0, r3
+ 495 021a 03D8     		bhi	.L37
+  50:My_Top/System/SinDac.cpp ****     else if(arr_value2 <= 1) arr_value2 = 1;//最高168,000,000/1/128 = 1,312,500Hz
+ 496              		.loc 1 50 10 view .LVU121
+ 497 021c 0128     		cmp	r0, #1
+ 498 021e 03D8     		bhi	.L34
+ 499              		.loc 1 50 41 is_stmt 0 discriminator 1 view .LVU122
+ 500 0220 0127     		movs	r7, #1
+ 501 0222 01E0     		b	.L34
+ 502              	.L37:
+  49:My_Top/System/SinDac.cpp ****     if(arr_value2 >= 65535) arr_value2 = 65535;//最低168,000,000/65535/128 = 20Hz
+ 503              		.loc 1 49 40 discriminator 1 view .LVU123
+ 504 0224 4FF6FF77 		movw	r7, #65535
+ 505              	.L34:
+ 506              	.LVL54:
+  51:My_Top/System/SinDac.cpp **** 
+  52:My_Top/System/SinDac.cpp **** 
   53:My_Top/System/SinDac.cpp **** 
-  54:My_Top/System/SinDac.cpp **** 
-  55:My_Top/System/SinDac.cpp **** 
-  56:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Stop(DAC_OUT1_htim);
- 481              		.loc 1 56 5 is_stmt 1 view .LVU119
- 482              		.loc 1 56 22 is_stmt 0 view .LVU120
- 483 0200 364D     		ldr	r5, .L35
- 484              	.LVL51:
- 485              		.loc 1 56 22 view .LVU121
- 486 0202 2846     		mov	r0, r5
- 487 0204 FFF7FEFF 		bl	HAL_TIM_Base_Stop
- 488              	.LVL52:
-  57:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Stop(DAC_OUT2_htim);
- 489              		.loc 1 57 5 is_stmt 1 view .LVU122
- 490              		.loc 1 57 22 is_stmt 0 view .LVU123
- 491 0208 354C     		ldr	r4, .L35+4
- 492 020a 2046     		mov	r0, r4
- 493 020c FFF7FEFF 		bl	HAL_TIM_Base_Stop
- 494              	.LVL53:
-  58:My_Top/System/SinDac.cpp ****     HAL_DAC_Stop_DMA(DAC1_hdac, DAC_CHANNEL_1);
- 495              		.loc 1 58 5 is_stmt 1 view .LVU124
- 496              		.loc 1 58 21 is_stmt 0 view .LVU125
- 497 0210 DFF8DC90 		ldr	r9, .L35+20
- 498 0214 0021     		movs	r1, #0
- 499 0216 4846     		mov	r0, r9
- 500 0218 FFF7FEFF 		bl	HAL_DAC_Stop_DMA
- 501              	.LVL54:
-  59:My_Top/System/SinDac.cpp ****     HAL_DAC_Stop_DMA(DAC1_hdac, DAC_CHANNEL_2);
- 502              		.loc 1 59 5 is_stmt 1 view .LVU126
- 503              		.loc 1 59 21 is_stmt 0 view .LVU127
- 504 021c 1021     		movs	r1, #16
- 505 021e 4846     		mov	r0, r9
- 506 0220 FFF7FEFF 		bl	HAL_DAC_Stop_DMA
- 507              	.LVL55:
-ARM GAS  /tmp/cc8kL5tv.s 			page 12
+  54:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Stop(DAC_OUT1_htim);
+ 507              		.loc 1 54 5 is_stmt 1 view .LVU124
+ 508              		.loc 1 54 22 is_stmt 0 view .LVU125
+ 509 0228 364D     		ldr	r5, .L40
+ 510              	.LVL55:
+ARM GAS  /tmp/ccZi31x1.s 			page 12
 
 
-  60:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_COUNTER(DAC_OUT1_htim, 0);// 清零计数器
- 508              		.loc 1 60 5 is_stmt 1 view .LVU128
- 509 0224 2968     		ldr	r1, [r5]
- 510 0226 0026     		movs	r6, #0
- 511              	.LVL56:
- 512              		.loc 1 60 5 is_stmt 0 view .LVU129
- 513 0228 4E62     		str	r6, [r1, #36]
-  61:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_COUNTER(DAC_OUT2_htim, 0);// 清零计数器
- 514              		.loc 1 61 5 is_stmt 1 view .LVU130
- 515 022a 2268     		ldr	r2, [r4]
- 516 022c 5662     		str	r6, [r2, #36]
-  62:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_AUTORELOAD(DAC_OUT1_htim, arr_value1 - 1); 
- 517              		.loc 1 62 5 view .LVU131
- 518              		.loc 1 62 5 view .LVU132
- 519 022e 08F1FF33 		add	r3, r8, #-1
- 520 0232 CB62     		str	r3, [r1, #44]
- 521              		.loc 1 62 5 view .LVU133
- 522 0234 EB60     		str	r3, [r5, #12]
- 523              		.loc 1 62 5 view .LVU134
-  63:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_AUTORELOAD(DAC_OUT2_htim, arr_value2 - 1); 
- 524              		.loc 1 63 5 view .LVU135
- 525              		.loc 1 63 5 view .LVU136
- 526 0236 013F     		subs	r7, r7, #1
- 527              	.LVL57:
- 528              		.loc 1 63 5 is_stmt 0 view .LVU137
- 529 0238 D762     		str	r7, [r2, #44]
- 530              		.loc 1 63 5 is_stmt 1 view .LVU138
- 531 023a E760     		str	r7, [r4, #12]
- 532              		.loc 1 63 5 view .LVU139
-  64:My_Top/System/SinDac.cpp ****     HAL_TIM_GenerateEvent(DAC_OUT1_htim, TIM_EVENTSOURCE_UPDATE); //立即更新ARR寄存器的值
- 533              		.loc 1 64 5 view .LVU140
- 534              		.loc 1 64 26 is_stmt 0 view .LVU141
- 535 023c 0121     		movs	r1, #1
- 536 023e 2846     		mov	r0, r5
- 537 0240 FFF7FEFF 		bl	HAL_TIM_GenerateEvent
- 538              	.LVL58:
-  65:My_Top/System/SinDac.cpp ****     HAL_TIM_GenerateEvent(DAC_OUT2_htim, TIM_EVENTSOURCE_UPDATE); //立即更新ARR寄存器的值
- 539              		.loc 1 65 5 is_stmt 1 view .LVU142
- 540              		.loc 1 65 26 is_stmt 0 view .LVU143
- 541 0244 0121     		movs	r1, #1
- 542 0246 2046     		mov	r0, r4
- 543 0248 FFF7FEFF 		bl	HAL_TIM_GenerateEvent
- 544              	.LVL59:
-  66:My_Top/System/SinDac.cpp **** 
-  67:My_Top/System/SinDac.cpp ****     WaveParam sinParam = CreateSinParam(0.0f, 3.3f, 0.0f);
- 545              		.loc 1 67 5 is_stmt 1 view .LVU144
- 546              		.loc 1 67 40 is_stmt 0 view .LVU145
- 547 024c 9FED258A 		vldr.32	s16, .L35+8
- 548 0250 B0EE481A 		vmov.f32	s2, s16
- 549 0254 DFED240A 		vldr.32	s1, .L35+12
- 550 0258 B0EE480A 		vmov.f32	s0, s16
- 551 025c FFF7FEFF 		bl	_Z14CreateSinParamfff
- 552              	.LVL60:
- 553 0260 8DED050A 		vstr.32	s0, [sp, #20]
- 554 0264 CDED060A 		vstr.32	s1, [sp, #24]
- 555 0268 8DED071A 		vstr.32	s2, [sp, #28]
-  68:My_Top/System/SinDac.cpp ****     WaveParam triParam = CreateSinParam(1.0f, 2.0f, 0.0f);
-ARM GAS  /tmp/cc8kL5tv.s 			page 13
+ 511              		.loc 1 54 22 view .LVU126
+ 512 022a 2846     		mov	r0, r5
+ 513 022c FFF7FEFF 		bl	HAL_TIM_Base_Stop
+ 514              	.LVL56:
+  55:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Stop(DAC_OUT2_htim);
+ 515              		.loc 1 55 5 is_stmt 1 view .LVU127
+ 516              		.loc 1 55 22 is_stmt 0 view .LVU128
+ 517 0230 354C     		ldr	r4, .L40+4
+ 518 0232 2046     		mov	r0, r4
+ 519 0234 FFF7FEFF 		bl	HAL_TIM_Base_Stop
+ 520              	.LVL57:
+  56:My_Top/System/SinDac.cpp ****     HAL_DAC_Stop_DMA(DAC1_hdac, DAC_CHANNEL_1);
+ 521              		.loc 1 56 5 is_stmt 1 view .LVU129
+ 522              		.loc 1 56 21 is_stmt 0 view .LVU130
+ 523 0238 DFF8DC90 		ldr	r9, .L40+20
+ 524 023c 0021     		movs	r1, #0
+ 525 023e 4846     		mov	r0, r9
+ 526 0240 FFF7FEFF 		bl	HAL_DAC_Stop_DMA
+ 527              	.LVL58:
+  57:My_Top/System/SinDac.cpp ****     HAL_DAC_Stop_DMA(DAC1_hdac, DAC_CHANNEL_2);
+ 528              		.loc 1 57 5 is_stmt 1 view .LVU131
+ 529              		.loc 1 57 21 is_stmt 0 view .LVU132
+ 530 0244 1021     		movs	r1, #16
+ 531 0246 4846     		mov	r0, r9
+ 532 0248 FFF7FEFF 		bl	HAL_DAC_Stop_DMA
+ 533              	.LVL59:
+  58:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_COUNTER(DAC_OUT1_htim, 0);// 清零计数器
+ 534              		.loc 1 58 5 is_stmt 1 view .LVU133
+ 535 024c 2968     		ldr	r1, [r5]
+ 536 024e 0026     		movs	r6, #0
+ 537              	.LVL60:
+ 538              		.loc 1 58 5 is_stmt 0 view .LVU134
+ 539 0250 4E62     		str	r6, [r1, #36]
+  59:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_COUNTER(DAC_OUT2_htim, 0);// 清零计数器
+ 540              		.loc 1 59 5 is_stmt 1 view .LVU135
+ 541 0252 2268     		ldr	r2, [r4]
+ 542 0254 5662     		str	r6, [r2, #36]
+  60:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_AUTORELOAD(DAC_OUT1_htim, arr_value1 - 1); 
+ 543              		.loc 1 60 5 view .LVU136
+ 544              		.loc 1 60 5 view .LVU137
+ 545 0256 08F1FF33 		add	r3, r8, #-1
+ 546 025a CB62     		str	r3, [r1, #44]
+ 547              		.loc 1 60 5 view .LVU138
+ 548 025c EB60     		str	r3, [r5, #12]
+ 549              		.loc 1 60 5 view .LVU139
+  61:My_Top/System/SinDac.cpp ****     __HAL_TIM_SET_AUTORELOAD(DAC_OUT2_htim, arr_value2 - 1); 
+ 550              		.loc 1 61 5 view .LVU140
+ 551              		.loc 1 61 5 view .LVU141
+ 552 025e 013F     		subs	r7, r7, #1
+ 553              	.LVL61:
+ 554              		.loc 1 61 5 is_stmt 0 view .LVU142
+ 555 0260 D762     		str	r7, [r2, #44]
+ 556              		.loc 1 61 5 is_stmt 1 view .LVU143
+ 557 0262 E760     		str	r7, [r4, #12]
+ 558              		.loc 1 61 5 view .LVU144
+  62:My_Top/System/SinDac.cpp ****     HAL_TIM_GenerateEvent(DAC_OUT1_htim, TIM_EVENTSOURCE_UPDATE); //立即更新ARR寄存器的值
+ 559              		.loc 1 62 5 view .LVU145
+ARM GAS  /tmp/ccZi31x1.s 			page 13
 
 
- 556              		.loc 1 68 5 is_stmt 1 view .LVU146
- 557              		.loc 1 68 40 is_stmt 0 view .LVU147
- 558 026c B0EE481A 		vmov.f32	s2, s16
- 559 0270 F0EE000A 		vmov.f32	s1, #2.0e+0
- 560 0274 B7EE000A 		vmov.f32	s0, #1.0e+0
- 561 0278 FFF7FEFF 		bl	_Z14CreateSinParamfff
- 562              	.LVL61:
- 563 027c 8DED020A 		vstr.32	s0, [sp, #8]
- 564 0280 CDED030A 		vstr.32	s1, [sp, #12]
- 565 0284 8DED041A 		vstr.32	s2, [sp, #16]
-  69:My_Top/System/SinDac.cpp ****     Set_SinDac(&sinParam, waveBuf1, WAVE_POINTS1);     // 生成 CH1 波形
- 566              		.loc 1 69 5 is_stmt 1 view .LVU148
- 567              		.loc 1 69 15 is_stmt 0 view .LVU149
- 568 0288 184F     		ldr	r7, .L35+16
- 569              	.LVL62:
- 570              		.loc 1 69 15 view .LVU150
- 571 028a 4FF40072 		mov	r2, #512
- 572 028e 3946     		mov	r1, r7
- 573 0290 05A8     		add	r0, sp, #20
- 574 0292 FFF7FEFF 		bl	_Z10Set_SinDacP9WaveParamPtt
- 575              	.LVL63:
-  70:My_Top/System/SinDac.cpp ****     Set_SinDac(&triParam, waveBuf2, WAVE_POINTS2);     // 生成 CH2 波形
- 576              		.loc 1 70 5 is_stmt 1 view .LVU151
- 577              		.loc 1 70 15 is_stmt 0 view .LVU152
- 578 0296 07F58068 		add	r8, r7, #1024
- 579              	.LVL64:
- 580              		.loc 1 70 15 view .LVU153
- 581 029a 4FF48072 		mov	r2, #256
- 582 029e 4146     		mov	r1, r8
- 583 02a0 02A8     		add	r0, sp, #8
- 584 02a2 FFF7FEFF 		bl	_Z10Set_SinDacP9WaveParamPtt
- 585              	.LVL65:
-  71:My_Top/System/SinDac.cpp **** 
-  72:My_Top/System/SinDac.cpp ****     HAL_DAC_Start_DMA(DAC1_hdac, DAC_CHANNEL_1, (uint32_t *)waveBuf1, WAVE_POINTS1, DAC_ALIGN_12B_R
- 586              		.loc 1 72 5 is_stmt 1 view .LVU154
- 587              		.loc 1 72 22 is_stmt 0 view .LVU155
- 588 02a6 0096     		str	r6, [sp]
- 589 02a8 4FF40073 		mov	r3, #512
- 590 02ac 3A46     		mov	r2, r7
- 591 02ae 3146     		mov	r1, r6
- 592 02b0 4846     		mov	r0, r9
- 593 02b2 FFF7FEFF 		bl	HAL_DAC_Start_DMA
- 594              	.LVL66:
-  73:My_Top/System/SinDac.cpp ****     HAL_DAC_Start_DMA(DAC1_hdac, DAC_CHANNEL_2, (uint32_t *)waveBuf2, WAVE_POINTS2, DAC_ALIGN_12B_R
- 595              		.loc 1 73 5 is_stmt 1 view .LVU156
- 596              		.loc 1 73 22 is_stmt 0 view .LVU157
- 597 02b6 0096     		str	r6, [sp]
- 598 02b8 4FF48073 		mov	r3, #256
- 599 02bc 4246     		mov	r2, r8
- 600 02be 1021     		movs	r1, #16
- 601 02c0 4846     		mov	r0, r9
- 602 02c2 FFF7FEFF 		bl	HAL_DAC_Start_DMA
- 603              	.LVL67:
-  74:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Start(DAC_OUT1_htim); // 启动定时器
- 604              		.loc 1 74 5 is_stmt 1 view .LVU158
- 605              		.loc 1 74 23 is_stmt 0 view .LVU159
- 606 02c6 2846     		mov	r0, r5
-ARM GAS  /tmp/cc8kL5tv.s 			page 14
+ 560              		.loc 1 62 26 is_stmt 0 view .LVU146
+ 561 0264 0121     		movs	r1, #1
+ 562 0266 2846     		mov	r0, r5
+ 563 0268 FFF7FEFF 		bl	HAL_TIM_GenerateEvent
+ 564              	.LVL62:
+  63:My_Top/System/SinDac.cpp ****     HAL_TIM_GenerateEvent(DAC_OUT2_htim, TIM_EVENTSOURCE_UPDATE); //立即更新ARR寄存器的值
+ 565              		.loc 1 63 5 is_stmt 1 view .LVU147
+ 566              		.loc 1 63 26 is_stmt 0 view .LVU148
+ 567 026c 0121     		movs	r1, #1
+ 568 026e 2046     		mov	r0, r4
+ 569 0270 FFF7FEFF 		bl	HAL_TIM_GenerateEvent
+ 570              	.LVL63:
+  64:My_Top/System/SinDac.cpp **** 
+  65:My_Top/System/SinDac.cpp ****     WaveParam sinParam = CreateSinParam(0.0f, 3.3f, 0.0f);
+ 571              		.loc 1 65 5 is_stmt 1 view .LVU149
+ 572              		.loc 1 65 40 is_stmt 0 view .LVU150
+ 573 0274 9FED258A 		vldr.32	s16, .L40+8
+ 574 0278 B0EE481A 		vmov.f32	s2, s16
+ 575 027c DFED240A 		vldr.32	s1, .L40+12
+ 576 0280 B0EE480A 		vmov.f32	s0, s16
+ 577 0284 FFF7FEFF 		bl	_Z14CreateSinParamfff
+ 578              	.LVL64:
+ 579 0288 8DED050A 		vstr.32	s0, [sp, #20]
+ 580 028c CDED060A 		vstr.32	s1, [sp, #24]
+ 581 0290 8DED071A 		vstr.32	s2, [sp, #28]
+  66:My_Top/System/SinDac.cpp ****     WaveParam triParam = CreateSinParam(1.0f, 2.0f, 0.0f);
+ 582              		.loc 1 66 5 is_stmt 1 view .LVU151
+ 583              		.loc 1 66 40 is_stmt 0 view .LVU152
+ 584 0294 B0EE481A 		vmov.f32	s2, s16
+ 585 0298 F0EE000A 		vmov.f32	s1, #2.0e+0
+ 586 029c B7EE000A 		vmov.f32	s0, #1.0e+0
+ 587 02a0 FFF7FEFF 		bl	_Z14CreateSinParamfff
+ 588              	.LVL65:
+ 589 02a4 8DED020A 		vstr.32	s0, [sp, #8]
+ 590 02a8 CDED030A 		vstr.32	s1, [sp, #12]
+ 591 02ac 8DED041A 		vstr.32	s2, [sp, #16]
+  67:My_Top/System/SinDac.cpp ****     Set_SinDac(&sinParam, waveBuf1, WAVE_POINTS1);     // 生成 CH1 波形
+ 592              		.loc 1 67 5 is_stmt 1 view .LVU153
+ 593              		.loc 1 67 15 is_stmt 0 view .LVU154
+ 594 02b0 184F     		ldr	r7, .L40+16
+ 595              	.LVL66:
+ 596              		.loc 1 67 15 view .LVU155
+ 597 02b2 4FF40072 		mov	r2, #512
+ 598 02b6 3946     		mov	r1, r7
+ 599 02b8 05A8     		add	r0, sp, #20
+ 600 02ba FFF7FEFF 		bl	_Z10Set_SinDacP9WaveParamPtt
+ 601              	.LVL67:
+  68:My_Top/System/SinDac.cpp ****     Set_SinDac(&triParam, waveBuf2, WAVE_POINTS2);     // 生成 CH2 波形
+ 602              		.loc 1 68 5 is_stmt 1 view .LVU156
+ 603              		.loc 1 68 15 is_stmt 0 view .LVU157
+ 604 02be 07F58068 		add	r8, r7, #1024
+ 605              	.LVL68:
+ 606              		.loc 1 68 15 view .LVU158
+ 607 02c2 4FF48072 		mov	r2, #256
+ 608 02c6 4146     		mov	r1, r8
+ 609 02c8 02A8     		add	r0, sp, #8
+ 610 02ca FFF7FEFF 		bl	_Z10Set_SinDacP9WaveParamPtt
+ARM GAS  /tmp/ccZi31x1.s 			page 14
 
 
- 607 02c8 FFF7FEFF 		bl	HAL_TIM_Base_Start
- 608              	.LVL68:
-  75:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Start(DAC_OUT2_htim); // 启动定时器
- 609              		.loc 1 75 5 is_stmt 1 view .LVU160
- 610              		.loc 1 75 23 is_stmt 0 view .LVU161
- 611 02cc 2046     		mov	r0, r4
- 612 02ce FFF7FEFF 		bl	HAL_TIM_Base_Start
- 613              	.LVL69:
-  76:My_Top/System/SinDac.cpp **** 
-  77:My_Top/System/SinDac.cpp **** }
- 614              		.loc 1 77 1 view .LVU162
- 615 02d2 09B0     		add	sp, sp, #36
- 616              		.cfi_def_cfa_offset 36
- 617              		@ sp needed
- 618 02d4 BDEC028B 		vldm	sp!, {d8}
- 619              		.cfi_restore 80
- 620              		.cfi_restore 81
- 621              		.cfi_def_cfa_offset 28
- 622 02d8 BDE8F083 		pop	{r4, r5, r6, r7, r8, r9, pc}
- 623              	.L36:
- 624              		.align	2
- 625              	.L35:
- 626 02dc 00000000 		.word	htim6
- 627 02e0 00000000 		.word	htim7
- 628 02e4 00000000 		.word	0
- 629 02e8 33335340 		.word	1079194419
- 630 02ec 00000000 		.word	.LANCHOR0
- 631 02f0 00000000 		.word	hdac1
- 632              		.cfi_endproc
- 633              	.LFE1319:
- 635              		.bss
- 636              		.align	2
- 637              		.set	.LANCHOR0,. + 0
- 640              	_ZL8waveBuf1:
- 641 0000 00000000 		.space	1024
- 641      00000000 
- 641      00000000 
- 641      00000000 
- 641      00000000 
- 644              	_ZL8waveBuf2:
- 645 0400 00000000 		.space	512
- 645      00000000 
- 645      00000000 
- 645      00000000 
- 645      00000000 
- 646              		.text
- 647              	.Letext0:
- 648              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
- 649              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
- 650              		.file 5 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
- 651              		.file 6 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
- 652              		.file 7 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
- 653              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dac.h"
- 654              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
- 655              		.file 10 "Core/Inc/tim.h"
- 656              		.file 11 "Core/Inc/dac.h"
- 657              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
-ARM GAS  /tmp/cc8kL5tv.s 			page 15
+ 611              	.LVL69:
+  69:My_Top/System/SinDac.cpp **** 
+  70:My_Top/System/SinDac.cpp ****     HAL_DAC_Start_DMA(DAC1_hdac, DAC_CHANNEL_1, (uint32_t *)waveBuf1, WAVE_POINTS1, DAC_ALIGN_12B_R
+ 612              		.loc 1 70 5 is_stmt 1 view .LVU159
+ 613              		.loc 1 70 22 is_stmt 0 view .LVU160
+ 614 02ce 0096     		str	r6, [sp]
+ 615 02d0 4FF40073 		mov	r3, #512
+ 616 02d4 3A46     		mov	r2, r7
+ 617 02d6 3146     		mov	r1, r6
+ 618 02d8 4846     		mov	r0, r9
+ 619 02da FFF7FEFF 		bl	HAL_DAC_Start_DMA
+ 620              	.LVL70:
+  71:My_Top/System/SinDac.cpp ****     HAL_DAC_Start_DMA(DAC1_hdac, DAC_CHANNEL_2, (uint32_t *)waveBuf2, WAVE_POINTS2, DAC_ALIGN_12B_R
+ 621              		.loc 1 71 5 is_stmt 1 view .LVU161
+ 622              		.loc 1 71 22 is_stmt 0 view .LVU162
+ 623 02de 0096     		str	r6, [sp]
+ 624 02e0 4FF48073 		mov	r3, #256
+ 625 02e4 4246     		mov	r2, r8
+ 626 02e6 1021     		movs	r1, #16
+ 627 02e8 4846     		mov	r0, r9
+ 628 02ea FFF7FEFF 		bl	HAL_DAC_Start_DMA
+ 629              	.LVL71:
+  72:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Start(DAC_OUT1_htim); // 启动定时器
+ 630              		.loc 1 72 5 is_stmt 1 view .LVU163
+ 631              		.loc 1 72 23 is_stmt 0 view .LVU164
+ 632 02ee 2846     		mov	r0, r5
+ 633 02f0 FFF7FEFF 		bl	HAL_TIM_Base_Start
+ 634              	.LVL72:
+  73:My_Top/System/SinDac.cpp ****     HAL_TIM_Base_Start(DAC_OUT2_htim); // 启动定时器
+ 635              		.loc 1 73 5 is_stmt 1 view .LVU165
+ 636              		.loc 1 73 23 is_stmt 0 view .LVU166
+ 637 02f4 2046     		mov	r0, r4
+ 638 02f6 FFF7FEFF 		bl	HAL_TIM_Base_Start
+ 639              	.LVL73:
+  74:My_Top/System/SinDac.cpp **** 
+  75:My_Top/System/SinDac.cpp **** }
+ 640              		.loc 1 75 1 view .LVU167
+ 641 02fa 09B0     		add	sp, sp, #36
+ 642              		.cfi_def_cfa_offset 36
+ 643              		@ sp needed
+ 644 02fc BDEC028B 		vldm	sp!, {d8}
+ 645              		.cfi_restore 80
+ 646              		.cfi_restore 81
+ 647              		.cfi_def_cfa_offset 28
+ 648 0300 BDE8F083 		pop	{r4, r5, r6, r7, r8, r9, pc}
+ 649              	.L41:
+ 650              		.align	2
+ 651              	.L40:
+ 652 0304 00000000 		.word	htim6
+ 653 0308 00000000 		.word	htim7
+ 654 030c 00000000 		.word	0
+ 655 0310 33335340 		.word	1079194419
+ 656 0314 00000000 		.word	.LANCHOR0
+ 657 0318 00000000 		.word	hdac1
+ 658              		.cfi_endproc
+ 659              	.LFE1319:
+ 661              		.bss
+ARM GAS  /tmp/ccZi31x1.s 			page 15
 
 
- 658              		.file 13 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
- 659              		.file 14 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
- 660              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
- 661              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
- 662              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
- 663              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
- 664              		.file 19 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
- 665              		.file 20 "My_Top/System/SinDac.hpp"
- 666              		.file 21 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h"
-ARM GAS  /tmp/cc8kL5tv.s 			page 16
+ 662              		.align	2
+ 663              		.set	.LANCHOR0,. + 0
+ 666              	_ZL8waveBuf1:
+ 667 0000 00000000 		.space	1024
+ 667      00000000 
+ 667      00000000 
+ 667      00000000 
+ 667      00000000 
+ 670              	_ZL8waveBuf2:
+ 671 0400 00000000 		.space	512
+ 671      00000000 
+ 671      00000000 
+ 671      00000000 
+ 671      00000000 
+ 672              		.text
+ 673              	.Letext0:
+ 674              		.file 3 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 675              		.file 4 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 676              		.file 5 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 677              		.file 6 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ 678              		.file 7 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 679              		.file 8 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dac.h"
+ 680              		.file 9 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
+ 681              		.file 10 "Core/Inc/tim.h"
+ 682              		.file 11 "Core/Inc/dac.h"
+ 683              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+ 684              		.file 13 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
+ 685              		.file 14 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
+ 686              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
+ 687              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
+ 688              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
+ 689              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
+ 690              		.file 19 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
+ 691              		.file 20 "My_Top/System/SinDac.hpp"
+ 692              		.file 21 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h"
+ARM GAS  /tmp/ccZi31x1.s 			page 16
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 SinDac.cpp
-     /tmp/cc8kL5tv.s:20     .text:00000000 $t
-     /tmp/cc8kL5tv.s:25     .text:00000000 f1
-     /tmp/cc8kL5tv.s:86     .text:00000044 $d
-     /tmp/cc8kL5tv.s:95     .text:0000005c $t
-     /tmp/cc8kL5tv.s:100    .text:0000005c fast_sin
-     /tmp/cc8kL5tv.s:177    .text:000000bc $d
-     /tmp/cc8kL5tv.s:182    .text:000000c4 $t
-     /tmp/cc8kL5tv.s:188    .text:000000c4 _Z14CreateSinParamfff
-     /tmp/cc8kL5tv.s:245    .text:00000110 $d
-     /tmp/cc8kL5tv.s:249    .text:00000114 $t
-     /tmp/cc8kL5tv.s:255    .text:00000114 _Z10Set_SinDacP9WaveParamPtt
-     /tmp/cc8kL5tv.s:379    .text:00000198 $d
-     /tmp/cc8kL5tv.s:385    .text:000001a4 $t
-     /tmp/cc8kL5tv.s:391    .text:000001a4 _Z11SinDac_Initmm
-     /tmp/cc8kL5tv.s:626    .text:000002dc $d
-     /tmp/cc8kL5tv.s:636    .bss:00000000 $d
-     /tmp/cc8kL5tv.s:640    .bss:00000000 _ZL8waveBuf1
-     /tmp/cc8kL5tv.s:644    .bss:00000400 _ZL8waveBuf2
+     /tmp/ccZi31x1.s:20     .text:00000000 $t
+     /tmp/ccZi31x1.s:25     .text:00000000 f1
+     /tmp/ccZi31x1.s:86     .text:00000044 $d
+     /tmp/ccZi31x1.s:95     .text:0000005c $t
+     /tmp/ccZi31x1.s:100    .text:0000005c fast_sin
+     /tmp/ccZi31x1.s:177    .text:000000bc $d
+     /tmp/ccZi31x1.s:182    .text:000000c4 $t
+     /tmp/ccZi31x1.s:188    .text:000000c4 _Z14CreateSinParamfff
+     /tmp/ccZi31x1.s:269    .text:00000130 $d
+     /tmp/ccZi31x1.s:275    .text:0000013c $t
+     /tmp/ccZi31x1.s:281    .text:0000013c _Z10Set_SinDacP9WaveParamPtt
+     /tmp/ccZi31x1.s:405    .text:000001c0 $d
+     /tmp/ccZi31x1.s:411    .text:000001cc $t
+     /tmp/ccZi31x1.s:417    .text:000001cc _Z11SinDac_Initmm
+     /tmp/ccZi31x1.s:652    .text:00000304 $d
+     /tmp/ccZi31x1.s:662    .bss:00000000 $d
+     /tmp/ccZi31x1.s:666    .bss:00000000 _ZL8waveBuf1
+     /tmp/ccZi31x1.s:670    .bss:00000400 _ZL8waveBuf2
 
 UNDEFINED SYMBOLS
 HAL_RCC_GetSysClockFreq

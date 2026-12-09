@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccmkneku.s 			page 1
+ARM GAS  /tmp/cchXawhk.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   34              		.loc 2 22 5 view .LVU1
   23:Lib/compute/fast_sin.h ****     u = u * x + -2.4703144e-08f;
   35              		.loc 2 23 5 view .LVU2
-ARM GAS  /tmp/ccmkneku.s 			page 2
+ARM GAS  /tmp/cchXawhk.s 			page 2
 
 
   36              		.loc 2 23 11 is_stmt 0 view .LVU3
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   85              	.L2:
   86 0044 7ABF142F 		.word	789888890
   87 0048 CA32D432 		.word	852767434
-ARM GAS  /tmp/ccmkneku.s 			page 3
+ARM GAS  /tmp/cchXawhk.s 			page 3
 
 
   88 004c 35C53836 		.word	909690165
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  134              		.loc 2 38 7 view .LVU33
  135 0080 77EEC77A 		vsub.f32	s15, s15, s14
  136              	.LVL20:
-ARM GAS  /tmp/ccmkneku.s 			page 4
+ARM GAS  /tmp/cchXawhk.s 			page 4
 
 
   39:Lib/compute/fast_sin.h ****     u = u * x + 0.041666519f;
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   55:Lib/compute/fast_sin.h **** static inline float fast_cos(float x)
   56:Lib/compute/fast_sin.h **** {
   57:Lib/compute/fast_sin.h ****     // si = (int)(x / pi)
-ARM GAS  /tmp/ccmkneku.s 			page 5
+ARM GAS  /tmp/cchXawhk.s 			page 5
 
 
   58:Lib/compute/fast_sin.h ****     int si = (int)(x * 0.31830988f);
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   73:Lib/compute/fast_sin.h ****     {
   74:Lib/compute/fast_sin.h ****         x = x > 0.0f ? x - MF_PI : x + MF_PI;
  216              		.loc 2 74 9 view .LVU52
-ARM GAS  /tmp/ccmkneku.s 			page 6
+ARM GAS  /tmp/cchXawhk.s 			page 6
 
 
  217              		.loc 2 74 22 is_stmt 0 view .LVU53
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  266              		.loc 2 74 22 discriminator 2 view .LVU69
  267 0130 DFED037A 		vldr.32	s15, .L14+4
  268 0134 38EE278A 		vadd.f32	s16, s16, s15
-ARM GAS  /tmp/ccmkneku.s 			page 7
+ARM GAS  /tmp/cchXawhk.s 			page 7
 
 
  269              	.LVL34:
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   29:Lib/compute/pid/pid.hpp ****     {
   30:Lib/compute/pid/pid.hpp ****         _error = error;
  296              		.loc 3 30 9 view .LVU72
-ARM GAS  /tmp/ccmkneku.s 			page 8
+ARM GAS  /tmp/cchXawhk.s 			page 8
 
 
  297              		.loc 3 30 16 is_stmt 0 view .LVU73
@@ -478,7 +478,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  343              		.loc 3 38 9 is_stmt 1 view .LVU95
  344              		.loc 3 38 17 is_stmt 0 view .LVU96
  345 0054 D0ED026A 		vldr.32	s13, [r0, #8]
-ARM GAS  /tmp/ccmkneku.s 			page 9
+ARM GAS  /tmp/cchXawhk.s 			page 9
 
 
  346              		.loc 3 38 33 view .LVU97
@@ -538,7 +538,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  383              		.loc 3 55 5 view .LVU116
  384 0096 7047     		bx	lr
  385              	.LVL37:
-ARM GAS  /tmp/ccmkneku.s 			page 10
+ARM GAS  /tmp/cchXawhk.s 			page 10
 
 
  386              	.L29:
@@ -598,7 +598,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   26:Lib/compute/pid/foc_math.hpp **** 
   27:Lib/compute/pid/foc_math.hpp **** 
   28:Lib/compute/pid/foc_math.hpp ****     // ============================================================
-ARM GAS  /tmp/ccmkneku.s 			page 11
+ARM GAS  /tmp/cchXawhk.s 			page 11
 
 
   29:Lib/compute/pid/foc_math.hpp ****     // Park 变换
@@ -658,7 +658,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  429 0010 B6EE006A 		vmov.f32	s12, #5.0e-1
  430 0014 27EE066A 		vmul.f32	s12, s14, s12
  431              		.loc 4 65 15 view .LVU130
-ARM GAS  /tmp/ccmkneku.s 			page 12
+ARM GAS  /tmp/cchXawhk.s 			page 12
 
 
  432 0018 77EEC66A 		vsub.f32	s13, s15, s12
@@ -718,7 +718,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  468 0056 DFE803F0 		tbb	[pc, r3]
  469              	.L38:
  470 005a 39       		.byte	(.L44-.L38)/2
-ARM GAS  /tmp/ccmkneku.s 			page 13
+ARM GAS  /tmp/cchXawhk.s 			page 13
 
 
  471 005b 91       		.byte	(.L43-.L38)/2
@@ -778,7 +778,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  508              		.loc 4 98 13 view .LVU152
  509              		.loc 4 98 19 is_stmt 0 view .LVU153
  510 0078 77EE276A 		vadd.f32	s13, s14, s15
-ARM GAS  /tmp/ccmkneku.s 			page 14
+ARM GAS  /tmp/cchXawhk.s 			page 14
 
 
  511              	.LVL46:
@@ -838,7 +838,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  550 00b2 77EE877A 		vadd.f32	s15, s15, s14
  551              	.LVL53:
  552              		.loc 4 113 30 view .LVU171
-ARM GAS  /tmp/ccmkneku.s 			page 15
+ARM GAS  /tmp/cchXawhk.s 			page 15
 
 
  553 00b6 77EEA67A 		vadd.f32	s15, s15, s13
@@ -898,7 +898,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  132:Lib/compute/pid/foc_math.hpp ****                 k_svpwm = ts / sum;
  589              		.loc 4 132 17 is_stmt 1 view .LVU185
  590              		.loc 4 132 30 is_stmt 0 view .LVU186
-ARM GAS  /tmp/ccmkneku.s 			page 16
+ARM GAS  /tmp/cchXawhk.s 			page 16
 
 
  591 00e6 F0EE475A 		vmov.f32	s11, s14
@@ -958,7 +958,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  633              	.LBE86:
  634 0126 7047     		bx	lr
  635              	.LVL66:
-ARM GAS  /tmp/ccmkneku.s 			page 17
+ARM GAS  /tmp/cchXawhk.s 			page 17
 
 
  636              	.L42:
@@ -1018,7 +1018,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  676 015a B6EE006A 		vmov.f32	s12, #5.0e-1
  677              	.LVL72:
  678              		.loc 4 158 19 view .LVU224
-ARM GAS  /tmp/ccmkneku.s 			page 18
+ARM GAS  /tmp/cchXawhk.s 			page 18
 
 
  679 015e 67EE867A 		vmul.f32	s15, s15, s12
@@ -1078,7 +1078,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  170:Lib/compute/pid/foc_math.hpp ****                 k_svpwm = ts / sum;
  722              		.loc 4 170 17 is_stmt 1 view .LVU241
  723              		.loc 4 170 30 is_stmt 0 view .LVU242
-ARM GAS  /tmp/ccmkneku.s 			page 19
+ARM GAS  /tmp/cchXawhk.s 			page 19
 
 
  724 0196 F0EE465A 		vmov.f32	s11, s12
@@ -1138,7 +1138,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  771              	.L39:
  772              	.LBB91:
  773              	.LBB92:
-ARM GAS  /tmp/ccmkneku.s 			page 20
+ARM GAS  /tmp/cchXawhk.s 			page 20
 
 
  178:Lib/compute/pid/foc_math.hpp ****         }
@@ -1198,7 +1198,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  814              		.loc 4 191 13 is_stmt 1 view .LVU281
  815              		.loc 4 191 25 is_stmt 0 view .LVU282
  816 0212 37EE876A 		vadd.f32	s12, s15, s14
-ARM GAS  /tmp/ccmkneku.s 			page 21
+ARM GAS  /tmp/cchXawhk.s 			page 21
 
 
  817              	.LVL95:
@@ -1258,7 +1258,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  860 024e C0ED0D7A 		vstr.32	s15, [r0, #52]
  203:Lib/compute/pid/foc_math.hpp ****                 t4 = k_svpwm * t4;
  861              		.loc 4 203 17 is_stmt 1 view .LVU300
-ARM GAS  /tmp/ccmkneku.s 			page 22
+ARM GAS  /tmp/cchXawhk.s 			page 22
 
 
  862              		.loc 4 203 20 is_stmt 0 view .LVU301
@@ -1318,7 +1318,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  210:Lib/compute/pid/foc_math.hpp ****         }
  211:Lib/compute/pid/foc_math.hpp **** 
  212:Lib/compute/pid/foc_math.hpp ****     }
-ARM GAS  /tmp/ccmkneku.s 			page 23
+ARM GAS  /tmp/cchXawhk.s 			page 23
 
 
  910              		.loc 4 212 5 view .LVU319
@@ -1378,7 +1378,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   37:My_Top/Motor_Control/FocMotor_ClosedLoop.hpp ****     LPF_PLL = 2 //低通滤波+PLL锁相环
   38:My_Top/Motor_Control/FocMotor_ClosedLoop.hpp **** };
   39:My_Top/Motor_Control/FocMotor_ClosedLoop.hpp **** 
-ARM GAS  /tmp/ccmkneku.s 			page 24
+ARM GAS  /tmp/cchXawhk.s 			page 24
 
 
   40:My_Top/Motor_Control/FocMotor_ClosedLoop.hpp **** 
@@ -1438,7 +1438,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  968 004c C0F88030 		str	r3, [r0, #128]
   49:My_Top/Motor_Control/FocMotor_ClosedLoop.hpp ****             _pid_loc(pid_loc),_dpid_loc(dpid_loc),_lqr(lqr)
  969              		.loc 5 49 13 view .LVU328
-ARM GAS  /tmp/ccmkneku.s 			page 25
+ARM GAS  /tmp/cchXawhk.s 			page 25
 
 
  970 0050 029B     		ldr	r3, [sp, #8]
@@ -1498,7 +1498,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1001 0084 C0F8F840 		str	r4, [r0, #248]
   23:Lib/compute/wave/wave_generator.hpp ****         _period_tick = 1000;              // 默认周期
  1002              		.loc 6 23 9 is_stmt 1 view .LVU338
-ARM GAS  /tmp/ccmkneku.s 			page 26
+ARM GAS  /tmp/cchXawhk.s 			page 26
 
 
  1003              		.loc 6 23 22 is_stmt 0 view .LVU339
@@ -1558,7 +1558,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
    6:Lib/compute/pid/pll.hpp **** 
    7:Lib/compute/pid/pll.hpp **** #define Motor_RPM (2880) //电机最大转速 实测电机最高1.21圈/s =73rpm
    8:Lib/compute/pid/pll.hpp **** 
-ARM GAS  /tmp/ccmkneku.s 			page 27
+ARM GAS  /tmp/cchXawhk.s 			page 27
 
 
    9:Lib/compute/pid/pll.hpp **** #define Motor_PolesNub (21) //极对数
@@ -1618,7 +1618,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1073 00fc C0F860E1 		str	lr, [r0, #352]	@ float
  1074 0100 C0F86431 		str	r3, [r0, #356]	@ float
  1075              	.LVL116:
-ARM GAS  /tmp/ccmkneku.s 			page 28
+ARM GAS  /tmp/cchXawhk.s 			page 28
 
 
    7:Lib/compute/pid/foc_math.hpp **** {
@@ -1678,7 +1678,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   27:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
   28:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** // FOC_Motor M2(&M2_PWM, &encoder2,&phaseCurrent2,&pid_iq_M2,&pid_id_M2, &pid_spd_M2, &pid_loc_M2,&
   29:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
-ARM GAS  /tmp/ccmkneku.s 			page 29
+ARM GAS  /tmp/cchXawhk.s 			page 29
 
 
   30:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
@@ -1738,7 +1738,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   84:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** void FOC_Motor::setPwm()
   85:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** {
   86:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
-ARM GAS  /tmp/ccmkneku.s 			page 30
+ARM GAS  /tmp/cchXawhk.s 			page 30
 
 
   87:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     uint32_t ccr1, ccr2, ccr3;// pwm的实际占空比值
@@ -1798,7 +1798,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  141:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _motor_config->Tim_base->CCER |= (TIM_CCER_CC3E | TIM_CCER_CC3NE); // 开 CH3 + CH3N
  142:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     }else
  143:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     {
-ARM GAS  /tmp/ccmkneku.s 			page 31
+ARM GAS  /tmp/cchXawhk.s 			page 31
 
 
  144:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         // 只关输出（置0），不关定时器
@@ -1858,7 +1858,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  198:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  199:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         theta_m_offic_temp = theta_no_offic - theta_m_last; 
  200:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         theta_m_last = theta_no_offic; // 更新上一次的机械角度
-ARM GAS  /tmp/ccmkneku.s 			page 32
+ARM GAS  /tmp/cchXawhk.s 			page 32
 
 
  201:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         theta_m_offic = wrap_to_PI(theta_m_offic_temp);// 将差值规整到 [-PI, PI) 区间
@@ -1918,7 +1918,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  255:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         Open_i = 0.0f;
  256:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  257:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     fast_sin_cos(Open_i, &_sine, &_cosine); // 获取正弦和余弦值
-ARM GAS  /tmp/ccmkneku.s 			page 33
+ARM GAS  /tmp/cchXawhk.s 			page 33
 
 
  258:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     foc_math.IPark(u_d,u_q,_sine,_cosine);
@@ -1978,7 +1978,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  312:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     Now_Iq = foc_math.i_q; 
  313:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     Now_Id = foc_math.i_d;
  314:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     _error_Iq = _target_Iq - Now_Iq; // 1.用给定的_target_Iq 输入给电流环 执行电流闭
-ARM GAS  /tmp/ccmkneku.s 			page 34
+ARM GAS  /tmp/cchXawhk.s 			page 34
 
 
  315:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     _error_Id = _target_Id - Now_Id;
@@ -2023,7 +2023,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  354:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  355:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     if(work_mode == position_loop && (wave_mode_temp == 1 || wave_mode_temp == 2))
  356:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     {
- 357:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         set_wave_mode(wave_mode_temp, FOC_POSITION_LOOP_FREQ_HZ*2, 20.0f, 0.0f);
+ 357:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         set_wave_mode(wave_mode_temp, FOC_POSITION_LOOP_FREQ_HZ*2, 0.1f, 0.1f);
  358:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _target_location2 = _wave_gen.next(1);
  359:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     }
  360:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
@@ -2038,7 +2038,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  369:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     }
  370:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  371:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     if (_dpid_loc)
-ARM GAS  /tmp/ccmkneku.s 			page 35
+ARM GAS  /tmp/cchXawhk.s 			page 35
 
 
  372:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _target_speed = _dpid_loc->update(error_loc); //分段PID优先
@@ -2098,7 +2098,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1114              	.LBB104:
  1115              	.LBI104:
  1116              		.file 8 "My_Top/System/encoder.hpp"
-ARM GAS  /tmp/ccmkneku.s 			page 36
+ARM GAS  /tmp/cchXawhk.s 			page 36
 
 
    1:My_Top/System/encoder.hpp **** #pragma once
@@ -2158,7 +2158,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   48:My_Top/System/encoder.hpp ****     {
   49:My_Top/System/encoder.hpp ****         encoder.rcv_cnt = 0;
  1124              		.loc 8 49 9 is_stmt 1 view .LVU368
-ARM GAS  /tmp/ccmkneku.s 			page 37
+ARM GAS  /tmp/cchXawhk.s 			page 37
 
 
  1125              		.loc 8 49 25 is_stmt 0 view .LVU369
@@ -2218,7 +2218,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   17:My_Top/System/current_read.hpp ****     float IC;
   18:My_Top/System/current_read.hpp ****     float VM; //母线电压
   19:My_Top/System/current_read.hpp ****     float IA_filtered; //低通滤波的电流
-ARM GAS  /tmp/ccmkneku.s 			page 38
+ARM GAS  /tmp/cchXawhk.s 			page 38
 
 
   20:My_Top/System/current_read.hpp ****     float IB_filtered;
@@ -2278,7 +2278,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   12:Lib/compute/pid/pid.hpp ****           _error(0.0f), _prev_error(0.0f), P_OUT(0.0f), I_OUT(0.0f), D_OUT(0.0f),
  1192              		.loc 3 12 72 view .LVU390
  1193 01a0 DFED5E7A 		vldr.32	s15, .L79+32
-ARM GAS  /tmp/ccmkneku.s 			page 39
+ARM GAS  /tmp/cchXawhk.s 			page 39
 
 
  1194 01a4 C2ED427A 		vstr.32	s15, [r2, #264]
@@ -2338,7 +2338,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1232              		.loc 3 12 47 view .LVU406
  1233 01de C2F83CC1 		str	ip, [r2, #316]	@ float
   12:Lib/compute/pid/pid.hpp ****           _error(0.0f), _prev_error(0.0f), P_OUT(0.0f), I_OUT(0.0f), D_OUT(0.0f),
-ARM GAS  /tmp/ccmkneku.s 			page 40
+ARM GAS  /tmp/cchXawhk.s 			page 40
 
 
  1234              		.loc 3 12 61 view .LVU407
@@ -2398,7 +2398,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   12:Lib/compute/pid/pid.hpp ****           _error(0.0f), _prev_error(0.0f), P_OUT(0.0f), I_OUT(0.0f), D_OUT(0.0f),
  1273              		.loc 3 12 38 view .LVU423
  1274 021e DFF824E1 		ldr	lr, .L79+72
-ARM GAS  /tmp/ccmkneku.s 			page 41
+ARM GAS  /tmp/cchXawhk.s 			page 41
 
 
  1275 0222 C2F874E1 		str	lr, [r2, #372]	@ float
@@ -2458,7 +2458,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1314 0262 82ED697A 		vstr.32	s14, [r2, #420]
   12:Lib/compute/pid/pid.hpp ****           _error(0.0f), _prev_error(0.0f), P_OUT(0.0f), I_OUT(0.0f), D_OUT(0.0f),
  1315              		.loc 3 12 20 view .LVU439
-ARM GAS  /tmp/ccmkneku.s 			page 42
+ARM GAS  /tmp/cchXawhk.s 			page 42
 
 
  1316 0266 C2F8A831 		str	r3, [r2, #424]	@ float
@@ -2518,7 +2518,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1355              		.file 10 "Lib/compute/pid/LQR.hpp"
    1:Lib/compute/pid/LQR.hpp **** #pragma once 
    2:Lib/compute/pid/LQR.hpp **** #include "ex_math.hpp"
-ARM GAS  /tmp/ccmkneku.s 			page 43
+ARM GAS  /tmp/cchXawhk.s 			page 43
 
 
    3:Lib/compute/pid/LQR.hpp **** 
@@ -2578,7 +2578,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1397 02f6 5DF804FB 		ldr	pc, [sp], #4
  1398              	.L80:
  1399 02fa 00BF     		.align	2
-ARM GAS  /tmp/ccmkneku.s 			page 44
+ARM GAS  /tmp/cchXawhk.s 			page 44
 
 
  1400              	.L79:
@@ -2638,7 +2638,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1452              		.loc 1 88 5 view .LVU467
   88:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     motor_duty_b = constraint_value(motor_duty_b, 0.0f, 0.92f);
  1453              		.loc 1 88 20 is_stmt 0 view .LVU468
-ARM GAS  /tmp/ccmkneku.s 			page 45
+ARM GAS  /tmp/cchXawhk.s 			page 45
 
 
  1454 035c 90ED279A 		vldr.32	s18, [r0, #156]
@@ -2698,7 +2698,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1496 03b8 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
  1497 03bc 09D4     		bmi	.L114
   90:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     if(Time_ARR==0) return;
-ARM GAS  /tmp/ccmkneku.s 			page 46
+ARM GAS  /tmp/cchXawhk.s 			page 46
 
 
  1498              		.loc 1 90 20 discriminator 2 view .LVU481
@@ -2758,7 +2758,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   95:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     ccr3 = (uint32_t)(motor_duty_c * coeff);
  1539              		.loc 1 95 36 is_stmt 0 view .LVU495
  1540 0402 68EEA78A 		vmul.f32	s17, s17, s15
-ARM GAS  /tmp/ccmkneku.s 			page 47
+ARM GAS  /tmp/cchXawhk.s 			page 47
 
 
   95:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     ccr3 = (uint32_t)(motor_duty_c * coeff);
@@ -2818,7 +2818,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   98:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     __HAL_TIM_SET_COMPARE(_motor_config->htim, _motor_config->ch_hin2, ccr2);
  1588              		.loc 1 98 5 discriminator 5 view .LVU503
  1589 0444 1368     		ldr	r3, [r2]
-ARM GAS  /tmp/ccmkneku.s 			page 48
+ARM GAS  /tmp/cchXawhk.s 			page 48
 
 
  1590 0446 1B68     		ldr	r3, [r3]
@@ -2878,7 +2878,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1639 048a 1B68     		ldr	r3, [r3]
  1640 048c C3ED0D8A 		vstr.32	s17, [r3, #52]	@ int
  1641 0490 17E0     		b	.L104
-ARM GAS  /tmp/ccmkneku.s 			page 49
+ARM GAS  /tmp/cchXawhk.s 			page 49
 
 
  1642              	.L102:
@@ -2938,7 +2938,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1690 04d9 22       		.byte	(.L105-.L107)/2
  1691 04da 18       		.byte	(.L108-.L107)/2
  1692 04db 22       		.byte	(.L105-.L107)/2
-ARM GAS  /tmp/ccmkneku.s 			page 50
+ARM GAS  /tmp/cchXawhk.s 			page 50
 
 
  1693 04dc 22       		.byte	(.L105-.L107)/2
@@ -2998,7 +2998,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1740              		.cfi_def_cfa_offset 8
  1741 051e 10BD     		pop	{r4, pc}
  1742              	.LVL137:
-ARM GAS  /tmp/ccmkneku.s 			page 51
+ARM GAS  /tmp/cchXawhk.s 			page 51
 
 
  1743              	.L120:
@@ -3058,7 +3058,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1788              		.loc 1 106 22 discriminator 4 view .LVU532
  1789 053e FFF7FEFF 		bl	HAL_GPIO_WritePin
  1790              	.LVL141:
-ARM GAS  /tmp/ccmkneku.s 			page 52
+ARM GAS  /tmp/cchXawhk.s 			page 52
 
 
  107:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
@@ -3118,7 +3118,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1834              		.loc 1 117 13 is_stmt 0 view .LVU545
  1835 0556 4FF07E51 		mov	r1, #1065353216
  1836 055a C160     		str	r1, [r0, #12]	@ float
-ARM GAS  /tmp/ccmkneku.s 			page 53
+ARM GAS  /tmp/cchXawhk.s 			page 53
 
 
  119:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     foc_math.SVPWM();
@@ -3178,7 +3178,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  1872              		.loc 1 122 29 is_stmt 0 view .LVU564
  1873 057c D4F85431 		ldr	r3, [r4, #340]	@ float
  122:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     motor_duty_c = foc_math.duty_c;
-ARM GAS  /tmp/ccmkneku.s 			page 54
+ARM GAS  /tmp/cchXawhk.s 			page 54
 
 
  1874              		.loc 1 122 18 view .LVU565
@@ -3238,7 +3238,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  127:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     theta_zero = theta_temp * Motor_ExpNum;  //取最后一次的值
  1914              		.loc 1 127 35 discriminator 1 view .LVU580
  1915 05be F3E7     		b	.L126
-ARM GAS  /tmp/ccmkneku.s 			page 55
+ARM GAS  /tmp/cchXawhk.s 			page 55
 
 
  1916              	.L132:
@@ -3298,7 +3298,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  140:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _motor_config->Tim_base->CCER |= (TIM_CCER_CC3E | TIM_CCER_CC3NE); // 开 CH3 + CH3N
  1960              		.loc 1 140 24 is_stmt 0 view .LVU593
  1961 05e4 5A68     		ldr	r2, [r3, #4]
-ARM GAS  /tmp/ccmkneku.s 			page 56
+ARM GAS  /tmp/cchXawhk.s 			page 56
 
 
  140:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _motor_config->Tim_base->CCER |= (TIM_CCER_CC3E | TIM_CCER_CC3NE); // 开 CH3 + CH3N
@@ -3358,7 +3358,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  147:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     }
  2000              		.loc 1 147 34 view .LVU610
  2001 0618 136A     		ldr	r3, [r2, #32]
-ARM GAS  /tmp/ccmkneku.s 			page 57
+ARM GAS  /tmp/cchXawhk.s 			page 57
 
 
  147:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     }
@@ -3418,7 +3418,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2048 0640 A066     		str	r0, [r4, #104]	@ float
  157:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     _target_Id = 0.0f;
  2049              		.loc 1 157 5 is_stmt 1 view .LVU621
-ARM GAS  /tmp/ccmkneku.s 			page 58
+ARM GAS  /tmp/cchXawhk.s 			page 58
 
 
  157:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     _target_Id = 0.0f;
@@ -3478,7 +3478,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2092 065e 1362     		str	r3, [r2, #32]	@ float
  2093              		.loc 3 59 50 view .LVU641
  2094 0660 D361     		str	r3, [r2, #28]	@ float
-ARM GAS  /tmp/ccmkneku.s 			page 59
+ARM GAS  /tmp/cchXawhk.s 			page 59
 
 
  2095              		.loc 3 59 41 view .LVU642
@@ -3538,7 +3538,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2145              		.loc 3 59 31 view .LVU663
  2146 0684 D362     		str	r3, [r2, #44]	@ float
  2147              		.loc 3 59 23 view .LVU664
-ARM GAS  /tmp/ccmkneku.s 			page 60
+ARM GAS  /tmp/cchXawhk.s 			page 60
 
 
  2148 0686 9362     		str	r3, [r2, #40]	@ float
@@ -3598,7 +3598,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  166:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  2179              		.loc 1 166 1 view .LVU677
  2180 069a 10BD     		pop	{r4, pc}
-ARM GAS  /tmp/ccmkneku.s 			page 61
+ARM GAS  /tmp/cchXawhk.s 			page 61
 
 
  2181              	.LVL172:
@@ -3658,7 +3658,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2225              		.loc 1 173 27 is_stmt 0 view .LVU689
  2226 06b8 5A69     		ldr	r2, [r3, #20]	@ float
  173:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     _IC = _phase_current->IC_filtered;
-ARM GAS  /tmp/ccmkneku.s 			page 62
+ARM GAS  /tmp/cchXawhk.s 			page 62
 
 
  2227              		.loc 1 173 9 view .LVU690
@@ -3718,7 +3718,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2270              		.loc 1 185 5 view .LVU703
  2271              	.LVL177:
  187:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     fudu_test = _encoder->Get_Encoder_Radian();//获取编码器角度（弧度）
-ARM GAS  /tmp/ccmkneku.s 			page 63
+ARM GAS  /tmp/cchXawhk.s 			page 63
 
 
  2272              		.loc 1 187 5 view .LVU704
@@ -3778,7 +3778,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2315              		.loc 1 190 15 discriminator 3 view .LVU715
  2316 071e 10EE100A 		vmov	r0, s0
  2317 0722 FFF7FEFF 		bl	__aeabi_f2d
-ARM GAS  /tmp/ccmkneku.s 			page 64
+ARM GAS  /tmp/cchXawhk.s 			page 64
 
 
  2318              	.LVL186:
@@ -3838,7 +3838,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  192:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  2362              		.loc 1 192 13 discriminator 3 view .LVU726
  2363 0772 10EE100A 		vmov	r0, s0
-ARM GAS  /tmp/ccmkneku.s 			page 65
+ARM GAS  /tmp/cchXawhk.s 			page 65
 
 
  2364 0776 FFF7FEFF 		bl	__aeabi_f2d
@@ -3898,7 +3898,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2404 07b2 FFF7FEFF 		bl	__aeabi_f2d
  2405              	.LVL199:
  2406 07b6 94A3     		adr	r3, .L172
-ARM GAS  /tmp/ccmkneku.s 			page 66
+ARM GAS  /tmp/cchXawhk.s 			page 66
 
 
  2407 07b8 D3E90023 		ldrd	r2, [r3]
@@ -3958,7 +3958,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2450              		.loc 1 204 9 is_stmt 1 view .LVU751
  204:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         reg_final = theta_m; //将机械角度赋值给最终角度
  2451              		.loc 1 204 42 is_stmt 0 view .LVU752
-ARM GAS  /tmp/ccmkneku.s 			page 67
+ARM GAS  /tmp/cchXawhk.s 			page 67
 
 
  2452 0810 04F1B800 		add	r0, r4, #184
@@ -4018,7 +4018,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2494              	.LBB151:
  190:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     theta_temp = theta_no_offic * Motor_ExpNum - theta_zero;
  2495              		.loc 1 190 15 is_stmt 1 discriminator 1 view .LVU765
-ARM GAS  /tmp/ccmkneku.s 			page 68
+ARM GAS  /tmp/cchXawhk.s 			page 68
 
 
  2496 0842 DFED767A 		vldr.32	s15, .L172+20
@@ -4078,7 +4078,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  214:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         theta_deg_final = rad2deg(reg_final); //将弧度转换为360度
  2539              		.loc 1 214 9 is_stmt 1 view .LVU777
  2540              	.LBB143:
-ARM GAS  /tmp/ccmkneku.s 			page 69
+ARM GAS  /tmp/cchXawhk.s 			page 69
 
 
  214:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         theta_deg_final = rad2deg(reg_final); //将弧度转换为360度
@@ -4138,7 +4138,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  215:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         Angular_velocity_final = _pll_Angular_velocity; //将最终速度赋值给最终角速度
  2588              		.loc 1 215 25 view .LVU785
  2589 08da 6064     		str	r0, [r4, #68]	@ float
-ARM GAS  /tmp/ccmkneku.s 			page 70
+ARM GAS  /tmp/cchXawhk.s 			page 70
 
 
  216:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         break;
@@ -4198,7 +4198,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2628 0908 3FA3     		adr	r3, .L172
  2629 090a D3E90023 		ldrd	r2, [r3]
  2630 090e FFF7FEFF 		bl	__aeabi_dadd
-ARM GAS  /tmp/ccmkneku.s 			page 71
+ARM GAS  /tmp/cchXawhk.s 			page 71
 
 
  2631              	.LVL236:
@@ -4258,7 +4258,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2673              		.loc 1 226 42 is_stmt 0 view .LVU813
  2674 0962 04F1B800 		add	r0, r4, #184
  2675 0966 FFF7FEFF 		bl	_ZN13LowpassFilter6filterEf
-ARM GAS  /tmp/ccmkneku.s 			page 72
+ARM GAS  /tmp/cchXawhk.s 			page 72
 
 
  2676              	.LVL244:
@@ -4318,7 +4318,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2722              	.LBE146:
  2723 09d0 FFF7FEFF 		bl	__aeabi_d2f
  2724              	.LVL253:
-ARM GAS  /tmp/ccmkneku.s 			page 73
+ARM GAS  /tmp/cchXawhk.s 			page 73
 
 
  230:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         theta_deg_final = rad2deg(reg_final); //将弧度转换为360度
@@ -4378,7 +4378,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2766 09fc DFED077A 		vldr.32	s15, .L172+20
  2767 0a00 30EE270A 		vadd.f32	s0, s0, s15
  2768              	.LVL260:
-ARM GAS  /tmp/ccmkneku.s 			page 74
+ARM GAS  /tmp/cchXawhk.s 			page 74
 
 
  230:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         theta_deg_final = rad2deg(reg_final); //将弧度转换为360度
@@ -4438,7 +4438,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  253:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     if (Open_i >= 6.283185)
  2817              		.loc 1 253 12 is_stmt 0 view .LVU843
  2818 0a38 9FED287A 		vldr.32	s14, .L179+12
-ARM GAS  /tmp/ccmkneku.s 			page 75
+ARM GAS  /tmp/cchXawhk.s 			page 75
 
 
  2819 0a3c 77EE877A 		vadd.f32	s15, s15, s14
@@ -4498,7 +4498,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   46:Lib/compute/pid/foc_math.hpp **** 
  2860              		.loc 4 46 9 is_stmt 1 view .LVU857
   46:Lib/compute/pid/foc_math.hpp **** 
-ARM GAS  /tmp/ccmkneku.s 			page 76
+ARM GAS  /tmp/cchXawhk.s 			page 76
 
 
  2861              		.loc 4 46 13 is_stmt 0 view .LVU858
@@ -4558,7 +4558,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  261:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     motor_duty_c = foc_math.duty_c;
  2898              		.loc 1 261 29 is_stmt 0 view .LVU876
  2899 0ab4 D4F85431 		ldr	r3, [r4, #340]	@ float
-ARM GAS  /tmp/ccmkneku.s 			page 77
+ARM GAS  /tmp/cchXawhk.s 			page 77
 
 
  261:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     motor_duty_c = foc_math.duty_c;
@@ -4618,7 +4618,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2945              		.loc 1 271 5 is_stmt 1 view .LVU887
  271:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     u_q = 0.4f;
  2946              		.loc 1 271 9 is_stmt 0 view .LVU888
-ARM GAS  /tmp/ccmkneku.s 			page 78
+ARM GAS  /tmp/cchXawhk.s 			page 78
 
 
  2947 0ae4 0023     		movs	r3, #0
@@ -4678,7 +4678,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  2985 0b1a 76EEC56A 		vsub.f32	s13, s13, s10
   48:Lib/compute/pid/foc_math.hpp **** 
  2986              		.loc 4 48 17 view .LVU905
-ARM GAS  /tmp/ccmkneku.s 			page 79
+ARM GAS  /tmp/cchXawhk.s 			page 79
 
 
  2987 0b1e C4ED526A 		vstr.32	s13, [r4, #328]
@@ -4738,7 +4738,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3023              		.loc 1 279 5 is_stmt 1 view .LVU923
  279:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** }
  3024              		.loc 1 279 11 is_stmt 0 view .LVU924
-ARM GAS  /tmp/ccmkneku.s 			page 80
+ARM GAS  /tmp/cchXawhk.s 			page 80
 
 
  3025 0b52 2046     		mov	r0, r4
@@ -4798,7 +4798,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3069 0b74 0129     		cmp	r1, #1
  3070 0b76 0DD0     		beq	.L188
  390:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     case 0:
-ARM GAS  /tmp/ccmkneku.s 			page 81
+ARM GAS  /tmp/cchXawhk.s 			page 81
 
 
  3071              		.loc 1 390 5 is_stmt 0 view .LVU937
@@ -4858,7 +4858,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3102 0b8a 90F82130 		ldrb	r3, [r0, #33]	@ zero_extendqisi2
  382:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     {
  3103              		.loc 1 382 32 discriminator 1 view .LVU949
-ARM GAS  /tmp/ccmkneku.s 			page 82
+ARM GAS  /tmp/cchXawhk.s 			page 82
 
 
  3104 0b8e 9C45     		cmp	ip, r3
@@ -4918,7 +4918,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3148              	.LBB169:
  3149              	.LBI169:
   56:Lib/compute/wave/wave_generator.hpp ****     void set_offset(float offset) { _new_offset = offset; }                          // 设置偏�
-ARM GAS  /tmp/ccmkneku.s 			page 83
+ARM GAS  /tmp/cchXawhk.s 			page 83
 
 
  3150              		.loc 6 56 10 view .LVU967
@@ -4978,7 +4978,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3191 0bb0 C0F8FC30 		str	r3, [r0, #252]
  3192              	.LVL293:
   50:Lib/compute/wave/wave_generator.hpp **** 
-ARM GAS  /tmp/ccmkneku.s 			page 84
+ARM GAS  /tmp/cchXawhk.s 			page 84
 
 
  3193              		.loc 6 50 59 view .LVU984
@@ -5038,7 +5038,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   52:Lib/compute/wave/wave_generator.hpp **** 
  3235              		.loc 6 52 10 view .LVU1001
  3236              	.LBB184:
-ARM GAS  /tmp/ccmkneku.s 			page 85
+ARM GAS  /tmp/cchXawhk.s 			page 85
 
 
   52:Lib/compute/wave/wave_generator.hpp **** 
@@ -5098,7 +5098,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3279              		.thumb
  3280              		.thumb_func
  3282              	_ZN9FOC_Motor17My_FOC_Motor_InitEv:
-ARM GAS  /tmp/ccmkneku.s 			page 86
+ARM GAS  /tmp/cchXawhk.s 			page 86
 
 
  3283              	.LVL300:
@@ -5158,7 +5158,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   36:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     
  3322              		.loc 1 36 14 view .LVU1031
  3323 0bf2 C4F86821 		str	r2, [r4, #360]
-ARM GAS  /tmp/ccmkneku.s 			page 87
+ARM GAS  /tmp/cchXawhk.s 			page 87
 
 
   38:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     __HAL_TIM_SET_COMPARE(_motor_config->htim, _motor_config->ch_hin2, (uint32_t)0);
@@ -5218,7 +5218,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3373 0c34 0022     		movs	r2, #0
  3374 0c36 1A64     		str	r2, [r3, #64]
  3375 0c38 08E0     		b	.L200
-ARM GAS  /tmp/ccmkneku.s 			page 88
+ARM GAS  /tmp/cchXawhk.s 			page 88
 
 
  3376              	.L194:
@@ -5278,7 +5278,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3425 0c76 1B68     		ldr	r3, [r3]
  3426 0c78 0022     		movs	r2, #0
  3427 0c7a 9A63     		str	r2, [r3, #56]
-ARM GAS  /tmp/ccmkneku.s 			page 89
+ARM GAS  /tmp/cchXawhk.s 			page 89
 
 
  3428 0c7c 12E0     		b	.L208
@@ -5338,7 +5338,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3477 0cbd 22       		.byte	(.L209-.L211)/2
  3478 0cbe 22       		.byte	(.L209-.L211)/2
  3479 0cbf 22       		.byte	(.L209-.L211)/2
-ARM GAS  /tmp/ccmkneku.s 			page 90
+ARM GAS  /tmp/cchXawhk.s 			page 90
 
 
  3480 0cc0 1D       		.byte	(.L210-.L211)/2
@@ -5398,7 +5398,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3526 0cfc A36F     		ldr	r3, [r4, #120]
   42:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     HAL_TIM_PWM_Start(_motor_config->htim, _motor_config->ch_hin1);
  3527              		.loc 1 42 22 view .LVU1055
-ARM GAS  /tmp/ccmkneku.s 			page 91
+ARM GAS  /tmp/cchXawhk.s 			page 91
 
 
  3528 0cfe 0122     		movs	r2, #1
@@ -5458,7 +5458,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   47:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     HAL_TIMEx_PWMN_Start(_motor_config->htim, _motor_config->ch_hin3);
  3568              		.loc 1 47 25 view .LVU1070
  3569 0d32 D968     		ldr	r1, [r3, #12]
-ARM GAS  /tmp/ccmkneku.s 			page 92
+ARM GAS  /tmp/cchXawhk.s 			page 92
 
 
  3570 0d34 1868     		ldr	r0, [r3]
@@ -5518,7 +5518,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3610 0d6a E36F     		ldr	r3, [r4, #124]
   64:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  3611              		.loc 1 64 33 is_stmt 0 view .LVU1085
-ARM GAS  /tmp/ccmkneku.s 			page 93
+ARM GAS  /tmp/cchXawhk.s 			page 93
 
 
  3612 0d6c 154A     		ldr	r2, .L219+12
@@ -5578,7 +5578,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3652 0daa FFF7FEFF 		bl	_ZN9FOC_Motor13set_wave_modeEhmff
  3653              	.LVL316:
   77:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** }
-ARM GAS  /tmp/ccmkneku.s 			page 94
+ARM GAS  /tmp/cchXawhk.s 			page 94
 
 
  3654              		.loc 1 77 5 is_stmt 1 view .LVU1100
@@ -5638,7 +5638,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  289:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     if (work_mode == Ia_loop)
  3702              		.loc 1 289 20 view .LVU1109
  3703 0dde FCEEE77A 		vcvt.u32.f32	s15, s15
-ARM GAS  /tmp/ccmkneku.s 			page 95
+ARM GAS  /tmp/cchXawhk.s 			page 95
 
 
  3704 0de2 CDED017A 		vstr.32	s15, [sp, #4]	@ int
@@ -5698,7 +5698,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3742 0e16 9FED487A 		vldr.32	s14, .L228
  3743 0e1a 27EE877A 		vmul.f32	s14, s15, s14
   23:Lib/compute/pid/foc_math.hpp ****     }
-ARM GAS  /tmp/ccmkneku.s 			page 96
+ARM GAS  /tmp/cchXawhk.s 			page 96
 
 
  3744              		.loc 4 23 40 view .LVU1126
@@ -5758,7 +5758,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3782              		.loc 4 35 13 view .LVU1142
  3783 0e52 C4ED4F7A 		vstr.32	s15, [r4, #316]
  3784              	.LVL328:
-ARM GAS  /tmp/ccmkneku.s 			page 97
+ARM GAS  /tmp/cchXawhk.s 			page 97
 
 
   35:Lib/compute/pid/foc_math.hpp ****     }
@@ -5818,7 +5818,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3820 0e84 95EDDD0A 		vldr.32	s0, [r5, #884]
  3821 0e88 D4F88000 		ldr	r0, [r4, #128]
  3822 0e8c FFF7FEFF 		bl	_ZN3PID6updateEf
-ARM GAS  /tmp/ccmkneku.s 			page 98
+ARM GAS  /tmp/cchXawhk.s 			page 98
 
 
  3823              	.LVL331:
@@ -5878,7 +5878,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
   50:Lib/compute/pid/foc_math.hpp ****     } 
  3860              		.loc 4 50 16 view .LVU1179
  3861 0ec4 84ED530A 		vstr.32	s0, [r4, #332]
-ARM GAS  /tmp/ccmkneku.s 			page 99
+ARM GAS  /tmp/cchXawhk.s 			page 99
 
 
  3862              	.LVL335:
@@ -5938,7 +5938,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3900              		.loc 1 292 9 is_stmt 1 view .LVU1195
  292:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         {
  3901              		.loc 1 292 33 is_stmt 0 view .LVU1196
-ARM GAS  /tmp/ccmkneku.s 			page 100
+ARM GAS  /tmp/cchXawhk.s 			page 100
 
 
  3902 0ef2 6B1E     		subs	r3, r5, #1
@@ -5998,7 +5998,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3942              	.L224:
  306:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     }
  3943              		.loc 1 306 9 is_stmt 1 view .LVU1211
-ARM GAS  /tmp/ccmkneku.s 			page 101
+ARM GAS  /tmp/cchXawhk.s 			page 101
 
 
  306:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     }
@@ -6058,7 +6058,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  3990              		.loc 1 339 10 is_stmt 0 view .LVU1221
  3991 0f5e 90F82030 		ldrb	r3, [r0, #32]	@ zero_extendqisi2
  339:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     {
-ARM GAS  /tmp/ccmkneku.s 			page 102
+ARM GAS  /tmp/cchXawhk.s 			page 102
 
 
  3992              		.loc 1 339 5 view .LVU1222
@@ -6118,7 +6118,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  341:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _target_speed = _wave_gen.next(1);//cnt计数每次加1
  4033              		.loc 1 341 22 is_stmt 0 view .LVU1236
  4034 0f8e DFED080A 		vldr.32	s1, .L234
-ARM GAS  /tmp/ccmkneku.s 			page 103
+ARM GAS  /tmp/cchXawhk.s 			page 103
 
 
  4035 0f92 B1EE080A 		vmov.f32	s0, #6.0e+0
@@ -6178,7 +6178,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4084 0fbe D0ED1B7A 		vldr.32	s15, [r0, #108]
  353:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp **** 
  4085              		.loc 1 353 13 view .LVU1244
-ARM GAS  /tmp/ccmkneku.s 			page 104
+ARM GAS  /tmp/cchXawhk.s 			page 104
 
 
  4086 0fc2 FCEEE77A 		vcvt.u32.f32	s15, s15
@@ -6204,7 +6204,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4101 0fd6 A06E     		ldr	r0, [r4, #104]	@ float
  4102 0fd8 FFF7FEFF 		bl	__aeabi_f2d
  4103              	.LVL354:
- 4104 0fdc 5AA3     		adr	r3, .L259+40
+ 4104 0fdc 5BA3     		adr	r3, .L259+44
  4105 0fde D3E90023 		ldrd	r2, [r3]
  4106 0fe2 FFF7FEFF 		bl	__aeabi_dmul
  4107              	.LVL355:
@@ -6238,7 +6238,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4134              	.L238:
  361:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     error_loc = constraint_value(error_loc, -deg2rad(15.0f), deg2rad(15.0f));
  4135              		.loc 1 361 23 discriminator 3 view .LVU1251
-ARM GAS  /tmp/ccmkneku.s 			page 105
+ARM GAS  /tmp/cchXawhk.s 			page 105
 
 
  4136 1020 10EE100A 		vmov	r0, s0
@@ -6298,13 +6298,13 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4181 106a B4D8     		bhi	.L237
  357:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _target_location2 = _wave_gen.next(1);
  4182              		.loc 1 357 9 is_stmt 1 view .LVU1261
-ARM GAS  /tmp/ccmkneku.s 			page 106
+ARM GAS  /tmp/cchXawhk.s 			page 106
 
 
  357:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****         _target_location2 = _wave_gen.next(1);
  4183              		.loc 1 357 22 is_stmt 0 view .LVU1262
- 4184 106c DFED340A 		vldr.32	s1, .L259+32
- 4185 1070 B3EE040A 		vmov.f32	s0, #2.0e+1
+ 4184 106c 9FED340A 		vldr.32	s0, .L259+32
+ 4185 1070 F0EE400A 		vmov.f32	s1, s0
  4186 1074 4FF4FA62 		mov	r2, #2000
  4187 1078 FFF7FEFF 		bl	_ZN9FOC_Motor13set_wave_modeEhmff
  4188              	.LVL371:
@@ -6358,13 +6358,13 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4223              		.loc 1 371 5 view .LVU1275
  4224 10a4 98B3     		cbz	r0, .L248
  372:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     else
-ARM GAS  /tmp/ccmkneku.s 			page 107
+ARM GAS  /tmp/cchXawhk.s 			page 107
 
 
  4225              		.loc 1 372 9 is_stmt 1 view .LVU1276
  372:My_Top/Motor_Control/FocMotor_ClosedLoop.cpp ****     else
  4226              		.loc 1 372 42 is_stmt 0 view .LVU1277
- 4227 10a6 DFED260A 		vldr.32	s1, .L259+32
+ 4227 10a6 DFED280A 		vldr.32	s1, .L259+40
  4228 10aa B0EE480A 		vmov.f32	s0, s16
  4229 10ae FFF7FEFF 		bl	_ZN10DynamicPID6updateEff
  4230              	.LVL377:
@@ -6418,7 +6418,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4267              	.LVL381:
   19:Lib/compute/pid/LQR.hpp **** 
  4268              		.loc 10 19 37 view .LVU1289
-ARM GAS  /tmp/ccmkneku.s 			page 108
+ARM GAS  /tmp/cchXawhk.s 			page 108
 
 
  4269 10d2 93ED017A 		vldr.32	s14, [r3, #4]
@@ -6478,7 +6478,7 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4307              		.loc 10 24 14 view .LVU1305
  4308 10fe B4EEE78A 		vcmpe.f32	s16, s15
  4309 1102 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
-ARM GAS  /tmp/ccmkneku.s 			page 109
+ARM GAS  /tmp/cchXawhk.s 			page 109
 
 
  4310 1106 F5D5     		bpl	.L245
@@ -6517,238 +6517,239 @@ ARM GAS  /tmp/ccmkneku.s 			page 1
  4337 1134 52C1D03F 		.word	1070645586
  4338 1138 DB0FC940 		.word	1086918619
  4339 113c 920A863E 		.word	1048971922
- 4340 1140 00000000 		.word	0
+ 4340 1140 CDCCCC3D 		.word	1036831949
  4341 1144 920A86BE 		.word	-1098511726
- 4342 1148 399D52A2 		.word	-1571644103
- 4343 114c 46DF913F 		.word	1066524486
- 4344              		.cfi_endproc
- 4345              	.LFE1392:
- 4347              		.align	1
- 4348              		.syntax unified
- 4349              		.thumb
- 4350              		.thumb_func
- 4352              	_GLOBAL__sub_I_encoder1:
- 4353              	.LFB1545:
- 4354              		.loc 1 415 1 is_stmt 1 view -0
- 4355              		.cfi_startproc
- 4356              		@ args = 0, pretend = 0, frame = 0
- 4357              		@ frame_needed = 0, uses_anonymous_args = 0
- 4358 1150 08B5     		push	{r3, lr}
- 4359              		.cfi_def_cfa_offset 8
- 4360              		.cfi_offset 3, -8
- 4361              		.cfi_offset 14, -4
- 4362              		.loc 1 415 1 is_stmt 0 view .LVU1313
-ARM GAS  /tmp/ccmkneku.s 			page 110
+ 4342 1148 00000000 		.word	0
+ 4343 114c 399D52A2 		.word	-1571644103
+ 4344 1150 46DF913F 		.word	1066524486
+ 4345              		.cfi_endproc
+ 4346              	.LFE1392:
+ 4348              		.align	1
+ 4349              		.syntax unified
+ 4350              		.thumb
+ 4351              		.thumb_func
+ 4353              	_GLOBAL__sub_I_encoder1:
+ 4354              	.LFB1545:
+ 4355              		.loc 1 415 1 is_stmt 1 view -0
+ 4356              		.cfi_startproc
+ 4357              		@ args = 0, pretend = 0, frame = 0
+ 4358              		@ frame_needed = 0, uses_anonymous_args = 0
+ 4359 1154 08B5     		push	{r3, lr}
+ 4360              		.cfi_def_cfa_offset 8
+ 4361              		.cfi_offset 3, -8
+ 4362              		.cfi_offset 14, -4
+ARM GAS  /tmp/cchXawhk.s 			page 110
 
 
- 4363 1152 FEF7F7FF 		bl	_Z41__static_initialization_and_destruction_0v
- 4364              	.LVL388:
- 4365 1156 08BD     		pop	{r3, pc}
- 4366              		.cfi_endproc
- 4367              	.LFE1545:
- 4369              		.section	.init_array,"aw",%init_array
- 4370              		.align	2
- 4371 0000 00000000 		.word	_GLOBAL__sub_I_encoder1(target1)
- 4372              		.global	_error_Iq
- 4373              		.global	_error_Id
- 4374              		.global	M1
- 4375              		.global	lqr_M1
- 4376              		.global	pid_loc_M1
- 4377              		.global	pid_spd_M1
- 4378              		.global	pid_id_M1
- 4379              		.global	pid_iq_M1
- 4380              		.global	phaseCurrent1
- 4381              		.global	encoder1
- 4382              		.bss
- 4383              		.align	3
- 4384              		.set	.LANCHOR0,. + 0
- 4387              	encoder1:
- 4388 0000 00000000 		.space	40
- 4388      00000000 
- 4388      00000000 
- 4388      00000000 
- 4388      00000000 
- 4391              	phaseCurrent1:
- 4392 0028 00000000 		.space	200
- 4392      00000000 
- 4392      00000000 
- 4392      00000000 
- 4392      00000000 
- 4395              	pid_iq_M1:
- 4396 00f0 00000000 		.space	60
- 4396      00000000 
- 4396      00000000 
- 4396      00000000 
- 4396      00000000 
- 4399              	pid_id_M1:
- 4400 012c 00000000 		.space	60
- 4400      00000000 
- 4400      00000000 
- 4400      00000000 
- 4400      00000000 
- 4403              	pid_spd_M1:
- 4404 0168 00000000 		.space	60
- 4404      00000000 
- 4404      00000000 
- 4404      00000000 
- 4404      00000000 
- 4407              	pid_loc_M1:
- 4408 01a4 00000000 		.space	60
- 4408      00000000 
- 4408      00000000 
- 4408      00000000 
- 4408      00000000 
-ARM GAS  /tmp/ccmkneku.s 			page 111
+ 4363              		.loc 1 415 1 is_stmt 0 view .LVU1313
+ 4364 1156 FEF7F5FF 		bl	_Z41__static_initialization_and_destruction_0v
+ 4365              	.LVL388:
+ 4366 115a 08BD     		pop	{r3, pc}
+ 4367              		.cfi_endproc
+ 4368              	.LFE1545:
+ 4370              		.section	.init_array,"aw",%init_array
+ 4371              		.align	2
+ 4372 0000 00000000 		.word	_GLOBAL__sub_I_encoder1(target1)
+ 4373              		.global	_error_Iq
+ 4374              		.global	_error_Id
+ 4375              		.global	M1
+ 4376              		.global	lqr_M1
+ 4377              		.global	pid_loc_M1
+ 4378              		.global	pid_spd_M1
+ 4379              		.global	pid_id_M1
+ 4380              		.global	pid_iq_M1
+ 4381              		.global	phaseCurrent1
+ 4382              		.global	encoder1
+ 4383              		.bss
+ 4384              		.align	3
+ 4385              		.set	.LANCHOR0,. + 0
+ 4388              	encoder1:
+ 4389 0000 00000000 		.space	40
+ 4389      00000000 
+ 4389      00000000 
+ 4389      00000000 
+ 4389      00000000 
+ 4392              	phaseCurrent1:
+ 4393 0028 00000000 		.space	200
+ 4393      00000000 
+ 4393      00000000 
+ 4393      00000000 
+ 4393      00000000 
+ 4396              	pid_iq_M1:
+ 4397 00f0 00000000 		.space	60
+ 4397      00000000 
+ 4397      00000000 
+ 4397      00000000 
+ 4397      00000000 
+ 4400              	pid_id_M1:
+ 4401 012c 00000000 		.space	60
+ 4401      00000000 
+ 4401      00000000 
+ 4401      00000000 
+ 4401      00000000 
+ 4404              	pid_spd_M1:
+ 4405 0168 00000000 		.space	60
+ 4405      00000000 
+ 4405      00000000 
+ 4405      00000000 
+ 4405      00000000 
+ 4408              	pid_loc_M1:
+ 4409 01a4 00000000 		.space	60
+ 4409      00000000 
+ 4409      00000000 
+ 4409      00000000 
+ARM GAS  /tmp/cchXawhk.s 			page 111
 
 
- 4411              	lqr_M1:
- 4412 01e0 00000000 		.space	20
- 4412      00000000 
- 4412      00000000 
- 4412      00000000 
- 4412      00000000 
- 4413 01f4 00000000 		.space	4
- 4416              	M1:
- 4417 01f8 00000000 		.space	368
- 4417      00000000 
- 4417      00000000 
- 4417      00000000 
- 4417      00000000 
- 4420              	_ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE9fudu_test:
- 4421 0368 00000000 		.space	4
- 4424              	_ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE18theta_m_offic_temp:
- 4425 036c 00000000 		.space	4
- 4428              	_error_Iq:
- 4429 0370 00000000 		.space	4
- 4432              	_error_Id:
- 4433 0374 00000000 		.space	4
- 4434              		.text
- 4435              	.Letext0:
- 4436              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
- 4437              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
- 4438              		.file 13 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
- 4439              		.file 14 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
- 4440              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
- 4441              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
- 4442              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
- 4443              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
- 4444              		.file 19 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
- 4445              		.file 20 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
- 4446              		.file 21 "Lib/compute/ex_math.hpp"
- 4447              		.file 22 "Lib/compute/pid/dynamic_pid.hpp"
- 4448              		.file 23 "My_Top/System/SetdPid.hpp"
- 4449              		.file 24 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
- 4450              		.file 25 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
- 4451              		.file 26 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
- 4452              		.file 27 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
- 4453              		.file 28 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
- 4454              		.file 29 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
- 4455              		.file 30 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
- 4456              		.file 31 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
- 4457              		.file 32 "Core/Inc/adc.h"
- 4458              		.file 33 "My_Top/System/bsp.hpp"
- 4459              		.file 34 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h"
- 4460              		.file 35 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h"
-ARM GAS  /tmp/ccmkneku.s 			page 112
+ 4409      00000000 
+ 4412              	lqr_M1:
+ 4413 01e0 00000000 		.space	20
+ 4413      00000000 
+ 4413      00000000 
+ 4413      00000000 
+ 4413      00000000 
+ 4414 01f4 00000000 		.space	4
+ 4417              	M1:
+ 4418 01f8 00000000 		.space	368
+ 4418      00000000 
+ 4418      00000000 
+ 4418      00000000 
+ 4418      00000000 
+ 4421              	_ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE9fudu_test:
+ 4422 0368 00000000 		.space	4
+ 4425              	_ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE18theta_m_offic_temp:
+ 4426 036c 00000000 		.space	4
+ 4429              	_error_Iq:
+ 4430 0370 00000000 		.space	4
+ 4433              	_error_Id:
+ 4434 0374 00000000 		.space	4
+ 4435              		.text
+ 4436              	.Letext0:
+ 4437              		.file 11 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/machine/_default_types.h"
+ 4438              		.file 12 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/sys/_stdint.h"
+ 4439              		.file 13 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/cmath"
+ 4440              		.file 14 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/type_traits"
+ 4441              		.file 15 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/debug/debug.h"
+ 4442              		.file 16 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/std_abs.h"
+ 4443              		.file 17 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/bits/predefined_ops.h"
+ 4444              		.file 18 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/math.h"
+ 4445              		.file 19 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v7e-m+f
+ 4446              		.file 20 "/opt/arm-gnu-toolchain-14.2/arm-none-eabi/include/c++/14.2.1/math.h"
+ 4447              		.file 21 "Lib/compute/ex_math.hpp"
+ 4448              		.file 22 "Lib/compute/pid/dynamic_pid.hpp"
+ 4449              		.file 23 "My_Top/System/SetdPid.hpp"
+ 4450              		.file 24 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h"
+ 4451              		.file 25 "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h"
+ 4452              		.file 26 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h"
+ 4453              		.file 27 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h"
+ 4454              		.file 28 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h"
+ 4455              		.file 29 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc.h"
+ 4456              		.file 30 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
+ 4457              		.file 31 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h"
+ 4458              		.file 32 "Core/Inc/adc.h"
+ 4459              		.file 33 "My_Top/System/bsp.hpp"
+ 4460              		.file 34 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h"
+ 4461              		.file 35 "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h"
+ARM GAS  /tmp/cchXawhk.s 			page 112
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 FocMotor_ClosedLoop.cpp
-     /tmp/ccmkneku.s:20     .text:00000000 $t
-     /tmp/ccmkneku.s:25     .text:00000000 f1
-     /tmp/ccmkneku.s:86     .text:00000044 $d
-     /tmp/ccmkneku.s:95     .text:0000005c $t
-     /tmp/ccmkneku.s:100    .text:0000005c f2
-     /tmp/ccmkneku.s:160    .text:000000a0 $d
-     /tmp/ccmkneku.s:169    .text:000000b8 $t
-     /tmp/ccmkneku.s:174    .text:000000b8 fast_sin_cos
-     /tmp/ccmkneku.s:275    .text:0000013c $d
-     /tmp/ccmkneku.s:281    .text._ZN3PID6updateEf:00000000 $t
-     /tmp/ccmkneku.s:287    .text._ZN3PID6updateEf:00000000 _ZN3PID6updateEf
-     /tmp/ccmkneku.s:402    .text._ZN13FOC_Transform5SVPWMEv:00000000 $t
-     /tmp/ccmkneku.s:408    .text._ZN13FOC_Transform5SVPWMEv:00000000 _ZN13FOC_Transform5SVPWMEv
-     /tmp/ccmkneku.s:470    .text._ZN13FOC_Transform5SVPWMEv:0000005a $d
-     /tmp/ccmkneku.s:915    .text._ZN13FOC_Transform5SVPWMEv:00000288 $d
-     /tmp/ccmkneku.s:920    .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000000 $t
-     /tmp/ccmkneku.s:926    .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000000 _ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR
-     /tmp/ccmkneku.s:1087   .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000108 $d
-     /tmp/ccmkneku.s:926    .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000000 _ZN9FOC_MotorC1EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR
-     /tmp/ccmkneku.s:1097   .text:00000144 $t
-     /tmp/ccmkneku.s:1102   .text:00000144 _Z41__static_initialization_and_destruction_0v
-     /tmp/ccmkneku.s:1401   .text:000002fc $d
-     /tmp/ccmkneku.s:1426   .text:00000354 $t
-     /tmp/ccmkneku.s:1432   .text:00000354 _ZN9FOC_Motor6setPwmEv
-     /tmp/ccmkneku.s:1557   .text:0000041e $d
-     /tmp/ccmkneku.s:1618   .text:00000476 $d
-     /tmp/ccmkneku.s:1679   .text:000004ce $d
-     /tmp/ccmkneku.s:1747   .text:00000520 $d
-     /tmp/ccmkneku.s:1754   .text:00000530 $t
-     /tmp/ccmkneku.s:1760   .text:00000530 _ZN9FOC_Motor24Current_Auto_CalibrationEb
-     /tmp/ccmkneku.s:1807   .text:00000548 _ZN9FOC_Motor19Encoder_CalibrationEv
-     /tmp/ccmkneku.s:1919   .text:000005c0 $d
-     /tmp/ccmkneku.s:1924   .text:000005c8 $t
-     /tmp/ccmkneku.s:1930   .text:000005c8 _ZN9FOC_Motor8Motor_ENEb
-     /tmp/ccmkneku.s:2017   .text:00000622 _ZN9FOC_Motor18My_FOC_Motor_ResetEv
-     /tmp/ccmkneku.s:2186   .text:000006a0 $d
-     /tmp/ccmkneku.s:2191   .text:000006a8 $t
-     /tmp/ccmkneku.s:2197   .text:000006a8 _ZN9FOC_Motor18Update_FOC_CurrentEv
-     /tmp/ccmkneku.s:2251   .text:000006c6 _ZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEv
-     /tmp/ccmkneku.s:2774   .text:00000a08 $d
-     /tmp/ccmkneku.s:2788   .text:00000a28 $t
-     /tmp/ccmkneku.s:2794   .text:00000a28 _ZN9FOC_Motor14FOC_Open_Loop1Ev
-     /tmp/ccmkneku.s:2919   .text:00000ad0 $d
-     /tmp/ccmkneku.s:2926   .text:00000ae0 $t
-     /tmp/ccmkneku.s:2932   .text:00000ae0 _ZN9FOC_Motor14FOC_Open_Loop2Ev
-     /tmp/ccmkneku.s:3035   .text:00000b5c $d
-     /tmp/ccmkneku.s:3039   .text:00000b60 $t
-     /tmp/ccmkneku.s:3045   .text:00000b60 _ZN9FOC_Motor13set_wave_modeEhmff
-     /tmp/ccmkneku.s:3282   .text:00000bd0 _ZN9FOC_Motor17My_FOC_Motor_InitEv
-     /tmp/ccmkneku.s:3330   .text:00000c00 $d
-     /tmp/ccmkneku.s:3397   .text:00000c58 $d
-     /tmp/ccmkneku.s:3464   .text:00000cb0 $d
-     /tmp/ccmkneku.s:3665   .text:00000db8 $d
-     /tmp/ccmkneku.s:3675   .text:00000dd4 $t
-     /tmp/ccmkneku.s:3681   .text:00000dd4 _ZN9FOC_Motor16FOC_Current_LoopEv
-ARM GAS  /tmp/ccmkneku.s 			page 113
+     /tmp/cchXawhk.s:20     .text:00000000 $t
+     /tmp/cchXawhk.s:25     .text:00000000 f1
+     /tmp/cchXawhk.s:86     .text:00000044 $d
+     /tmp/cchXawhk.s:95     .text:0000005c $t
+     /tmp/cchXawhk.s:100    .text:0000005c f2
+     /tmp/cchXawhk.s:160    .text:000000a0 $d
+     /tmp/cchXawhk.s:169    .text:000000b8 $t
+     /tmp/cchXawhk.s:174    .text:000000b8 fast_sin_cos
+     /tmp/cchXawhk.s:275    .text:0000013c $d
+     /tmp/cchXawhk.s:281    .text._ZN3PID6updateEf:00000000 $t
+     /tmp/cchXawhk.s:287    .text._ZN3PID6updateEf:00000000 _ZN3PID6updateEf
+     /tmp/cchXawhk.s:402    .text._ZN13FOC_Transform5SVPWMEv:00000000 $t
+     /tmp/cchXawhk.s:408    .text._ZN13FOC_Transform5SVPWMEv:00000000 _ZN13FOC_Transform5SVPWMEv
+     /tmp/cchXawhk.s:470    .text._ZN13FOC_Transform5SVPWMEv:0000005a $d
+     /tmp/cchXawhk.s:915    .text._ZN13FOC_Transform5SVPWMEv:00000288 $d
+     /tmp/cchXawhk.s:920    .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000000 $t
+     /tmp/cchXawhk.s:926    .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000000 _ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR
+     /tmp/cchXawhk.s:1087   .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000108 $d
+     /tmp/cchXawhk.s:926    .text._ZN9FOC_MotorC2EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR:00000000 _ZN9FOC_MotorC1EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR
+     /tmp/cchXawhk.s:1097   .text:00000144 $t
+     /tmp/cchXawhk.s:1102   .text:00000144 _Z41__static_initialization_and_destruction_0v
+     /tmp/cchXawhk.s:1401   .text:000002fc $d
+     /tmp/cchXawhk.s:1426   .text:00000354 $t
+     /tmp/cchXawhk.s:1432   .text:00000354 _ZN9FOC_Motor6setPwmEv
+     /tmp/cchXawhk.s:1557   .text:0000041e $d
+     /tmp/cchXawhk.s:1618   .text:00000476 $d
+     /tmp/cchXawhk.s:1679   .text:000004ce $d
+     /tmp/cchXawhk.s:1747   .text:00000520 $d
+     /tmp/cchXawhk.s:1754   .text:00000530 $t
+     /tmp/cchXawhk.s:1760   .text:00000530 _ZN9FOC_Motor24Current_Auto_CalibrationEb
+     /tmp/cchXawhk.s:1807   .text:00000548 _ZN9FOC_Motor19Encoder_CalibrationEv
+     /tmp/cchXawhk.s:1919   .text:000005c0 $d
+     /tmp/cchXawhk.s:1924   .text:000005c8 $t
+     /tmp/cchXawhk.s:1930   .text:000005c8 _ZN9FOC_Motor8Motor_ENEb
+     /tmp/cchXawhk.s:2017   .text:00000622 _ZN9FOC_Motor18My_FOC_Motor_ResetEv
+     /tmp/cchXawhk.s:2186   .text:000006a0 $d
+     /tmp/cchXawhk.s:2191   .text:000006a8 $t
+     /tmp/cchXawhk.s:2197   .text:000006a8 _ZN9FOC_Motor18Update_FOC_CurrentEv
+     /tmp/cchXawhk.s:2251   .text:000006c6 _ZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEv
+     /tmp/cchXawhk.s:2774   .text:00000a08 $d
+     /tmp/cchXawhk.s:2788   .text:00000a28 $t
+     /tmp/cchXawhk.s:2794   .text:00000a28 _ZN9FOC_Motor14FOC_Open_Loop1Ev
+     /tmp/cchXawhk.s:2919   .text:00000ad0 $d
+     /tmp/cchXawhk.s:2926   .text:00000ae0 $t
+     /tmp/cchXawhk.s:2932   .text:00000ae0 _ZN9FOC_Motor14FOC_Open_Loop2Ev
+     /tmp/cchXawhk.s:3035   .text:00000b5c $d
+     /tmp/cchXawhk.s:3039   .text:00000b60 $t
+     /tmp/cchXawhk.s:3045   .text:00000b60 _ZN9FOC_Motor13set_wave_modeEhmff
+     /tmp/cchXawhk.s:3282   .text:00000bd0 _ZN9FOC_Motor17My_FOC_Motor_InitEv
+     /tmp/cchXawhk.s:3330   .text:00000c00 $d
+     /tmp/cchXawhk.s:3397   .text:00000c58 $d
+     /tmp/cchXawhk.s:3464   .text:00000cb0 $d
+     /tmp/cchXawhk.s:3665   .text:00000db8 $d
+     /tmp/cchXawhk.s:3675   .text:00000dd4 $t
+     /tmp/cchXawhk.s:3681   .text:00000dd4 _ZN9FOC_Motor16FOC_Current_LoopEv
+ARM GAS  /tmp/cchXawhk.s 			page 113
 
 
-     /tmp/ccmkneku.s:3950   .text:00000f38 $d
-     /tmp/ccmkneku.s:3957   .text:00000f48 $t
-     /tmp/ccmkneku.s:3963   .text:00000f48 _ZN9FOC_Motor14FOC_Speed_LoopEv
-     /tmp/ccmkneku.s:4051   .text:00000fb0 $d
-     /tmp/ccmkneku.s:4055   .text:00000fb4 $t
-     /tmp/ccmkneku.s:4061   .text:00000fb4 _ZN9FOC_Motor17FOC_Location_LoopEv
-     /tmp/ccmkneku.s:4332   .text:00001120 $d
-     /tmp/ccmkneku.s:4347   .text:00001150 $t
-     /tmp/ccmkneku.s:4352   .text:00001150 _GLOBAL__sub_I_encoder1
-     /tmp/ccmkneku.s:4370   .init_array:00000000 $d
-     /tmp/ccmkneku.s:4428   .bss:00000370 _error_Iq
-     /tmp/ccmkneku.s:4432   .bss:00000374 _error_Id
-     /tmp/ccmkneku.s:4416   .bss:000001f8 M1
-     /tmp/ccmkneku.s:4411   .bss:000001e0 lqr_M1
-     /tmp/ccmkneku.s:4407   .bss:000001a4 pid_loc_M1
-     /tmp/ccmkneku.s:4403   .bss:00000168 pid_spd_M1
-     /tmp/ccmkneku.s:4399   .bss:0000012c pid_id_M1
-     /tmp/ccmkneku.s:4395   .bss:000000f0 pid_iq_M1
-     /tmp/ccmkneku.s:4391   .bss:00000028 phaseCurrent1
-     /tmp/ccmkneku.s:4387   .bss:00000000 encoder1
-     /tmp/ccmkneku.s:4383   .bss:00000000 $d
-     /tmp/ccmkneku.s:4420   .bss:00000368 _ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE9fudu_test
-     /tmp/ccmkneku.s:4424   .bss:0000036c _ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE18theta_m_offic_temp
-     /tmp/ccmkneku.s:1574   .text:0000042f $d
-     /tmp/ccmkneku.s:1574   .text:00000430 $t
-     /tmp/ccmkneku.s:1635   .text:00000487 $d
-     /tmp/ccmkneku.s:1635   .text:00000488 $t
-     /tmp/ccmkneku.s:1696   .text:000004df $d
-     /tmp/ccmkneku.s:1696   .text:000004e0 $t
-     /tmp/ccmkneku.s:3347   .text:00000c11 $d
-     /tmp/ccmkneku.s:3347   .text:00000c12 $t
-     /tmp/ccmkneku.s:3414   .text:00000c69 $d
-     /tmp/ccmkneku.s:3414   .text:00000c6a $t
-     /tmp/ccmkneku.s:3481   .text:00000cc1 $d
-     /tmp/ccmkneku.s:3481   .text:00000cc2 $t
-     /tmp/ccmkneku.s:477    .text._ZN13FOC_Transform5SVPWMEv:00000061 $d
-     /tmp/ccmkneku.s:477    .text._ZN13FOC_Transform5SVPWMEv:00000062 $t
+     /tmp/cchXawhk.s:3950   .text:00000f38 $d
+     /tmp/cchXawhk.s:3957   .text:00000f48 $t
+     /tmp/cchXawhk.s:3963   .text:00000f48 _ZN9FOC_Motor14FOC_Speed_LoopEv
+     /tmp/cchXawhk.s:4051   .text:00000fb0 $d
+     /tmp/cchXawhk.s:4055   .text:00000fb4 $t
+     /tmp/cchXawhk.s:4061   .text:00000fb4 _ZN9FOC_Motor17FOC_Location_LoopEv
+     /tmp/cchXawhk.s:4332   .text:00001120 $d
+     /tmp/cchXawhk.s:4348   .text:00001154 $t
+     /tmp/cchXawhk.s:4353   .text:00001154 _GLOBAL__sub_I_encoder1
+     /tmp/cchXawhk.s:4371   .init_array:00000000 $d
+     /tmp/cchXawhk.s:4429   .bss:00000370 _error_Iq
+     /tmp/cchXawhk.s:4433   .bss:00000374 _error_Id
+     /tmp/cchXawhk.s:4417   .bss:000001f8 M1
+     /tmp/cchXawhk.s:4412   .bss:000001e0 lqr_M1
+     /tmp/cchXawhk.s:4408   .bss:000001a4 pid_loc_M1
+     /tmp/cchXawhk.s:4404   .bss:00000168 pid_spd_M1
+     /tmp/cchXawhk.s:4400   .bss:0000012c pid_id_M1
+     /tmp/cchXawhk.s:4396   .bss:000000f0 pid_iq_M1
+     /tmp/cchXawhk.s:4392   .bss:00000028 phaseCurrent1
+     /tmp/cchXawhk.s:4388   .bss:00000000 encoder1
+     /tmp/cchXawhk.s:4384   .bss:00000000 $d
+     /tmp/cchXawhk.s:4421   .bss:00000368 _ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE9fudu_test
+     /tmp/cchXawhk.s:4425   .bss:0000036c _ZZN9FOC_Motor28Update_Speed_Angle_LPFAndPLLEvE18theta_m_offic_temp
+     /tmp/cchXawhk.s:1574   .text:0000042f $d
+     /tmp/cchXawhk.s:1574   .text:00000430 $t
+     /tmp/cchXawhk.s:1635   .text:00000487 $d
+     /tmp/cchXawhk.s:1635   .text:00000488 $t
+     /tmp/cchXawhk.s:1696   .text:000004df $d
+     /tmp/cchXawhk.s:1696   .text:000004e0 $t
+     /tmp/cchXawhk.s:3347   .text:00000c11 $d
+     /tmp/cchXawhk.s:3347   .text:00000c12 $t
+     /tmp/cchXawhk.s:3414   .text:00000c69 $d
+     /tmp/cchXawhk.s:3414   .text:00000c6a $t
+     /tmp/cchXawhk.s:3481   .text:00000cc1 $d
+     /tmp/cchXawhk.s:3481   .text:00000cc2 $t
+     /tmp/cchXawhk.s:477    .text._ZN13FOC_Transform5SVPWMEv:00000061 $d
+     /tmp/cchXawhk.s:477    .text._ZN13FOC_Transform5SVPWMEv:00000062 $t
                            .group:00000000 _ZN9FOC_MotorC5EPK15MotorPWM_ConfigP7EncoderP12PhaseCurrentP3PIDS8_S8_S8_P10DynamicPIDP3LQR
 
 UNDEFINED SYMBOLS
@@ -6769,7 +6770,7 @@ _ZN7Encoder18Get_Encoder_RadianEv
 __aeabi_dadd
 __aeabi_dsub
 _ZN9AvgFilter6filterEf
-ARM GAS  /tmp/ccmkneku.s 			page 114
+ARM GAS  /tmp/cchXawhk.s 			page 114
 
 
 _ZN13LowpassFilter6filterEf

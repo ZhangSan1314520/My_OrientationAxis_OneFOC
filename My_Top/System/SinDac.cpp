@@ -39,10 +39,6 @@ void Set_SinDac(WaveParam *param, uint16_t *buf, uint16_t points)
 
 
 
-
-
-
-
 void SinDac_Init(uint32_t freq1, uint32_t freq2)
 {   
     uint32_t sysclk = HAL_RCC_GetSysClockFreq(); // 获取系统时钟频率

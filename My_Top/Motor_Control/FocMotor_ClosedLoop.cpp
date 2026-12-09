@@ -354,7 +354,7 @@ void FOC_Motor::FOC_Location_Loop() //PID位置环
 
     if(work_mode == position_loop && (wave_mode_temp == 1 || wave_mode_temp == 2))
     {
-        set_wave_mode(wave_mode_temp, FOC_POSITION_LOOP_FREQ_HZ*2, 20.0f, 0.0f);
+        set_wave_mode(wave_mode_temp, FOC_POSITION_LOOP_FREQ_HZ*2, 0.1f, 0.1f);
         _target_location2 = _wave_gen.next(1);
     }
 
